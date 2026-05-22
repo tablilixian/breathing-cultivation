@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第五编：修炼金丹大道 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .breadcrumb { padding: 0.5rem 0; margin-bottom: 1rem; font-size: 0.9rem; color: #999; }
+        .breadcrumb a { color: #8B4513; }
+        .breadcrumb a:hover { color: #D4A574; }
+        .breadcrumb span { margin: 0 0.4rem; color: #ccc; }
+        .page-title { margin-bottom: 0.5rem; }
+        .page-subtitle { color: #D4A574; font-size: 1rem; margin-bottom: 1.5rem; }
+        .chapter-section { background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); padding: 1.5rem 2rem; margin-bottom: 1.5rem; }
+        .chapter-section h2 { font-size: 1.4rem; color: #8B4513; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid #D4A574; }
+        .chapter-section h3 { font-size: 1.2rem; color: #8B4513; margin-top: 1.5rem; margin-bottom: 0.8rem; }
+        .chapter-section h4 { font-size: 1.05rem; color: #a0522d; margin-top: 1.2rem; margin-bottom: 0.6rem; }
+        .overview-box { background: linear-gradient(135deg, #fff8f0, #f5f0ea); border: 1px solid #D4A574; border-radius: 12px; padding: 1.5rem 2rem; margin-bottom: 1.5rem; }
+        .overview-box h2 { color: #8B4513; margin-bottom: 1rem; font-size: 1.3rem; }
+        .overview-box p { line-height: 1.8; color: #555; margin-bottom: 0; }
+        .theory-box { background: linear-gradient(135deg, #f5f0ea, #ede5d8); border-left: 4px solid #8B4513; border-radius: 0 8px 8px 0; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+        .theory-box h4 { color: #8B4513; margin-top: 0; margin-bottom: 0.8rem; }
+        .example-title { background: #f0e8de; padding: 0.5rem 1rem; border-radius: 6px; margin: 1.2rem 0 0.8rem 0; font-weight: 600; color: #8B4513; }
+        .method-card { background: #fff; border: 1px solid #e0d5c8; border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+        .method-card h4 { background: #8B4513; color: #fff; margin: -1.2rem -1.5rem 1rem -1.5rem; padding: 0.6rem 1.5rem; border-radius: 8px 8px 0 0; }
+        .qa-item { background: #fff; border: 1px solid #e0d5c8; border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+        .qa-question { font-weight: 600; color: #8B4513; margin-bottom: 0.8rem; font-size: 1.05rem; }
+        .qa-answer { padding-left: 1rem; border-left: 3px solid #D4A574; }
+        .golden-quote { background: linear-gradient(135deg, #fff8f0, #f5ebe0); border: 1px solid #D4A574; border-radius: 8px; padding: 1rem 1.5rem; margin: 0.8rem 0; font-style: italic; }
+        .golden-quote strong { color: #8B4513; }
+        .flow-diagram { background: #f5f0ea; border: 1px solid #e0d5c8; border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1rem 0; text-align: center; }
+        .flow-diagram pre { background: none; border: none; padding: 0; margin: 0; text-align: left; display: inline-block; }
+        .back-link { display: inline-block; background: #8B4513; color: #fff; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; margin-top: 1rem; transition: background 0.2s; }
+        .back-link:hover { background: #D4A574; color: #fff; text-decoration: none; }
+        .toc { background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); padding: 1.5rem 2rem; margin-bottom: 1.5rem; }
+        .toc h2 { font-size: 1.2rem; color: #8B4513; margin-bottom: 1rem; border-bottom: 1px solid #e0d5c8; padding-bottom: 0.5rem; }
+        .toc-list { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 2rem; }
+        .toc-list li { margin-bottom: 0.5rem; break-inside: avoid; }
+        .toc-list a { color: #555; text-decoration: none; transition: color 0.2s; }
+        .toc-list a:hover { color: #8B4513; }
+        .core-point { background: linear-gradient(135deg, #fff8f0, #faf5ef); border: 2px solid #D4A574; border-radius: 8px; padding: 1rem 1.2rem; margin: 1rem 0; }
+        .content-list { list-style: none; padding-left: 0; margin: 0.8rem 0; }
+        .content-list li { position: relative; padding-left: 1.5rem; margin-bottom: 0.5rem; }
+        .content-list li::before { content: "●"; position: absolute; left: 0; color: #8B4513; font-size: 0.7rem; top: 0.35rem; }
+        .step-list { counter-reset: step-counter; list-style: none; padding-left: 0; margin: 1rem 0; }
+        .step-list li { position: relative; padding-left: 2.5rem; margin-bottom: 0.6rem; counter-increment: step-counter; }
+        .step-list li::before { content: counter(step-counter); position: absolute; left: 0; top: 0; width: 1.8rem; height: 1.8rem; background: #8B4513; color: #fff; border-radius: 50%; text-align: center; line-height: 1.8rem; font-size: 0.85rem; font-weight: 600; }
+        .practice-step { background: #fff; border: 1px solid #e0d5c8; border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+        .practice-step h4 { background: linear-gradient(135deg, #8B4513, #a0522d); color: #fff; margin: -1.2rem -1.5rem 1rem -1.5rem; padding: 0.6rem 1.5rem; border-radius: 8px 8px 0 0; }
+        @media (max-width: 768px) { .chapter-section { padding: 1.2rem 1.5rem; } .toc-list { columns: 1; } }
+        @media (max-width: 480px) { .chapter-section { padding: 1rem; border-radius: 8px; } .overview-box { padding: 1rem; border-radius: 8px; } .qa-item { padding: 1rem; } .practice-step { padding: 1rem; } .practice-step h4 { margin: -1rem -1rem 1rem -1rem; padding: 0.5rem 1rem; } }
+    </style>
+</head>
+<body>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html" class="active">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="chapters.html">各编精要</a>
+            <span>&gt;</span>
+            第五编：修炼金丹大道
+        </div>
+
+        <h1 class="page-title">第五编《修炼金丹大道》重点整理</h1>
+        <p class="page-subtitle">金丹大道核心理论 · 识神元神 · 炼精化气炼气化神 · 采药与丹道周天</p>
+
+        <nav class="toc">
+            <h2>本章目录</h2>
+            <ul class="toc-list">
+                <li><a href="#section1">一、识神与元神</a></li>
+                <li><a href="#section2">二、怎样修炼金丹大道</a></li>
+                <li><a href="#section3">三、断淫方法的比较</a></li>
+                <li><a href="#section4">四、金丹大道术语详解</a></li>
+                <li><a href="#section5">五、女丹功修炼法</a></li>
+                <li><a href="#section6">六、好好吃饭，好好睡觉</a></li>
+                <li><a href="#section7">七、重要问答摘录</a></li>
+                <li><a href="#section8">八、本编核心要点总结</a></li>
+                <li><a href="#section9">九、金句摘录</a></li>
+            </ul>
+        </nav>
+
+        <div class="overview-box">
+            <h2>本编概述</h2>
+            <p>第五编是全书的<strong>核心篇章</strong>，系统讲解了金丹大道的修炼理论和方法。核心观点是：<strong>金丹大道是道家最高修炼法门，通过炼精化气、炼气化神、炼神还虚、炼虚合道四个阶段，达到长生久视、超脱生死的境界</strong>。本编详细阐述了从活子时到马阴藏相、从采药到丹道周天的完整修炼次第。</p>
+        </div>
+
+        <section id="section1" class="chapter-section">
+            <h2>一、识神与元神</h2>
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>修炼金丹大道的关键是"识神退位，元神出位"，从后天返先天。</p>
+                <h4>八识体系（佛家唯识学）：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead><tr><th>识序</th><th>名称</th><th>功能</th><th>修炼关系</th></tr></thead>
+                        <tbody>
+                            <tr><td>1-5</td><td>眼耳鼻舌身识</td><td>前五识，感知外界</td><td>暂时关闭</td></tr>
+                            <tr><td>6</td><td>意识</td><td>第六识，思维判断</td><td>识神，需退位</td></tr>
+                            <tr><td>7</td><td>末那识</td><td>第七识，心地、元神</td><td>主宰，需认识和把握</td></tr>
+                            <tr><td>8</td><td>阿赖耶识</td><td>第八识，自性、本性</td><td>记录一切，明心见性</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4>关键概念：</h4>
+                <ul class="content-list">
+                    <li><strong>第七识（末那识）：</strong>管前六识的主宰，是元神所在</li>
+                    <li><strong>第八识（阿赖耶识）：</strong>记录后天所造的一切业，人死时什么都没带走，只带着这些记录</li>
+                    <li><strong>识神退位：</strong>关闭第六识（意识），让第七识（元神）就位用事</li>
+                    <li><strong>后天返先天：</strong>从第六识返回到第七识、第八识</li>
+                </ul>
+            </div>
+            <div class="example-title">【修炼层次】</div>
+            <div class="flow-diagram"><pre>关闭第六识 → 认识第七识 → 把握第七识 → 明见第八识
+（识神退位）   （元神出位）    （心地用功）    （明心见性）</pre></div>
+            <h3>三界理论</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead><tr><th>层次</th><th>道家</th><th>佛家</th><th>维度</th><th>特点</th></tr></thead>
+                    <tbody>
+                        <tr><td>第一界</td><td>有界</td><td>空界</td><td>三维</td><td>物质世界，左脑功能</td></tr>
+                        <tr><td>第二界</td><td>有无界</td><td>虚界</td><td>六维</td><td>精神世界，右脑功能</td></tr>
+                        <tr><td>第三界</td><td>无界/合界</td><td>真如一界</td><td>九维</td><td>绝对世界，佛才能感知</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3>两次否定</h3>
+            <ol class="step-list">
+                <li>第一次否定：六根清净，恢复五眼六通（进入有无界）</li>
+                <li>第二次否定：不用五眼六通（进入无界）</li>
+            </ol>
+            <blockquote><p>"玄之又玄，众妙之门"——否定之否定</p></blockquote>
+        </section>
+
+        <section id="section2" class="chapter-section">
+            <h2>二、怎样修炼金丹大道</h2>
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>金丹大道修炼分为四个阶段，从收心止念到出神入化，步步有验证。</p>
+                <h4>四阶段体系：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead><tr><th>阶段</th><th>名称</th><th>内容</th><th>验证标志</th></tr></thead>
+                        <tbody>
+                            <tr><td>一</td><td>炼精化气（筑基）</td><td>收心止念，意守下丹田，聚集先天气</td><td>活子时、正子时</td></tr>
+                            <tr><td>二</td><td>炼气化神</td><td>采药结丹，运转丹道周天</td><td>马阴藏相、阳光三现</td></tr>
+                            <tr><td>三</td><td>炼神还虚</td><td>十月怀胎，三年温养，婴儿显形</td><td>出阴神、出阳神</td></tr>
+                            <tr><td>四</td><td>炼虚合道</td><td>与虚空融为一体，跳出三界外</td><td>聚则成形，散则成风</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="example-title">【详细步骤】</div>
+            <div class="practice-step">
+                <h4>第一步：收心止念（炼己）</h4>
+                <ul class="content-list">
+                    <li>把意念集中在身体的一定部位（下丹田）</li>
+                    <li>慢慢训练到入静的状态</li>
+                    <li>返观内照下丹田</li>
+                    <li>聚集精微的先天气</li>
+                </ul>
+                <h4>先天气特点：</h4>
+                <ul class="content-list">
+                    <li>在无念状态下产生</li>
+                    <li>无须外来</li>
+                    <li>外来之气掺杂后天意念，气质不纯，不能结丹</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第二步：活子时与正子时</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead><tr><th>概念</th><th>表现</th><th>说明</th></tr></thead>
+                        <tbody>
+                            <tr><td>活子时</td><td>生殖器勃起（男）/子宫阴道收缩（女）</td><td>先天元气发动，性腺功能增强</td></tr>
+                            <tr><td>正子时</td><td>酥麻胀满的兴奋状态，胎息现象</td><td>比活子时更进一步，方可采药</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4>活子时的关键：</h4>
+                <ul class="content-list">
+                    <li>必须<strong>无欲兴阳</strong></li>
+                    <li>有念是浊，无念是清</li>
+                    <li>有念不能采，无念也不一定能采（气还弱，有火气）</li>
+                </ul>
+                <h4>过早采药的后果：</h4>
+                <ul class="content-list">
+                    <li>轻者：炼成幻丹，水中捞月一场空</li>
+                    <li>重者：头晕目眩，引发"喷顶"现象</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第三步：采药</h4>
+                <h4>时机：</h4><p>正子时出现，酥麻胀满，胎息现象</p>
+                <h4>方法：</h4>
+                <ul class="content-list">
+                    <li>把下丹田先天之气采回来凝聚成丹</li>
+                    <li>包括有采有还，有一套心法</li>
+                    <li>"吸、提、嘬、闭"四字诀</li>
+                </ul>
+                <h4>采药火候：</h4>
+                <ul class="content-list">
+                    <li>"一二三"法则</li>
+                    <li>"一"太嫩，"三"太老（将射未射）</li>
+                    <li>古人主张在"二"的时候采</li>
+                    <li>初学者宁肯在"一"的时候采，不要采老了</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第四步：马阴藏相（验证标志）</h4>
+                <h4>定义：</h4>
+                <ul class="content-list">
+                    <li>男性：生殖器收缩变小，犹如孩童一样</li>
+                    <li>女性：斩赤龙（断月经）</li>
+                </ul>
+                <h4>意义：</h4>
+                <ul class="content-list">
+                    <li>精气内敛，精已炼化为气</li>
+                    <li>断绝后天欲念</li>
+                    <li>断绝生育本能（但可用方法返还）</li>
+                    <li><strong>入世法和出世法的分界</strong></li>
+                </ul>
+                <h4>重要性：</h4>
+                <blockquote><p>"世界上无论哪一种修炼术，都必须先解决性欲问题，因为只有做到不漏精（经），才可以进入初禅。"</p></blockquote>
+            </div>
+            <div class="practice-step">
+                <h4>第五步：运转丹道周天</h4>
+                <h4>条件：</h4><p>金丹采足（马阴藏相、阳光三现）</p>
+                <h4>过程：</h4>
+                <ol class="step-list">
+                    <li><strong>肘后飞金晶：</strong>丹从丹田经过督脉上升到头顶</li>
+                    <li><strong>三关：</strong>尾闾 → 夹脊 → 玉枕</li>
+                    <li><strong>玉液还丹：</strong>金丹化为液体状态下降</li>
+                    <li><strong>还丹：</strong>回到下丹田</li>
+                </ol>
+                <h4>六根震动现象：</h4>
+                <ul class="content-list">
+                    <li>两肾如汤煎</li>
+                    <li>丹田如火炽</li>
+                    <li>身涌鼻抽</li>
+                    <li>两耳贯风（左耳龙吟，右耳虎啸）</li>
+                    <li>脑后鹫鸣</li>
+                    <li>眼冒金星</li>
+                </ul>
+                <h4>验证：</h4>
+                <ul class="content-list">
+                    <li>甜如蜜的液体从颚掉下来（玉液/金液）</li>
+                    <li>伴有一种凉爽舒服的感觉</li>
+                    <li>落到中丹田，再入下丹田</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第六步：十月怀胎与三年温养</h4>
+                <h4>十月怀胎：</h4>
+                <ul class="content-list">
+                    <li>神气相抱，神和气紧密团在一起</li>
+                    <li>"婴儿显形"：下丹田出现一个小人（金丹凝结）</li>
+                    <li>慢慢练，使它越来越成熟</li>
+                </ul>
+                <h4>注意：</h4>
+                <ul class="content-list">
+                    <li>不到初禅以上，不可能有真正的"婴儿显形"</li>
+                    <li>只可能是幻丹显形（后天识神的功用）</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第七步：出神</h4>
+                <h4>出阴神：</h4>
+                <ul class="content-list">
+                    <li>一部分意识体出去了</li>
+                    <li>身体某一部分的气在意识体带领下出去了</li>
+                    <li>可以在外面转一转、看一看</li>
+                    <li>没有危险，比较容易练到</li>
+                </ul>
+                <h4>出阳神：</h4>
+                <ul class="content-list">
+                    <li>开始一般出去一步马上回来</li>
+                    <li>一出去后会有许多幻觉出现</li>
+                    <li>周围阴气变化出很多幻景</li>
+                    <li>不懂得诀窍容易坐化</li>
+                </ul>
+                <h4>阳神成就：</h4>
+                <ul class="content-list">
+                    <li>反复练习，像小孩子学走路</li>
+                    <li>最后能到处走，没有妨碍</li>
+                    <li>"身外有身"的功境</li>
+                    <li>佛教称为"现法身"</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第八步：炼神还虚与炼虚合道</h4>
+                <h4>炼神还虚：</h4>
+                <ul class="content-list">
+                    <li>神炼完之后，进一步修心性</li>
+                    <li>使之更加纯净</li>
+                    <li>和虚空融为一体</li>
+                </ul>
+                <h4>炼虚合道：</h4>
+                <ul class="content-list">
+                    <li>只有合道，才能跳出三界外，不在五行中</li>
+                    <li>超脱生死轮回</li>
+                </ul>
+                <h4>最高境界：</h4>
+                <ul class="content-list">
+                    <li>肉身转化成气身</li>
+                    <li>聚则成形，散则成风</li>
+                    <li>藏密叫"不死虹身"</li>
+                    <li>像彩虹一样可以显现，也可以消失</li>
+                    <li>与天地同寿</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="section3" class="chapter-section">
+            <h2>三、断淫方法的比较</h2>
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>各家修炼术都要解决性欲问题，道家采药法最为精要和方便。</p>
+            </div>
+            <div class="example-title">【各家方法比较】</div>
+            <div class="table-wrapper">
+                <table>
+                    <thead><tr><th>宗派</th><th>方法</th><th>优点</th><th>缺点</th></tr></thead>
+                    <tbody>
+                        <tr><td>佛家显宗</td><td>不净观（白骨观）</td><td>从心理入手</td><td>很难做到，现代社会很少有人能入根本禅</td></tr>
+                        <tr><td>藏密</td><td>拙火定 + 双修</td><td>以欲制欲，见效快</td><td>成道快，坠落也快，历史上出了不少佛门败类</td></tr>
+                        <tr><td>瑜伽</td><td>与藏密相近</td><td>—</td><td>总脱不出佛家显密的基本路数</td></tr>
+                        <tr><td>道家双修</td><td>与藏密接近</td><td>有独特之处</td><td>效果和弊病与藏密相同</td></tr>
+                        <tr><td><strong>道家清修</strong></td><td><strong>采药法</strong></td><td><strong>不须男女双修，无偏差弊病，容易入手</strong></td><td><strong>需要长期坚持</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="example-title">【道家采药法的精妙】</div>
+            <blockquote><p>"仅就断淫的方法而言，道家功中采药一法，可以说是非常精彩和方便的，是妙法中的妙法，法要中的法要！"</p></blockquote>
+            <h4>特点：</h4>
+            <ol class="step-list">
+                <li>从气脉修持入手</li>
+                <li>一步一步走下来</li>
+                <li>比单修"不净观"容易入手与掌握</li>
+                <li>没有偏差与弊病</li>
+            </ol>
+        </section>
+
+        <section id="section4" class="chapter-section">
+            <h2>四、金丹大道术语详解</h2>
+            <div class="example-title">【重要术语】</div>
+            <div class="table-wrapper">
+                <table>
+                    <thead><tr><th>术语</th><th>含义</th><th>说明</th></tr></thead>
+                    <tbody>
+                        <tr><td>金丹</td><td>精气神的凝结</td><td>不是实物，是能量体，表面为光辉</td></tr>
+                        <tr><td>活子时</td><td>无欲兴阳</td><td>先天元气发动</td></tr>
+                        <tr><td>正子时</td><td>酥麻胀满，胎息现象</td><td>可以采药的时机</td></tr>
+                        <tr><td>马阴藏相</td><td>生殖器收缩如孩童</td><td>精气内敛的标志</td></tr>
+                        <tr><td>阳光三现</td><td>眉间三次特殊的闪光</td><td>金丹凝结的验证</td></tr>
+                        <tr><td>肘后飞金晶</td><td>金丹沿督脉上升</td><td>搬运过程</td></tr>
+                        <tr><td>玉液还丹</td><td>金丹化为液体下降</td><td>甘甜如蜜</td></tr>
+                        <tr><td>六根震动</td><td>各种身体反应</td><td>两肾如汤煎等</td></tr>
+                        <tr><td>婴儿显形</td><td>下丹田出现小人</td><td>金丹凝结成熟</td></tr>
+                        <tr><td>出阴神</td><td>部分意识体出去</td><td>灵魂出壳</td></tr>
+                        <tr><td>出阳神</td><td>先天气带着神出来</td><td>身外有身</td></tr>
+                        <tr><td>虹身/虹化</td><td>化成光任意变幻</td><td>藏密最高境界</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="example-title">【丹道与佛家的对应】</div>
+            <div class="table-wrapper">
+                <table>
+                    <thead><tr><th>道家</th><th>佛家</th><th>说明</th></tr></thead>
+                    <tbody>
+                        <tr><td>炼精化气</td><td>初禅</td><td>念住</td></tr>
+                        <tr><td>炼气化神</td><td>二禅</td><td>息住</td></tr>
+                        <tr><td>炼神还虚</td><td>三禅</td><td>脉住</td></tr>
+                        <tr><td>炼虚合道</td><td>四禅</td><td>灭尽定</td></tr>
+                        <tr><td>婴儿显形</td><td>法身</td><td>—</td></tr>
+                        <tr><td>出阳神</td><td>现法身</td><td>—</td></tr>
+                        <tr><td>聚则成形，散则成风</td><td>虹身</td><td>—</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="section5" class="chapter-section">
+            <h2>五、女丹功修炼法</h2>
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>女性修炼与男性不同，有专门的"太阴炼形法"和"斩赤龙"方法。</p>
+            </div>
+            <div class="example-title">【女子筑基功三阶段】</div>
+            <div class="practice-step">
+                <h4>第一阶段：意守膻中窍</h4>
+                <h4>位置：</h4><p>两乳中间，向下三横指处</p>
+                <h4>方法：</h4>
+                <ul class="content-list">
+                    <li>双手手指相接，轻轻点按膻中处</li>
+                    <li>似守非守，用意不可过紧</li>
+                    <li>感到双乳轻微温热或胀感即为得气</li>
+                </ul>
+                <h4>注意：</h4>
+                <ul class="content-list">
+                    <li>膻中窍 ≠ 膻中穴</li>
+                    <li>女子意守不要守膻中穴</li>
+                    <li>不同年龄和阶段守窍位置不同</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第二阶段：意守双乳</h4>
+                <h4>方法：</h4>
+                <ul class="content-list">
+                    <li>双手轻轻在双乳上捂一会儿</li>
+                    <li>用双手内劳宫穴或手指在双乳周围绕圈</li>
+                    <li>双手离开双乳，不用揉按（避免性冲动）</li>
+                    <li>从双乳外侧向内侧旋转</li>
+                    <li>由大到小，共转三十六圈</li>
+                    <li>最后一圈落在双乳中央</li>
+                </ul>
+                <h4>效果：</h4>
+                <ul class="content-list">
+                    <li>防治乳腺增生</li>
+                    <li>为斩赤龙打基础</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>第三阶段：斩赤龙</h4>
+                <h4>方法：</h4>
+                <ul class="content-list">
+                    <li>意守血海（子宫）</li>
+                    <li>配合呼吸和意念</li>
+                    <li>将经血返回体内炼化</li>
+                </ul>
+                <h4>注意：</h4>
+                <ul class="content-list">
+                    <li>月经期间停止修炼</li>
+                    <li>月经将尽（血色变淡）时重新练功</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="section6" class="chapter-section">
+            <h2>六、好好吃饭，好好睡觉</h2>
+            <div class="example-title">【饮食养生】</div>
+            <h3>吃饭的原则</h3>
+            <div class="practice-step">
+                <h4>1. 细嚼慢咽</h4>
+                <ul class="content-list">
+                    <li>每一口食物嚼100下</li>
+                    <li>混着足够多的唾液</li>
+                    <li>唾液是碱性的，能中和胃酸</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>2. 干湿分吃</h4>
+                <ul class="content-list">
+                    <li>想喝汤喝水，先喝</li>
+                    <li>喝完了再慢慢吃干的</li>
+                    <li>吃干食时不要拿水送</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>3. 干嚼的好处</h4>
+                <p><strong>例子：</strong>两个老农民各给二两面粉</p>
+                <ul class="content-list">
+                    <li>一个做糊糊喝，一个烤烧饼干嚼</li>
+                    <li>吃烧饼的先饿（吸收快、消化快）</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>4. 保护胃的方法</h4>
+                <ul class="content-list">
+                    <li>舌头卷着，饮"长生酒"</li>
+                    <li>按摩足三里穴</li>
+                    <li>每月艾灸足三里10次</li>
+                </ul>
+            </div>
+            <h3>喝水的原则</h3>
+            <div class="practice-step">
+                <h4>1. 不要牛饮</h4>
+                <ul class="content-list">
+                    <li>古人喝一口水，隔很久才咽</li>
+                    <li>茶道：先闻一闻，一点点抿</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>2. 给胃休息时间</h4>
+                <ul class="content-list">
+                    <li>不要一会儿喝一点</li>
+                    <li>谈四小时话，头一小时喝水，中间隔三小时再喝</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>3. 水分穴</h4>
+                <ul class="content-list">
+                    <li>肚脐上一寸（两横指以上）</li>
+                    <li>管水的"消化"</li>
+                    <li>喝太多水造成消化不良</li>
+                </ul>
+            </div>
+            <div class="example-title">【睡眠养生】</div>
+            <h3>睡眠的原则</h3>
+            <p><strong>头要凉贫血，脚心要热充血</strong></p>
+            <div class="practice-step">
+                <h4>1. 睡觉时间</h4>
+                <ul class="content-list">
+                    <li>最好晚上九点睡，最迟不过十点</li>
+                    <li>古人天一黑就睡，醒来练功</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>2. 枕头的作用</h4>
+                <ul class="content-list">
+                    <li>要用硬的（瓷的、瓦的、荞麦壳）</li>
+                    <li>不用棉花、鹅毛软枕头</li>
+                    <li>头部穴位自发寻找硬物按摩</li>
+                    <li>年岁大的人枕头要稍高</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>3. 热水洗脚</h4>
+                <ul class="content-list">
+                    <li>水要达到膝下</li>
+                    <li>洗到头部出汗才算起作用</li>
+                    <li>南方人洗得太浅（用小盆）</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>4. 睡前散步</h4>
+                <ul class="content-list">
+                    <li>脚是人体的第二心脏</li>
+                    <li>经常运动走路</li>
+                </ul>
+            </div>
+            <h3>卧式炼丹法</h3>
+            <div class="practice-step">
+                <h4>狮子王卧法</h4>
+                <ul class="content-list">
+                    <li>一条腿伸长，一条腿曲起来</li>
+                    <li>从鼻尖到脚尖，好像有一根弦</li>
+                    <li>意想把它一点一点慢慢拉长</li>
+                    <li>后背也一样</li>
+                    <li>好处：不压迫睾丸</li>
+                </ul>
+            </div>
+            <div class="practice-step">
+                <h4>不倒褡</h4>
+                <ul class="content-list">
+                    <li>"寤寐一如"——像醒着，又像睡着</li>
+                    <li>将睡不睡</li>
+                    <li>有道行的和尚没有床，盘坐代替睡眠</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="section7" class="chapter-section">
+            <h2>七、重要问答摘录</h2>
+            <div class="qa-item">
+                <p class="qa-question">问1：什么是"抽扁血管"和"欠氧债"？</p>
+                <div class="qa-answer">
+                    <h4>抽扁血管：</h4>
+                    <ul class="content-list">
+                        <li>降阴符时不断呼气吐气（20-30分钟）</li>
+                        <li>一部分血管被抽扁</li>
+                        <li>人为造成体内"负压现象"</li>
+                    </ul>
+                    <h4>欠氧债：</h4>
+                    <ul class="content-list">
+                        <li>大量吐出二氧化碳</li>
+                        <li>但也把一部分氧气吐出</li>
+                        <li>造成血液里缺氧</li>
+                    </ul>
+                    <h4>作用：</h4>
+                    <blockquote><p>"到了炼丹的下一个阶段，主要要注意吸气，而且一直以吸气为主；但是，如果你不'欠氧债'，这种吸气很难吸长，也很难屏息，甚至止息。但如果你'欠氧债'，体内就急需供氧，所以就急需要吸气，这时候你长吸并且停息，血管就恢复了，这就是欲升先降、欲得先舍。"</p></blockquote>
+                </div>
+            </div>
+            <div class="qa-item">
+                <p class="qa-question">问2：如何意想"快意"？</p>
+                <div class="qa-answer">
+                    <h4>快意不是意想出来的：</h4>
+                    <ul class="content-list">
+                        <li>盘腿打坐，上身重心压在会阴上</li>
+                        <li>腰拔直，头轻顶，收下巴，收小腹</li>
+                        <li>自然重心压在会阴，立刻有快意</li>
+                    </ul>
+                    <h4>不同情况：</h4>
+                    <ul class="content-list">
+                        <li>年轻精满气足：意守下丹田就有快意</li>
+                        <li>漏体之人或中年人精气不足：意想小腹内开合</li>
+                        <li>低血压：意想上丹田窍</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="qa-item">
+                <p class="qa-question">问3：如何掌握练功时间？</p>
+                <div class="qa-answer">
+                    <h4>不要看钟表：</h4>
+                    <ul class="content-list">
+                        <li>顺其自然</li>
+                        <li>人体生物钟很准</li>
+                        <li>老看钟表就分心了</li>
+                    </ul>
+                    <h4>判断标准：</h4>
+                    <ul class="content-list">
+                        <li>降阴：小腿出汗就算合格</li>
+                        <li>升阳：阳举将泄就算成功</li>
+                    </ul>
+                    <h4>时间比例：</h4>
+                    <ul class="content-list">
+                        <li>降阴30分钟，升阳60分钟</li>
+                        <li>升阳时间是降阴的一倍</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="qa-item">
+                <p class="qa-question">问4：拍手功怎么练？</p>
+                <div class="qa-answer">
+                    <h4>三种方法：</h4>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead><tr><th>方法</th><th>做法</th><th>特点</th></tr></thead>
+                            <tbody>
+                                <tr><td>实心掌</td><td>十指张开，手掌对手掌，手指对手指用力拍</td><td>打击面最大，刺激力度最大</td></tr>
+                                <tr><td>空心掌</td><td>手掌弓起，只拍到手指尖及手掌边缘</td><td>减少噪音，力道减弱</td></tr>
+                                <tr><td>局部拍手</td><td>右手拍左手，左手拍右手，拍手心拍手背</td><td>针对性刺激</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <h4>注意事项：</h4>
+                    <ul class="content-list">
+                        <li>不宜吃饱饭时拍（妨碍消化）</li>
+                        <li>饭后过半小时再拍</li>
+                        <li>选择无人或空旷地方</li>
+                        <li>或用空心掌降低声音</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="qa-item">
+                <p class="qa-question">问5：胃病怎么调养？</p>
+                <div class="qa-answer">
+                    <h4>病因：</h4>
+                    <ul class="content-list">
+                        <li>东西吃得太快</li>
+                        <li>一边喝水一边吃东西</li>
+                        <li>狼吞虎咽，唾液不够</li>
+                        <li>胃酸腐蚀胃壁</li>
+                    </ul>
+                    <h4>调养方法：</h4>
+                    <ol class="step-list">
+                        <li>细嚼慢咽（每口嚼100下）</li>
+                        <li>干湿分吃</li>
+                        <li>舌头卷着，饮"长生酒"</li>
+                        <li>按摩足三里穴</li>
+                        <li>每月艾灸足三里10次</li>
+                    </ol>
+                    <h4>例子：</h4>
+                    <blockquote><p>"当年我患的是十二指肠溃疡，便血，很痛苦。当我得知这个方法后，就改变了自己的饮食习惯。吃一个烧饼，吃一块到嘴里，这一小块烧饼，我要在嘴里嚼一百下。'文革'的时候，我住牛棚，一顿的伙食是两个窝窝头，其他的人饿极了，窝窝头一到手，两三口就吞下去，结果大便拉出来的还是窝头；我不是的，咬一口，含在嘴里嚼一百下，这样慢慢地嚼，混着足够多的唾液，咽下去中和胃酸，我拉出的大便量很少，十二指肠溃疡也没事了。"</p></blockquote>
+                </div>
+            </div>
+            <div class="qa-item">
+                <p class="qa-question">问6：口干舌燥怎么办？</p>
+                <div class="qa-answer">
+                    <ul class="content-list">
+                        <li>舌头卷着，抵上颚</li>
+                        <li>产生唾液，吞咽</li>
+                        <li>不要大口喝水</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="section8" class="chapter-section">
+            <h2>八、本编核心要点总结</h2>
+            <h3>金丹大道四阶段</h3>
+            <div class="flow-diagram"><pre>炼精化气 → 炼气化神 → 炼神还虚 → 炼虚合道
+（筑基）     （结丹）      （出神）     （合道）</pre></div>
+            <h3>修炼次第</h3>
+            <div class="flow-diagram"><pre>收心止念 → 活子时 → 正子时 → 采药 → 马阴藏相 → 丹道周天 → 婴儿显形 → 出神 → 炼虚合道</pre></div>
+            <h3>采药四字诀</h3>
+            <div class="flow-diagram"><pre>吸、提、嘬、闭</pre></div>
+            <h3>关键验证点</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead><tr><th>阶段</th><th>验证</th></tr></thead>
+                    <tbody>
+                        <tr><td>活子时</td><td>无欲兴阳</td></tr>
+                        <tr><td>正子时</td><td>酥麻胀满，胎息现象</td></tr>
+                        <tr><td>马阴藏相</td><td>生殖器收缩如孩童</td></tr>
+                        <tr><td>阳光三现</td><td>眉间三次闪光</td></tr>
+                        <tr><td>玉液还丹</td><td>甘甜液体从颚下降</td></tr>
+                        <tr><td>六根震动</td><td>两肾如汤煎等</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3>断淫方法比较</h3>
+            <div class="flow-diagram"><pre>佛家显宗（不净观）→ 难
+藏密（双修）→ 快但危险
+道家清修（采药法）→ 精要、方便、无弊病 ✓</pre></div>
+            <h3>饮食睡眠要点</h3>
+            <h4>吃饭：</h4>
+            <ul class="content-list">
+                <li>细嚼慢咽（100下）</li>
+                <li>干湿分吃</li>
+                <li>饮长生酒</li>
+            </ul>
+            <h4>睡觉：</h4>
+            <ul class="content-list">
+                <li>头凉脚热</li>
+                <li>九点睡，最迟十点</li>
+                <li>硬枕头</li>
+                <li>热水洗脚到膝下</li>
+            </ul>
+        </section>
+
+        <section id="section9" class="chapter-section">
+            <h2>九、金句摘录</h2>
+            <div class="golden-quote"><p><strong>1.</strong> "识神退位，元神出位。"</p></div>
+            <div class="golden-quote"><p><strong>2.</strong> "我命由我不由天。" ——张伯端《悟真篇》</p></div>
+            <div class="golden-quote"><p><strong>3.</strong> "无不心地用功夫。"</p></div>
+            <div class="golden-quote"><p><strong>4.</strong> "顺则排精而生人，逆取则成仙。"</p></div>
+            <div class="golden-quote"><p><strong>5.</strong> "有欲观其窍，无欲观其妙。" ——《道德经》</p></div>
+            <div class="golden-quote"><p><strong>6.</strong> "虚其心，实其腹。" ——《道德经》</p></div>
+            <div class="golden-quote"><p><strong>7.</strong> "玄之又玄，众妙之门。" ——《道德经》</p></div>
+            <div class="golden-quote"><p><strong>8.</strong> "宁度畜牲不度人，不是真人莫乱传。" ——吕洞宾</p></div>
+            <div class="golden-quote"><p><strong>9.</strong> "苦劝人修人不修，反将恩德化为仇！" ——吕洞宾</p></div>
+            <div class="golden-quote"><p><strong>10.</strong> "烦恼即菩提。"</p></div>
+            <div class="golden-quote"><p><strong>11.</strong> "天大、地大，不如我心胸大；命好、运好，不如我心情好。"</p></div>
+            <div class="golden-quote"><p><strong>12.</strong> "无烦无恼即成仙。"</p></div>
+        </section>
+
+        <div class="chapter-section" style="background: #f5f0ea;">
+            <p style="color: #888; font-size: 0.9rem; margin: 0;"><em>整理说明：本文档基于《呼吸之间》第五编内容整理，保留原文核心观点和举例，以理论+举例的方式呈现，便于理解和实修参考。本编为全书最核心的金丹大道修炼指南，涉及具体修炼方法，建议在明师指导下实修。</em></p>
+        </div>
+
+        <div style="text-align: center; margin: 2rem 0;">
+            <a href="chapters.html" class="back-link">← 返回各编精要</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

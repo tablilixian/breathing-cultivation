@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金丹修炼体验 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* 金丹修炼体验页面专用样式 */
+        .experience-intro {
+            background: linear-gradient(135deg, #f5f0ea 0%, #e8e0d8 100%);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-left: 5px solid #8B4513;
+        }
+
+        .experience-intro h2 {
+            color: #8B4513;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .experience-intro p {
+            color: #5a3e28;
+            margin-bottom: 0.8rem;
+            line-height: 1.8;
+        }
+
+        .experience-intro ul {
+            color: #5a3e28;
+            margin-left: 1.5rem;
+        }
+
+        .experience-intro li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* 安全提醒框 */
+        .safety-reminder {
+            background: linear-gradient(135deg, #fff8f0 0%, #ffecd2 100%);
+            border: 2px solid #e65100;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .safety-reminder::before {
+            content: "⚠️";
+            font-size: 2rem;
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+            opacity: 0.3;
+        }
+
+        .safety-reminder h3 {
+            color: #e65100;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        .safety-reminder p {
+            color: #bf360c;
+            margin-bottom: 0.5rem;
+        }
+
+        /* 体验卡片网格 */
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .experience-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(139, 69, 19, 0.1);
+            padding: 1.8rem;
+            position: relative;
+            transition: all 0.3s ease;
+            border: 1px solid #e8e0d8;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .experience-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(139, 69, 19, 0.15);
+            border-color: #D4A574;
+        }
+
+        /* 时长徽章 */
+        .duration-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+            color: #FAF8F5;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            align-self: flex-start;
+        }
+
+        .duration-badge.short {
+            background: linear-gradient(135deg, #4caf50 0%, #66bb6a 100%);
+        }
+
+        .duration-badge.medium {
+            background: linear-gradient(135deg, #ff9800 0%, #ffb74d 100%);
+        }
+
+        .duration-badge.long {
+            background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+        }
+
+        .duration-badge.extreme {
+            background: linear-gradient(135deg, #5e35b1 0%, #7e57c2 100%);
+        }
+
+        /* 难度指示器 */
+        .difficulty-indicator {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: auto;
+            padding-top: 1rem;
+            border-top: 1px dashed #e0d5c8;
+        }
+
+        .difficulty-label {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .difficulty-level {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .difficulty-level.beginner {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .difficulty-level.intermediate {
+            background-color: #fff3e0;
+            color: #e65100;
+        }
+
+        .difficulty-level.advanced {
+            background-color: #ffebee;
+            color: #c62828;
+        }
+
+        /* 卡片标题和描述 */
+        .experience-card h3 {
+            color: #8B4513;
+            font-size: 1.25rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .experience-card .subtitle {
+            color: #D4A574;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .experience-card .description {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 1.2rem;
+            flex-grow: 1;
+        }
+
+        /* 体验内容列表 */
+        .experience-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 1.2rem 0;
+        }
+
+        .experience-features li {
+            padding-left: 1.2rem;
+            position: relative;
+            margin-bottom: 0.4rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .experience-features li::before {
+            content: "◆";
+            position: absolute;
+            left: 0;
+            color: #D4A574;
+            font-size: 0.6rem;
+            top: 0.3rem;
+        }
+
+        /* 链接按钮 */
+        .experience-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+            color: #FAF8F5;
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.2s ease;
+            margin-top: auto;
+        }
+
+        .experience-link:hover {
+            background: linear-gradient(135deg, #A0522D 0%, #8B4513 100%);
+            color: #FAF8F5;
+            text-decoration: none;
+            transform: scale(1.02);
+        }
+
+        /* 面包屑导航 */
+        .breadcrumb {
+            margin-bottom: 1.2rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+
+        .breadcrumb a {
+            color: #8B4513;
+        }
+
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+
+        /* 页面标题区域 */
+        .page-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 1.5rem 0;
+            border-bottom: 2px solid #e8e0d8;
+        }
+
+        .page-header h1 {
+            font-size: 2rem;
+            color: #8B4513;
+            margin-bottom: 0.5rem;
+        }
+
+        .page-header .tagline {
+            color: #D4A574;
+            font-size: 1.1rem;
+        }
+
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            .experience-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .experience-intro {
+                padding: 1.5rem;
+            }
+
+            .safety-reminder::before {
+                font-size: 1.5rem;
+                top: 0.8rem;
+                right: 1rem;
+            }
+
+            .page-header h1 {
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .experience-card {
+                padding: 1.3rem;
+            }
+
+            .duration-badge {
+                font-size: 0.85rem;
+                padding: 0.3rem 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="experience.html" class="active">金丹体验</a></li>
+                <li><a href="chapters.html">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <main class="main-content">
+
+        <!-- 面包屑导航 -->
+        <nav class="breadcrumb">
+            <a href="../index.html">首页</a> &gt; <span style="color:#8B4513;">金丹修炼体验</span>
+        </nav>
+
+        <!-- 页面标题 -->
+        <div class="page-header">
+            <h1>金丹修炼体验</h1>
+            <p class="tagline">循序渐进，体验金丹大道的奥秘</p>
+        </div>
+
+        <!-- 安全提醒 -->
+        <div class="safety-reminder">
+            <h3>⚠️ 重要安全提醒</h3>
+            <p><strong>金丹大道需师承口授，深入修炼务必寻求明师指导。</strong></p>
+            <p>以下体验内容仅供入门参考，帮助您了解金丹修炼的基本流程和方法。实际修炼中如有任何不适，请立即停止并咨询专业人士。</p>
+            <p>所有体验版本均包含详细的安全注意事项，请在开始修炼前仔细阅读。</p>
+        </div>
+
+        <!-- 介绍区域 -->
+        <div class="experience-intro">
+            <h2>关于金丹修炼体验</h2>
+            <p>本系列体验基于《呼吸之间》——李谨伯 著，将金丹修炼的完整流程分解为不同时长的渐进式体验。无论您有多少时间，都可以找到适合自己的修炼方案。</p>
+            <ul>
+                <li><strong>循序渐进：</strong>从1小时入门体验到1周系统修炼，难度逐步提升</li>
+                <li><strong>灵活选择：</strong>根据您的可用时间选择适合的版本</li>
+                <li><strong>深度体验：</strong>时间越长，可体验的修炼内容越深入</li>
+                <li><strong>安全第一：</strong>每个版本都包含详细的安全提醒和注意事项</li>
+            </ul>
+            <p style="margin-top: 1rem; color: #8B4513; font-weight: 600;">建议初次体验者从"1小时体验版"开始，逐步深入。</p>
+        </div>
+
+        <!-- 体验版本卡片网格 -->
+        <h2 class="section-title">选择您的修炼体验</h2>
+        <div class="experience-grid">
+
+            <!-- 1小时体验版 -->
+            <div class="experience-card">
+                <span class="duration-badge short">1小时</span>
+                <h3>入门体验版</h3>
+                <p class="subtitle">感受修炼的第一扇门</p>
+                <p class="description">适合初次接触金丹修炼的初学者，体验基础的调身、调息、调心方法。</p>
+                <ul class="experience-features">
+                    <li>七支坐法基础姿势</li>
+                    <li>呼吸调整入门</li>
+                    <li>初步静心体验</li>
+                    <li>正身法要领学习</li>
+                </ul>
+                <div class="difficulty-indicator">
+                    <span class="difficulty-label">难度：</span>
+                    <span class="difficulty-level beginner">入门</span>
+                </div>
+                <a href="experience-1h.html" class="experience-link">开始体验</a>
+            </div>
+
+            <!-- 2小时体验版 -->
+            <div class="experience-card">
+                <span class="duration-badge short">2小时</span>
+                <h3>深度体验版</h3>
+                <p class="subtitle">深入静心的世界</p>
+                <p class="description">在入门基础上加深体验，学习返听法和初步的降阴升阳方法。</p>
+                <ul class="experience-features">
+                    <li>七支坐法完整练习</li>
+                    <li>返听法（观音耳根法门）</li>
+                    <li>延长呼气法体验</li>
+                    <li>初步入静状态</li>
+                </ul>
+                <div class="difficulty-indicator">
+                    <span class="difficulty-label">难度：</span>
+                    <span class="difficulty-level beginner">入门</span>
+                </div>
+                <a href="experience-2h.html" class="experience-link">开始体验</a>
+            </div>
+
+            <!-- 半天体验版 -->
+            <div class="experience-card">
+                <span class="duration-badge medium">4小时</span>
+                <h3>半日闭关版</h3>
+                <p class="subtitle">半日静坐，体悟静字</p>
+                <p class="description">半日时间的闭关体验，完整体验筑基阶段的核心功法。</p>
+                <ul class="experience-features">
+                    <li>完整的调身、调息、调心</li>
+                    <li>降阴升阳完整流程</li>
+                    <li>意守下丹田体验</li>
+                    <li>收功与散步要领</li>
+                </ul>
+                <div class="difficulty-indicator">
+                    <span class="difficulty-label">难度：</span>
+                    <span class="difficulty-level intermediate">进阶</span>
+                </div>
+                <a href="experience-half.html" class="experience-link">开始体验</a>
+            </div>
+
+            <!-- 1天体验版 -->
+            <div class="experience-card">
+                <span class="duration-badge medium">1天</span>
+                <h3>整日修炼版</h3>
+                <p class="subtitle">一日修炼，一日收获</p>
+                <p class="description">完整一天的修炼安排，体验从晨起到暮息的完整修炼节奏。</p>
+                <ul class="experience-features">
+                    <li>子时与午时修炼时机</li>
+                    <li>全天候正身法保持</li>
+                    <li>多次打坐与间歇</li>
+                    <li>日常修炼要点实践</li>
+                </ul>
+                <div class="difficulty-indicator">
+                    <span class="difficulty-label">难度：</span>
+                    <span class="difficulty-level intermediate">进阶</span>
+                </div>
+                <a href="experience-1d.html" class="experience-link">开始体验</a>
+            </div>
+
+            <!-- 2天体验版 -->
+            <div class="experience-card">
+                <span class="duration-badge long">2天</span>
+                <h3>周末闭关版</h3>
+                <p class="subtitle">周末两日，闭关修炼</p>
+                <p class="description">完整的周末两天闭关体验，系统学习筑基阶段的核心功法。</p>
+                <ul class="experience-features">
+                    <li>完整的筑基修炼流程</li>
+                    <li>活子时与正子时体验</li>
+                    <li>采药法初步了解</li>
+                    <li>完整的饮食起居安排</li>
+                </ul>
+                <div class="difficulty-indicator">
+                    <span class="difficulty-label">难度：</span>
+                    <span class="difficulty-level advanced">深入</span>
+                </div>
+                <a href="experience-2d.html" class="experience-link">开始体验</a>
+            </div>
+
+            <!-- 1周体验版 -->
+            <div class="experience-card">
+                <span class="duration-badge extreme">1周</span>
+                <h3>系统修炼版</h3>
+                <p class="subtitle">七日修炼，系统入门</p>
+                <p class="description">一周时间的系统修炼体验，循序渐进地深入学习金丹修炼的完整方法。</p>
+                <ul class="experience-features">
+                    <li>七日渐进式修炼计划</li>
+                    <li>完整筑基功法系统学习</li>
+                    <li>每日修炼重点与目标</li>
+                    <li>建立个人修炼习惯</li>
+                </ul>
+                <div class="difficulty-indicator">
+                    <span class="difficulty-label">难度：</span>
+                    <span class="difficulty-level advanced">深入</span>
+                </div>
+                <a href="experience-1w.html" class="experience-link">开始体验</a>
+            </div>
+
+        </div>
+
+        <!-- 补充说明 -->
+        <div class="card">
+            <h3>如何选择适合的体验版本</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>您的情况</th>
+                            <th>推荐版本</th>
+                            <th>理由</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>初次接触金丹修炼</td>
+                            <td>1小时体验版</td>
+                            <td>了解基础，建立初步体验</td>
+                        </tr>
+                        <tr>
+                            <td>有一定静坐基础</td>
+                            <td>2小时或半天版</td>
+                            <td>可以体验更深入的功法</td>
+                        </tr>
+                        <tr>
+                            <td>周末有空闲时间</td>
+                            <td>周末闭关版</td>
+                            <td>完整体验闭关修炼</td>
+                        </tr>
+                        <tr>
+                            <td>希望系统学习</td>
+                            <td>1周系统版</td>
+                            <td>循序渐进，建立修炼习惯</td>
+                        </tr>
+                        <tr>
+                            <td>上班族日常修炼</td>
+                            <td>1小时或2小时版</td>
+                            <td>适合日常时间安排</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>修炼前的准备</h3>
+            <div class="warning-box">
+                <strong>环境准备</strong>
+                <ul>
+                    <li>选择安静、通风良好的房间</li>
+                    <li>准备坐垫或打坐垫</li>
+                    <li>关闭手机或调至静音</li>
+                    <li>准备薄毯（打坐时盖膝盖）</li>
+                </ul>
+            </div>
+            <div class="warning-box">
+                <strong>身体准备</strong>
+                <ul>
+                    <li>穿着宽松舒适的衣服</li>
+                    <li>修炼前不宜过饱或过饿</li>
+                    <li>提前排空大小便</li>
+                    <li>保持身心放松</li>
+                </ul>
+            </div>
+            <div class="note-box">
+                <strong>心理准备</strong>
+                <ul>
+                    <li>放下杂念，专注于当下</li>
+                    <li>不要急于求成，循序渐进</li>
+                    <li>如有不适立即停止</li>
+                    <li>保持平和的心态</li>
+                </ul>
+            </div>
+        </div>
+
+        <blockquote>
+            <p>"致虚极，守静笃。万物并作，吾以观复。"</p>
+            <cite>—— 《道德经》第十六章</cite>
+        </blockquote>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>本站内容基于《呼吸之间》整理，仅供入门体验参考</p>
+        <p>金丹大道需师承口授，深入修炼务必寻求明师指导</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

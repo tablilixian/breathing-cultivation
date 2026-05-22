@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第四编：怎样调整呼吸 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 页面标题 ===== */
+        .page-title {
+            margin-bottom: 0.5rem;
+        }
+        .page-subtitle {
+            color: #D4A574;
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* ===== 章节卡片样式 ===== */
+        .chapter-section {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+        .chapter-section h2 {
+            font-size: 1.4rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #D4A574;
+        }
+        .chapter-section h3 {
+            font-size: 1.2rem;
+            color: #8B4513;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+        .chapter-section h4 {
+            font-size: 1.05rem;
+            color: #a0522d;
+            margin-top: 1.2rem;
+            margin-bottom: 0.6rem;
+        }
+
+        /* ===== 总览区域 ===== */
+        .overview-box {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+        .overview-box h2 {
+            color: #8B4513;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        .overview-box p {
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 0;
+        }
+
+        /* ===== 理论框 ===== */
+        .theory-box {
+            background: linear-gradient(135deg, #f5f0ea, #ede5d8);
+            border-left: 4px solid #8B4513;
+            border-radius: 0 8px 8px 0;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .theory-box h4 {
+            color: #8B4513;
+            margin-top: 0;
+            margin-bottom: 0.8rem;
+        }
+
+        /* ===== 例子标题 ===== */
+        .example-title {
+            background: #f0e8de;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            margin: 1.2rem 0 0.8rem 0;
+            font-weight: 600;
+            color: #8B4513;
+        }
+
+        /* ===== 方法卡片 ===== */
+        .method-card {
+            background: #fff;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .method-card h4 {
+            background: #8B4513;
+            color: #fff;
+            margin: -1.2rem -1.5rem 1rem -1.5rem;
+            padding: 0.6rem 1.5rem;
+            border-radius: 8px 8px 0 0;
+        }
+        .method-card ul {
+            margin-bottom: 0;
+        }
+
+        /* ===== 问答部分 ===== */
+        .qa-item {
+            background: #fff;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .qa-question {
+            font-weight: 600;
+            color: #8B4513;
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+        .qa-answer {
+            padding-left: 1rem;
+            border-left: 3px solid #D4A574;
+        }
+
+        /* ===== 金句摘录 ===== */
+        .golden-quote {
+            background: linear-gradient(135deg, #fff8f0, #f5ebe0);
+            border: 1px solid #D4A574;
+            border-radius: 8px;
+            padding: 1rem 1.5rem;
+            margin: 0.8rem 0;
+            font-style: italic;
+        }
+        .golden-quote strong {
+            color: #8B4513;
+        }
+
+        /* ===== 流程图样式 ===== */
+        .flow-diagram {
+            background: #f5f0ea;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+            text-align: center;
+        }
+        .flow-diagram pre {
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            text-align: left;
+            display: inline-block;
+        }
+
+        /* ===== 返回链接 ===== */
+        .back-link {
+            display: inline-block;
+            background: #8B4513;
+            color: #fff;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background 0.2s;
+        }
+        .back-link:hover {
+            background: #D4A574;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* ===== 目录导航 ===== */
+        .toc {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+        .toc h2 {
+            font-size: 1.2rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #e0d5c8;
+            padding-bottom: 0.5rem;
+        }
+        .toc-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            columns: 2;
+            column-gap: 2rem;
+        }
+        .toc-list li {
+            margin-bottom: 0.5rem;
+            break-inside: avoid;
+        }
+        .toc-list a {
+            color: #555;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .toc-list a:hover {
+            color: #8B4513;
+        }
+
+        /* ===== 核心要点 ===== */
+        .core-point {
+            background: linear-gradient(135deg, #fff8f0, #faf5ef);
+            border: 2px solid #D4A574;
+            border-radius: 8px;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .core-point strong {
+            color: #8B4513;
+        }
+
+        /* ===== 列表样式增强 ===== */
+        .content-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0.8rem 0;
+        }
+        .content-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .content-list li::before {
+            content: "●";
+            position: absolute;
+            left: 0;
+            color: #8B4513;
+            font-size: 0.7rem;
+            top: 0.35rem;
+        }
+
+        /* ===== 步骤列表 ===== */
+        .step-list {
+            counter-reset: step-counter;
+            list-style: none;
+            padding-left: 0;
+            margin: 1rem 0;
+        }
+        .step-list li {
+            position: relative;
+            padding-left: 2.5rem;
+            margin-bottom: 0.6rem;
+            counter-increment: step-counter;
+        }
+        .step-list li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1.8rem;
+            height: 1.8rem;
+            background: #8B4513;
+            color: #fff;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 1.8rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* ===== 手机适配 ===== */
+        @media (max-width: 768px) {
+            .chapter-section {
+                padding: 1.2rem 1.5rem;
+            }
+            .toc-list {
+                columns: 1;
+            }
+        }
+        @media (max-width: 480px) {
+            .chapter-section {
+                padding: 1rem;
+                border-radius: 8px;
+            }
+            .overview-box {
+                padding: 1rem;
+                border-radius: 8px;
+            }
+            .method-card {
+                padding: 1rem;
+            }
+            .method-card h4 {
+                margin: -1rem -1rem 1rem -1rem;
+                padding: 0.5rem 1rem;
+            }
+            .qa-item {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html" class="active">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主内容 -->
+    <main class="main-content">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="chapters.html">各编精要</a>
+            <span>&gt;</span>
+            第四编：怎样调整呼吸
+        </div>
+
+        <h1 class="page-title">第四编《怎样调整呼吸》重点整理</h1>
+        <p class="page-subtitle">呼吸法门专论 · 调息吐纳胎息 · 实修操作指南</p>
+
+        <!-- 目录导航 -->
+        <nav class="toc">
+            <h2>本章目录</h2>
+            <ul class="toc-list">
+                <li><a href="#section1">一、呼吸的基本原理</a></li>
+                <li><a href="#section2">二、调息的基本要求</a></li>
+                <li><a href="#section3">三、七种呼吸法门</a></li>
+                <li><a href="#section4">四、胎息法</a></li>
+                <li><a href="#section5">五、差额呼吸法（安般法门）</a></li>
+                <li><a href="#section6">六、呼吸与癌症防治</a></li>
+                <li><a href="#section7">七、重要问答摘录</a></li>
+                <li><a href="#section8">八、本编核心要点总结</a></li>
+                <li><a href="#section9">九、金句摘录</a></li>
+            </ul>
+        </nav>
+
+        <!-- ==================== 总览 ==================== -->
+        <div class="overview-box">
+            <h2>本编概述</h2>
+            <p>第四编是全书的<strong>呼吸法门专论</strong>，系统讲解了调息、吐纳、胎息等呼吸修炼方法。核心观点是：<strong>呼吸是修道的重要法门，通过调息可以控制自主神经，达到入静入定的目的</strong>。本编详细介绍了多种呼吸方法及其治病功效，是实修操作的重要指南。</p>
+        </div>
+
+        <!-- ==================== 第一节 ==================== -->
+        <section id="section1" class="chapter-section">
+            <h2>一、呼吸的基本原理</h2>
+
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>呼吸与自主神经密切相关，正确的呼吸方法可以防病治病，延年益寿。</p>
+                
+                <h4>三种气的区分：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>气的类型</th>
+                                <th>别名</th>
+                                <th>特点</th>
+                                <th>能否修炼</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>后天气</td>
+                                <td>呼吸之气</td>
+                                <td>与空气打交道</td>
+                                <td>可练</td>
+                            </tr>
+                            <tr>
+                                <td>先天气</td>
+                                <td>生殖之气（炁）</td>
+                                <td>有性感的气</td>
+                                <td>可练（卫气）</td>
+                            </tr>
+                            <tr>
+                                <td>真气</td>
+                                <td>先天一炁</td>
+                                <td>宇宙本体动能</td>
+                                <td>只能养，不能练</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>重要概念：</h4>
+                <ul class="content-list">
+                    <li><strong>卫气：</strong>走表皮，可意领，练成内力、内功</li>
+                    <li><strong>荣气/营气：</strong>走经络血管，润泽脏腑，只能调不能练</li>
+                    <li><strong>真气：</strong>先天一炁，只能养不能想，一想就没有了</li>
+                </ul>
+            </div>
+
+            <div class="example-title">【举例说明】</div>
+
+            <h3>例子1：真气出现的过程</h3>
+            <blockquote>
+                <p>"真元之气不是自下丹田出，而是出自泥丸宫，'意'气和'神'炁会合刺激泥丸，这时候就来真气了，叫'神意相会冲击泥丸'，然后修道的人才正式修冲脉（中脉），这叫'真气归中'。"</p>
+            </blockquote>
+
+            <p><strong>过程：</strong></p>
+            <ol class="step-list">
+                <li>卷舌塞喉，咬紧牙关</li>
+                <li>息停脉住（入定）</li>
+                <li>万念化一念，一念化无念</li>
+                <li>识神退位，元神就位</li>
+                <li>神意相会冲击泥丸</li>
+                <li>真气出现，自动进入中脉</li>
+            </ol>
+
+            <h3>例子2：呼吸与寿命的关系</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>动物</th>
+                            <th>每分钟呼吸次数</th>
+                            <th>寿命</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>鸡</td>
+                            <td>30次</td>
+                            <td>12年</td>
+                        </tr>
+                        <tr>
+                            <td>鸭子</td>
+                            <td>28次</td>
+                            <td>16年</td>
+                        </tr>
+                        <tr>
+                            <td>狗</td>
+                            <td>24次</td>
+                            <td>20年</td>
+                        </tr>
+                        <tr>
+                            <td>牛</td>
+                            <td>20次</td>
+                            <td>32年</td>
+                        </tr>
+                        <tr>
+                            <td>大象</td>
+                            <td>18次</td>
+                            <td>60年</td>
+                        </tr>
+                        <tr>
+                            <td>人</td>
+                            <td>16次</td>
+                            <td>72岁</td>
+                        </tr>
+                        <tr>
+                            <td>乌龟</td>
+                            <td>2次</td>
+                            <td>200-500年</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <blockquote>
+                <p>"呼吸越慢的动物，寿命越长。"</p>
+            </blockquote>
+
+            <h3>例子3：历史人物的呼吸与寿命</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>人物</th>
+                            <th>呼吸方法</th>
+                            <th>寿命</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>释迦牟尼</td>
+                            <td>呼吸悠缓，静心无念</td>
+                            <td>79岁（前1028-前949年）</td>
+                        </tr>
+                        <tr>
+                            <td>老子</td>
+                            <td>"虚其心，实其腹，绵绵若存，用之不勤"</td>
+                            <td>160岁（前700-前540年）</td>
+                        </tr>
+                        <tr>
+                            <td>吴云青</td>
+                            <td>练内丹</td>
+                            <td>160岁（1838-1998年）</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ==================== 第二节 ==================== -->
+        <section id="section2" class="chapter-section">
+            <h2>二、调息的基本要求</h2>
+
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>调息要与调神同步进行，最终达到"闭息"、"止息"、"灭息定"的地步。</p>
+                
+                <h4>调息十四项要求：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>序号</th>
+                                <th>要求</th>
+                                <th>说明</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>匀、细、深、长</td>
+                                <td>呼吸自然</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>不用力</td>
+                                <td>轻、柔、慢、圆</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>不出声</td>
+                                <td>不想口鼻，仍要守窍</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>用鼻根、鼻窦</td>
+                                <td>哼气、吸气，不用鼻孔</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>腹部鼓瘪</td>
+                                <td>气脉打通后不需再练凸凹</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>小腹内收</td>
+                                <td>有肚子贴背的感觉</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td>发展到腰围呼吸</td>
+                                <td>再进一步到体呼吸（毛孔呼吸）</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>不想口鼻</td>
+                                <td>一想口鼻血压上升，会头晕</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td>意守中心</td>
+                                <td>下丹田、中丹田、上丹田、炁穴等</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td>想背后</td>
+                                <td>反观内照，想后不想前</td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td>阖目</td>
+                                <td>不要睁眼练调息</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td>身体高大</td>
+                                <td>不是缩小（采药时才感觉缩小）</td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td>腰颈伸直放松</td>
+                                <td>松圆、柔、轻、慢慢绵绵</td>
+                            </tr>
+                            <tr>
+                                <td>14</td>
+                                <td>守窍秘诀</td>
+                                <td>想丹田在轻微地开合呼吸</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>调息四忌：</h4>
+                <ul class="content-list">
+                    <li>喘气</li>
+                    <li>风息</li>
+                    <li>声息</li>
+                    <li>间断息</li>
+                </ul>
+            </div>
+
+            <div class="example-title">【举例说明】</div>
+
+            <h3>例子1：横膈膜堵塞</h3>
+            <blockquote>
+                <p>"常人的横膈膜上有许多小孔，通常都被吸入的粉尘堵死了。所以，常人之息只能及喉，而腹部呼吸压缩（不用大力）的同时守窍，可以打通气脉。"</p>
+            </blockquote>
+
+            <h3>例子2：腹式呼吸的比喻</h3>
+            <blockquote>
+                <p>"修道人的肚子好像皮囊风箱，肚子鼓起来，皮囊进气；然后慢慢放松，皮囊出气。"</p>
+            </blockquote>
+            <p><strong>橐龠</strong>（tuó yuè）：羊皮风箱的意思。</p>
+        </section>
+
+        <!-- ==================== 第三节 ==================== -->
+        <section id="section3" class="chapter-section">
+            <h2>三、七种呼吸法门</h2>
+
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>不同的呼吸方法适用于不同的病症，要根据体质和病情选择。</p>
+            </div>
+
+            <!-- 方法1 -->
+            <div id="method1" class="method-card">
+                <h4>1. 延长吸气法（升阳法）</h4>
+                
+                <p><strong>方法：</strong></p>
+                <ul class="content-list">
+                    <li>长吸，停一下，闭气</li>
+                    <li>不想吐气</li>
+                    <li>从鼻腭吸进去</li>
+                    <li>吸后停一下，闭气</li>
+                </ul>
+
+                <p><strong>适用病症：</strong></p>
+                <ul>
+                    <li>心肺功能衰弱、呼吸短促、哮喘</li>
+                    <li>代谢率低、体弱畏冷</li>
+                    <li>心肌衰弱、面色苍白</li>
+                    <li>血压低、常觉头晕</li>
+                    <li>脾肿大、贫血出血</li>
+                    <li>大小肠吸收功能差、腹泻水肿</li>
+                    <li>肾脏滤过率大、尿量过多</li>
+                    <li>膀胱括约肌松弛、尿失禁</li>
+                </ul>
+            </div>
+
+            <!-- 方法2 -->
+            <div id="method2" class="method-card">
+                <h4>2. 延长呼气法（降阴法）</h4>
+                
+                <p><strong>方法：</strong></p>
+                <ul class="content-list">
+                    <li>吸气时不想吸，只想小肚子</li>
+                    <li>呼气时自然慢慢呼出</li>
+                    <li>开始呼出3秒，练到16秒</li>
+                    <li>吐后闭气停不到1秒，已自然吸了</li>
+                </ul>
+
+                <p><strong>适用病症：</strong></p>
+                <ul>
+                    <li>紧张兴奋过度、血压升高</li>
+                    <li>思想过度、失眠</li>
+                    <li>甲亢、代谢率高、手烫足热</li>
+                    <li>便秘（吸收功能过强）</li>
+                    <li>消化不良、消化液分泌不足</li>
+                    <li>胆汁分泌不足、脂肪不易消化</li>
+                    <li>肾脏滤过率低、尿量少</li>
+                    <li>膀胱括约肌过度收缩、大小便不畅</li>
+                </ul>
+            </div>
+
+            <!-- 方法3 -->
+            <div id="method3" class="method-card">
+                <h4>3. 腹式深呼吸法（混合法）</h4>
+                
+                <p><strong>方法：</strong></p>
+                <ul class="content-list">
+                    <li>混合延长吸气法和延长呼气法</li>
+                    <li>呼气及吸气都须把气拉长</li>
+                </ul>
+
+                <p><strong>作用：</strong></p>
+                <ul>
+                    <li>同时增强交感神经及副交感神经</li>
+                    <li>使其保持兴奋而相互克制协调</li>
+                    <li>适用于一般没有特殊病因的疾病</li>
+                    <li>平时可作为强身防病之用</li>
+                </ul>
+            </div>
+
+            <!-- 方法4 -->
+            <div id="method4" class="method-card">
+                <h4>4. 吸闭呼气法</h4>
+                
+                <p><strong>方法：</strong></p>
+                <ul class="content-list">
+                    <li>吸气之后闭住气</li>
+                    <li>快速默念数字直至不能再闭</li>
+                    <li>自然呼气</li>
+                    <li>调整呼吸至气顺时再依样做至少十次</li>
+                </ul>
+
+                <p><strong>作用：</strong></p>
+                <ul>
+                    <li>功效和延长呼气法相同</li>
+                    <li>疗效比较强</li>
+                    <li>练屏息方法</li>
+                </ul>
+            </div>
+
+            <!-- 方法5 -->
+            <div id="method5" class="method-card">
+                <h4>5. 呼闭吸气法</h4>
+                
+                <p><strong>方法：</strong></p>
+                <ul class="content-list">
+                    <li>呼完气之后闭住气</li>
+                    <li>快速默念数字直至不能再闭</li>
+                    <li>吸气或任其自然吸气</li>
+                    <li>调整呼吸至气顺时再依样做至少十次</li>
+                </ul>
+
+                <p><strong>作用：</strong></p>
+                <ul>
+                    <li>功效和延长吸气法相同</li>
+                    <li>疗效比较强</li>
+                    <li>练屏息法</li>
+                </ul>
+            </div>
+
+            <!-- 方法6 -->
+            <div id="method6" class="method-card">
+                <h4>6. 肛呼吸法（海底生热安炉法）</h4>
+                
+                <p><strong>方法：</strong></p>
+                <ul class="content-list">
+                    <li>吸气之后闭住气</li>
+                    <li>用力收紧臀部肌肉</li>
+                    <li>用意把气往下压住腹部使之鼓胀</li>
+                    <li>闭气至不能再闭时呼气</li>
+                    <li>立刻放松所有收紧的肌肉</li>
+                    <li>肛门处就会有热感</li>
+                </ul>
+
+                <p><strong>作用：</strong></p>
+                <ul>
+                    <li>平时可作强身防病之用</li>
+                    <li>增强性腺功能</li>
+                    <li>治疗痔疮</li>
+                    <li>海底生热安炉</li>
+                </ul>
+            </div>
+
+            <!-- 方法7 -->
+            <div id="method7" class="method-card">
+                <h4>7. 锁颈呼吸法</h4>
+                
+                <p><strong>方法：</strong></p>
+                <ul class="content-list">
+                    <li>吸气之后闭住气</li>
+                    <li>肩部放松，下腭轻轻用力向内微收</li>
+                    <li>尽量挤压住颈部的甲状腺、喉头</li>
+                    <li>使颈部的肌肉拉紧</li>
+                    <li>头与颈接连处的神经有挤压的刺激</li>
+                    <li>闭气至不能再闭时呼气</li>
+                    <li>放松颈部收紧的肌肉</li>
+                </ul>
+
+                <p><strong>作用：</strong></p>
+                <ul>
+                    <li>强身防病</li>
+                    <li>增强神经功能</li>
+                    <li>神经衰弱之人很适合练此法</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== 第四节 ==================== -->
+        <section id="section4" class="chapter-section">
+            <h2>四、胎息法</h2>
+
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>胎息是炼内丹的重要方法，通过肚脐或毛孔呼吸，达到口鼻呼吸停止的境界。</p>
+                
+                <h4>胎息原理：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>要点</th>
+                                <th>说明</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>胎从伏气中结</td>
+                                <td>结胎靠胎息，不喘气，用肚脐收缩呼吸</td>
+                            </tr>
+                            <tr>
+                                <td>气从胎中息</td>
+                                <td>想自己是胎儿，在娘胎里靠胎脐喘气</td>
+                            </tr>
+                            <tr>
+                                <td>气入全身谓之生</td>
+                                <td>全身有麻胀运走、发热的感觉</td>
+                            </tr>
+                            <tr>
+                                <td>神去离形谓之死</td>
+                                <td>心神专注在脐内胎儿之脐在喘息</td>
+                            </tr>
+                            <tr>
+                                <td>知神念可以长生</td>
+                                <td>懂得不妄想，不用后天意念</td>
+                            </tr>
+                            <tr>
+                                <td>固守虚无以养神气</td>
+                                <td>保持身体放松，脑子不想事</td>
+                            </tr>
+                            <tr>
+                                <td>神行则气行</td>
+                                <td>神气本能地在身体内运行</td>
+                            </tr>
+                            <tr>
+                                <td>神住则气住</td>
+                                <td>神气一停，精气也停住不动</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>《胎息经》原文：</h4>
+                <blockquote>
+                    <p>"三十六咽，一咽为先。吐唯细细，纳唯绵绵。坐卧亦尔，行立坦然。戒于喧杂，忌以腥膻。假名胎息，实曰内丹。非唯治病，决定延年。久久行之，名列上仙。"</p>
+                </blockquote>
+
+                <h4>《胎息铭》：</h4>
+                <blockquote>
+                    <p>"三十六咽，一咽为先。吐唯细细，纳唯绵绵。坐卧亦尔，行立坦然。戒于喧杂，忌以腥膻。假名胎息，实曰内丹。非唯治病，决定延年。"</p>
+                </blockquote>
+            </div>
+
+            <div class="example-title">【举例说明】</div>
+
+            <h3>例子1：王重阳的胎息法</h3>
+            <blockquote>
+                <p>"学道无他，在于养气，心液下降，肾气上腾，至脾元（指黄庭），氤氲不散，则丹聚矣。"</p>
+            </blockquote>
+
+            <h3>例子2：马丹阳的胎息要诀</h3>
+            <blockquote>
+                <p>"夫道以无心为体，妄言为用，柔弱为本，清静为基。节饮食，绝思虑，静坐以调息，安寝以养气，心不驰则性定，形不劳则精全，神不扰则丹结。"</p>
+            </blockquote>
+
+            <h3>例子3：孙思邈的咽津法</h3>
+            <blockquote>
+                <p>"玉泉者，口中唾也，朝旦未起，早漱津令满口乃吞之。"</p>
+            </blockquote>
+            <p><strong>胎食：</strong>习漱舌下雨咽之，名曰胎食。</p>
+        </section>
+
+        <!-- ==================== 第五节 ==================== -->
+        <section id="section5" class="chapter-section">
+            <h2>五、差额呼吸法（安般法门）</h2>
+
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>差额呼吸（呼长吸短或吸长呼短）是修道的重要法门，佛教叫"安般法门"，道家叫吐纳法。</p>
+                
+                <h4>两种差额呼吸：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>方法</th>
+                                <th>名称</th>
+                                <th>适用</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>吸长呼短</td>
+                                <td>升阳法</td>
+                                <td>阴性病、阳虚、血压低</td>
+                            </tr>
+                            <tr>
+                                <td>呼长吸短</td>
+                                <td>降阴法</td>
+                                <td>阳性病、阴虚、高血压</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>呼吸与治病：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>病症类型</th>
+                                <th>脉象</th>
+                                <th>呼吸方法</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>阳性病</td>
+                                <td>太阳病、少阳病</td>
+                                <td>呼长吸短（降阴）</td>
+                            </tr>
+                            <tr>
+                                <td>阴性病</td>
+                                <td>少阴病、厥阴病</td>
+                                <td>吸长呼短（升阳）</td>
+                            </tr>
+                            <tr>
+                                <td>高血压</td>
+                                <td>—</td>
+                                <td>以呼为主</td>
+                            </tr>
+                            <tr>
+                                <td>低血压</td>
+                                <td>—</td>
+                                <td>以吸为主</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>修炼目标：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>阶段</th>
+                                <th>呼吸频率</th>
+                                <th>状态</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>常人</td>
+                                <td>每分钟16次</td>
+                                <td>普通</td>
+                            </tr>
+                            <tr>
+                                <td>初练</td>
+                                <td>吸4秒→16秒</td>
+                                <td>练习</td>
+                            </tr>
+                            <tr>
+                                <td>进阶</td>
+                                <td>每分钟2-4次</td>
+                                <td>炼内丹</td>
+                            </tr>
+                            <tr>
+                                <td>高阶</td>
+                                <td>息停脉住</td>
+                                <td>入定</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="example-title">【举例说明】</div>
+
+            <h3>例子1：毛主席游泳的呼吸</h3>
+            <blockquote>
+                <p>"毛主席在长江里游泳，他不是漂着的吗？他用的就是这个方法，他抢一口气，憋着，然后人就浮在水面上了。"</p>
+            </blockquote>
+
+            <h3>例子2：燕京大学教授的水上漂</h3>
+            <blockquote>
+                <p>"原先在昆明湖，燕京大学有个外国教授，能躺在水面上看报、抽烟，其实就是憋气、抢一口气而已。"</p>
+            </blockquote>
+
+            <h3>例子3：哼哈二将</h3>
+            <blockquote>
+                <p>"你们看庙里前面有两个护法神，叫'哼哈二将'，这就是训练呼吸的法门。"</p>
+            </blockquote>
+
+            <h3>例子4：陶玉玲与癌症</h3>
+            <blockquote>
+                <p>"陶玉玲成名了，但后来她还年轻时就得了口腔癌和乳腺癌，她就练这个——'吸吸呼停'；现在，她可能七十多了吧，还在电视里介绍这个'吸吸呼停'呢！她是个聪明人，实实在在修行，结果把握住了生命，没有开刀。"</p>
+            </blockquote>
+
+            <h3>例子5：户县道士的缠腰呼吸</h3>
+            <blockquote>
+                <p>"沿着陇海线，离西安七十多里地有一个村子，叫户县。当年这里曾经有一万多名道士，率领他们修丹道的人就是大名鼎鼎的王重阳。他们用一块黑布带，一丈多长，往腰间小腹下部这么一缠，只留肚子鼓出来，炼丹的时候，他们呼吸的声音在两里以外人们都听得见。"</p>
+            </blockquote>
+
+            <p><strong>缠腰呼吸的实用：</strong></p>
+            <ul class="content-list">
+                <li>爬山时缠腰不累</li>
+                <li>干重活时缠腰省力</li>
+                <li>武术家都用"腰里硬"缠腰</li>
+            </ul>
+        </section>
+
+        <!-- ==================== 第六节 ==================== -->
+        <section id="section6" class="chapter-section">
+            <h2>六、呼吸与癌症防治</h2>
+
+            <div class="theory-box">
+                <h4>【理论】</h4>
+                <p><strong>核心观点：</strong>呼吸法门可以防治癌症，通过"吸吸呼停"的方法，让体内生热，而癌细胞怕热。</p>
+                
+                <h4>原理：</h4>
+                <ul class="content-list">
+                    <li>延长吸来呼吸</li>
+                    <li>意守相应病患部位</li>
+                    <li>让身体局部温度升高</li>
+                    <li>癌细胞在特定温度下不能存活</li>
+                    <li>卫气可以运用意念引领，护卫身体</li>
+                </ul>
+            </div>
+
+            <div class="example-title">【举例说明】</div>
+
+            <h3>例子1：北安河癌症医院</h3>
+            <blockquote>
+                <p>"原来在北京北安河九王坟处曾开过一家防癌治癌的医院，前后开了七年，我当时兼任医院院长，防癌治癌就是用这种方法。"</p>
+            </blockquote>
+
+            <h3>例子2：菲律宾医生的发现</h3>
+            <blockquote>
+                <p>"有一次我在菲律宾讲课，讲完了以后来了一个医生，他说你讲的怎么跟我治病的方法一样，我这一生治病都是用呼吸法门的。他写了很多书，要送给我，我说这是中国老祖宗的东西。"</p>
+            </blockquote>
+
+            <div class="caution-box">
+                <strong>癌症患者的三大死因：</strong>
+                <ol>
+                    <li>疼死的</li>
+                    <li>饿死的（不想吃东西，丧失生存意志）</li>
+                    <li>吓死的（觉得自己被判死刑，完全放弃）</li>
+                </ol>
+            </div>
+
+            <div class="core-point">
+                <strong>治疗关键：</strong>
+                <ol>
+                    <li>解除害怕的问题</li>
+                    <li>有人指导练呼吸</li>
+                    <li>通过呼吸把能量渗透进去</li>
+                    <li>免疫系统逐渐修复</li>
+                    <li>人体自身能够对付癌细胞</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ==================== 第七节 ==================== -->
+        <section id="section7" class="chapter-section">
+            <h2>七、重要问答摘录</h2>
+
+            <!-- 问答1 -->
+            <div class="qa-item">
+                <p class="qa-question">问1：止息之前，是呼气之后止好，还是吸气之后止好？</p>
+                <div class="qa-answer">
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>情况</th>
+                                    <th>方法</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>刚开始炼丹</td>
+                                    <td>呼完气以后止息</td>
+                                </tr>
+                                <tr>
+                                    <td>防治癌症</td>
+                                    <td>吸完停，"吸吸停呼"</td>
+                                </tr>
+                                <tr>
+                                    <td>现代人</td>
+                                    <td>先练呼气止息比较好</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><strong>原因：</strong></p>
+                    <blockquote>
+                        <p>"现代的人心太切比较想速成，体内积累了那么多垃圾和毒素，先不舍出去，练什么都受影响。一上来先拼命吸，说是要把所有的好东西都吸进来，体内不好的那些东西堵在里面，恐怕外面的好东西被挡了道也进不来。"</p>
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- 问答2 -->
+            <div class="qa-item">
+                <p class="qa-question">问2：调息的时候，停止呼吸的时间长了，对其他器官有没有坏处？</p>
+                <div class="qa-answer">
+                    <p>不会！但方法不当会头晕胸闷。</p>
+                    <p><strong>注意：</strong></p>
+                    <ul class="content-list">
+                        <li>思维需要配合</li>
+                        <li>意想在下面，别想上面</li>
+                        <li>想上面血压会升高，会头晕胸闷</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问答3 -->
+            <div class="qa-item">
+                <p class="qa-question">问3：最后练到可以毛发呼吸以后，口鼻是不是就没有用了？</p>
+                <div class="qa-answer">
+                    <ul class="content-list">
+                        <li>基本上口鼻呼吸是不用了，闭息了</li>
+                        <li>炼丹最后要做到止息</li>
+                        <li>能入水不溺</li>
+                        <li>千万别硬来，否则会头晕胸闷</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问答4 -->
+            <div class="qa-item">
+                <p class="qa-question">问4：调息还有哪些用处？</p>
+                <div class="qa-answer">
+                    <p><strong>呼吸能量渗透层次：</strong></p>
+                    <ol class="step-list">
+                        <li>肌肉表皮</li>
+                        <li>骨膜脏器</li>
+                        <li>深入骨髓</li>
+                    </ol>
+
+                    <p><strong>效果：</strong></p>
+                    <ul class="content-list">
+                        <li>改善气色（脸部微循环）</li>
+                        <li>改善骨质病</li>
+                        <li>防治风湿病、类风湿</li>
+                    </ul>
+
+                    <p><strong>例子：腿残者的康复</strong></p>
+                    <blockquote>
+                        <p>"我认识一个从小生来一双腿残，脚掌为马蹄翻，不能走路，通过呼吸方法，三年以后她不用拐杖能够走路了。"</p>
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- 问答5 -->
+            <div class="qa-item">
+                <p class="qa-question">问5：血压高，炼内丹的时候是不是得先降血压？</p>
+                <div class="qa-answer">
+                    <p>是的。</p>
+                    <ul class="content-list">
+                        <li>炼内丹以前要考虑到血压</li>
+                        <li>书里有血压对照表</li>
+                        <li>血压降到达标，才能正式进入炼内丹程序</li>
+                        <li>降血压跟降阴符方法不一样</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问答6 -->
+            <div class="qa-item">
+                <p class="qa-question">问6：炼丹时出现便秘或拉稀怎么办？</p>
+                <div class="qa-answer">
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>情况</th>
+                                    <th>原因</th>
+                                    <th>解决方法</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>便秘</td>
+                                    <td>老意想上头，气上行，下面干结</td>
+                                    <td>把气引下来</td>
+                                </tr>
+                                <tr>
+                                    <td>拉稀</td>
+                                    <td>引得猛了，老意想下头</td>
+                                    <td>调整意想位置</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><strong>建议：</strong></p>
+                    <blockquote>
+                        <p>"人到中年，血压往往偏高，所以最好是意想下面，脚平吸，气才沉得下去——脚站在这儿的时候，要把它吸在地上，脚趾要有个好像抓地的意思，你这个气就下去了，大便就正常了。"</p>
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- 问答7 -->
+            <div class="qa-item">
+                <p class="qa-question">问7：守窍和守穴位有什么区别？</p>
+                <div class="qa-answer">
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>对比</th>
+                                    <th>穴位</th>
+                                    <th>窍</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>位置</td>
+                                    <td>经络结穴处</td>
+                                    <td>与人体激素密切相关</td>
+                                </tr>
+                                <tr>
+                                    <td>影响</td>
+                                    <td>影响一条经络</td>
+                                    <td>影响全身</td>
+                                </tr>
+                                <tr>
+                                    <td>关系</td>
+                                    <td>—</td>
+                                    <td>性腺、向性腺激素、延髓、肾上腺素等</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p><strong>守窍方法：</strong></p>
+                    <ul class="content-list">
+                        <li>不是"严防死守"</li>
+                        <li>若有若无、似守非守</li>
+                        <li>守得太执着会守出疙瘩</li>
+                        <li>现代人主张用呼吸法门代替守窍</li>
+                    </ul>
+
+                    <p><strong>张三丰说：</strong></p>
+                    <blockquote>
+                        <p>"守窍可以想如鸡孵卵，如龙养珠。"</p>
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- 问答8 -->
+            <div class="qa-item">
+                <p class="qa-question">问8：打呼噜呼吸法是怎么回事？</p>
+                <div class="qa-answer">
+                    <p><strong>作用：</strong></p>
+                    <ul class="content-list">
+                        <li>刺激脑垂体</li>
+                        <li>快速消除疲劳</li>
+                    </ul>
+
+                    <p><strong>例子：文革时期的"黑帮"</strong></p>
+                    <blockquote>
+                        <p>"文化大革命的时候，我们这帮领导干部被打成'黑帮'，要在大太阳下面干重体力活，铲石灰，铲煤渣，掏粪池等等，劳动一个上午，中间只给五分钟时间休息。我就用这招，躲在墙角下，练'假打鼾'，用打呼噜的办法深呼吸一阵，五分钟休息，我就缓过来了。"</p>
+                    </blockquote>
+
+                    <p><strong>其他类似方法：</strong></p>
+                    <ul class="content-list">
+                        <li>爱哼歌（用鼻腔根部哼）</li>
+                        <li>美声唱法（带有颤音和鼻音）</li>
+                        <li>都能刺激脑垂体，强身健体</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 第八节 ==================== -->
+        <section id="section8" class="chapter-section">
+            <h2>八、本编核心要点总结</h2>
+
+            <h3>呼吸修炼层次</h3>
+            <div class="flow-diagram">
+                <pre>风 → 息 → 止息 → 灭息定
+（练风） （练息） （入定） （罗汉境界）</pre>
+            </div>
+
+            <h3>三种气的关系</h3>
+            <div class="flow-diagram">
+                <pre>后天气（呼吸） → 先天气（生殖/卫气） → 真气（先天一炁）
+     可练              可练（意领）           只能养（不能想）</pre>
+            </div>
+
+            <h3>七种呼吸法速记</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>方法</th>
+                            <th>核心</th>
+                            <th>适用</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>延长吸气</td>
+                            <td>吸长呼短</td>
+                            <td>阳虚、低血压、怕冷</td>
+                        </tr>
+                        <tr>
+                            <td>延长呼气</td>
+                            <td>呼长吸短</td>
+                            <td>阴虚、高血压、失眠</td>
+                        </tr>
+                        <tr>
+                            <td>腹式深呼吸</td>
+                            <td>吸呼都长</td>
+                            <td>一般强身</td>
+                        </tr>
+                        <tr>
+                            <td>吸闭呼气</td>
+                            <td>吸后闭气</td>
+                            <td>降阴加强版</td>
+                        </tr>
+                        <tr>
+                            <td>呼闭吸气</td>
+                            <td>呼后闭气</td>
+                            <td>升阳加强版</td>
+                        </tr>
+                        <tr>
+                            <td>肛呼吸</td>
+                            <td>提肛压腹</td>
+                            <td>性腺、痔疮</td>
+                        </tr>
+                        <tr>
+                            <td>锁颈呼吸</td>
+                            <td>压甲状腺</td>
+                            <td>神经衰弱</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>呼吸与寿命</h3>
+            <div class="flow-diagram">
+                <pre>呼吸频率 ↓ = 寿命 ↑
+常人：16次/分钟 = 72岁
+修道：2-4次/分钟 = 长寿</pre>
+            </div>
+
+            <h3>差额呼吸治病原则</h3>
+            <div class="flow-diagram">
+                <pre>阳性病（发烧、脸红）→ 呼长吸短（降阴）
+阴性病（苍白、怕冷）→ 吸长呼短（升阳）</pre>
+            </div>
+
+            <h3>调息关键口诀</h3>
+            <div class="flow-diagram">
+                <pre>匀细深长，轻柔慢圆
+不想口鼻，意守中心
+反观内照，想后不想前
+心息相依，意气相随</pre>
+            </div>
+        </section>
+
+        <!-- ==================== 第九节 ==================== -->
+        <section id="section9" class="chapter-section">
+            <h2>九、金句摘录</h2>
+
+            <div class="golden-quote">
+                <p><strong>1.</strong> "呼吸越慢的动物，寿命越长。"</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>2.</strong> "真人之息及踵，众人之息及喉。" ——《庄子》</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>3.</strong> "天地之间，其犹橐龠乎？虚而不屈，动而愈出。" ——《道德经》</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>4.</strong> "虚其心，实其腹，绵绵若存，用之不勤。" ——《道德经》</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>5.</strong> "道之为物，惟恍惟惚。惚兮恍兮，其中有象；恍兮惚兮，其中有物。" ——《道德经》</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>6.</strong> "胎从伏气中结，气从胎中息。" ——《胎息经》</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>7.</strong> "知神念可以长生，固守虚无以养神气。"</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>8.</strong> "心息相依，意气相随。"</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>9.</strong> "吸唯绵绵，吐唯慢慢。"</p>
+            </div>
+
+            <div class="golden-quote">
+                <p><strong>10.</strong> "顺则成人逆成仙。"</p>
+            </div>
+        </section>
+
+        <!-- 整理说明 -->
+        <div class="chapter-section" style="background: #f5f0ea;">
+            <p style="color: #888; font-size: 0.9rem; margin: 0;"><em>整理说明：本文档基于《呼吸之间》第四编内容整理，保留原文核心观点和举例，以理论+举例的方式呈现，便于理解和实修参考。本编为呼吸法门专论，是修道实修的重要指南。</em></p>
+        </div>
+
+        <!-- 返回链接 -->
+        <div style="text-align: center; margin: 2rem 0;">
+            <a href="chapters.html" class="back-link">← 返回各编精要</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

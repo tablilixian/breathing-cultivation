@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>书中图片 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 重要图示推荐区域 ===== */
+        .featured-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .featured-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.04);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .featured-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12), 0 8px 24px rgba(0, 0, 0, 0.06);
+        }
+
+        .featured-card-img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            background-color: #f9f6f2;
+            display: block;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .featured-card:hover .featured-card-img {
+            transform: scale(1.03);
+        }
+
+        .featured-card-body {
+            padding: 1rem 1.2rem 1.2rem;
+        }
+
+        .featured-card-body h3 {
+            font-size: 1.05rem;
+            margin-bottom: 0.4rem;
+            color: #8B4513;
+        }
+
+        .featured-card-body p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        /* ===== 全部图片画廊 ===== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .gallery-item {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06), 0 2px 8px rgba(0, 0, 0, 0.03);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1), 0 6px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .gallery-item a {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .gallery-item a:hover {
+            text-decoration: none;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            background-color: #f9f6f2;
+            display: block;
+        }
+
+        .gallery-item-label {
+            padding: 0.5rem 0.6rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #888;
+            border-top: 1px solid #f0ebe4;
+        }
+
+        /* ===== 响应式：平板端 ===== */
+        @media (max-width: 768px) {
+            .featured-grid {
+                grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+                gap: 1rem;
+            }
+
+            .featured-card-img {
+                height: 180px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+                gap: 0.8rem;
+            }
+
+            .gallery-item img {
+                height: 150px;
+            }
+        }
+
+        /* ===== 响应式：手机端 ===== */
+        @media (max-width: 480px) {
+            .featured-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .featured-card-img {
+                height: 200px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.6rem;
+            }
+
+            .gallery-item img {
+                height: 130px;
+            }
+
+            .gallery-item-label {
+                font-size: 0.78rem;
+                padding: 0.4rem 0.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html" class="active">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="main-content">
+
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            书中图片
+        </div>
+
+        <!-- 页面标题 -->
+        <h1>书中图片</h1>
+        <p>本书精选图片共47张，涵盖打坐姿势、呼吸方法、手势图示、经文拓片等重要修炼图示资料。</p>
+
+        <!-- 重要图示推荐区域 -->
+        <section class="featured-section">
+            <h2 class="section-title">重要图示推荐</h2>
+            <div class="featured-grid">
+
+                <div class="featured-card">
+                    <a href="../images/book/Image00007.jpg" target="_blank">
+                        <img class="featured-card-img" src="../images/book/Image00007.jpg" alt="七支坐法图示">
+                    </a>
+                    <div class="featured-card-body">
+                        <h3>七支坐法图示</h3>
+                        <p>打坐姿势示意图，展示盘腿打坐的七个关键要点：脚、手、腰、颈、头、眼及重心位置。</p>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <a href="../images/book/Image00010.jpg" target="_blank">
+                        <img class="featured-card-img" src="../images/book/Image00010.jpg" alt="胎息法图示">
+                    </a>
+                    <div class="featured-card-body">
+                        <h3>胎息法图示</h3>
+                        <p>人体侧面呼吸示意图，标注呼吸时气在体内的运行路线，帮助理解胎息要领。</p>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <a href="../images/book/Image00015.jpg" target="_blank">
+                        <img class="featured-card-img" src="../images/book/Image00015.jpg" alt="手势图示">
+                    </a>
+                    <div class="featured-card-body">
+                        <h3>手势图示</h3>
+                        <p>道士修炼手势照片，展示结印、子午诀等手部姿势，为盘坐时的手部摆放提供参考。</p>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <a href="../images/book/Image00020.jpg" target="_blank">
+                        <img class="featured-card-img" src="../images/book/Image00020.jpg" alt="静功身形姿势要求表">
+                    </a>
+                    <div class="featured-card-body">
+                        <h3>静功身形姿势要求表</h3>
+                        <p>静功修炼时身体各部位的姿势要求汇总表，涵盖头、颈、肩、腰、手、脚等要点。</p>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <a href="../images/book/Image00035.jpg" target="_blank">
+                        <img class="featured-card-img" src="../images/book/Image00035.jpg" alt="卧式练功图示">
+                    </a>
+                    <div class="featured-card-body">
+                        <h3>卧式练功图示（狮子王卧法）</h3>
+                        <p>卧式修炼姿势图示，展示狮子王卧法的正确体态，适合体弱或无法盘坐者练习。</p>
+                    </div>
+                </div>
+
+                <div class="featured-card">
+                    <a href="../images/book/Image00042.jpg" target="_blank">
+                        <img class="featured-card-img" src="../images/book/Image00042.jpg" alt="行气玉铭">
+                    </a>
+                    <div class="featured-card-body">
+                        <h3>行气玉铭</h3>
+                        <p>战国时期玉佩拓片，铭文记载了古代行气修炼的方法，是现存最早的气功文物之一。</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 全部图片画廊 -->
+        <section>
+            <h2 class="section-title">全部图片</h2>
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00000.jpg" target="_blank">
+                        <img src="../images/book/Image00000.jpg" alt="Image00000">
+                    </a>
+                    <div class="gallery-item-label">Image 00000</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00001.jpg" target="_blank">
+                        <img src="../images/book/Image00001.jpg" alt="Image00001">
+                    </a>
+                    <div class="gallery-item-label">Image 00001</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00002.jpg" target="_blank">
+                        <img src="../images/book/Image00002.jpg" alt="Image00002">
+                    </a>
+                    <div class="gallery-item-label">Image 00002</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00003.jpg" target="_blank">
+                        <img src="../images/book/Image00003.jpg" alt="Image00003">
+                    </a>
+                    <div class="gallery-item-label">Image 00003</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00004.jpg" target="_blank">
+                        <img src="../images/book/Image00004.jpg" alt="Image00004">
+                    </a>
+                    <div class="gallery-item-label">Image 00004</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00005.jpg" target="_blank">
+                        <img src="../images/book/Image00005.jpg" alt="Image00005">
+                    </a>
+                    <div class="gallery-item-label">Image 00005</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00006.jpg" target="_blank">
+                        <img src="../images/book/Image00006.jpg" alt="Image00006">
+                    </a>
+                    <div class="gallery-item-label">Image 00006</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00007.jpg" target="_blank">
+                        <img src="../images/book/Image00007.jpg" alt="Image00007">
+                    </a>
+                    <div class="gallery-item-label">Image 00007</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00008.jpg" target="_blank">
+                        <img src="../images/book/Image00008.jpg" alt="Image00008">
+                    </a>
+                    <div class="gallery-item-label">Image 00008</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00009.jpg" target="_blank">
+                        <img src="../images/book/Image00009.jpg" alt="Image00009">
+                    </a>
+                    <div class="gallery-item-label">Image 00009</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00010.jpg" target="_blank">
+                        <img src="../images/book/Image00010.jpg" alt="Image00010">
+                    </a>
+                    <div class="gallery-item-label">Image 00010</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00011.jpg" target="_blank">
+                        <img src="../images/book/Image00011.jpg" alt="Image00011">
+                    </a>
+                    <div class="gallery-item-label">Image 00011</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00012.jpg" target="_blank">
+                        <img src="../images/book/Image00012.jpg" alt="Image00012">
+                    </a>
+                    <div class="gallery-item-label">Image 00012</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00013.jpg" target="_blank">
+                        <img src="../images/book/Image00013.jpg" alt="Image00013">
+                    </a>
+                    <div class="gallery-item-label">Image 00013</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00014.jpg" target="_blank">
+                        <img src="../images/book/Image00014.jpg" alt="Image00014">
+                    </a>
+                    <div class="gallery-item-label">Image 00014</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00015.jpg" target="_blank">
+                        <img src="../images/book/Image00015.jpg" alt="Image00015">
+                    </a>
+                    <div class="gallery-item-label">Image 00015</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00016.jpg" target="_blank">
+                        <img src="../images/book/Image00016.jpg" alt="Image00016">
+                    </a>
+                    <div class="gallery-item-label">Image 00016</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00017.jpg" target="_blank">
+                        <img src="../images/book/Image00017.jpg" alt="Image00017">
+                    </a>
+                    <div class="gallery-item-label">Image 00017</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00018.jpg" target="_blank">
+                        <img src="../images/book/Image00018.jpg" alt="Image00018">
+                    </a>
+                    <div class="gallery-item-label">Image 00018</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00019.jpg" target="_blank">
+                        <img src="../images/book/Image00019.jpg" alt="Image00019">
+                    </a>
+                    <div class="gallery-item-label">Image 00019</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00020.jpg" target="_blank">
+                        <img src="../images/book/Image00020.jpg" alt="Image00020">
+                    </a>
+                    <div class="gallery-item-label">Image 00020</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00021.jpg" target="_blank">
+                        <img src="../images/book/Image00021.jpg" alt="Image00021">
+                    </a>
+                    <div class="gallery-item-label">Image 00021</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00022.jpg" target="_blank">
+                        <img src="../images/book/Image00022.jpg" alt="Image00022">
+                    </a>
+                    <div class="gallery-item-label">Image 00022</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00023.jpg" target="_blank">
+                        <img src="../images/book/Image00023.jpg" alt="Image00023">
+                    </a>
+                    <div class="gallery-item-label">Image 00023</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00024.jpg" target="_blank">
+                        <img src="../images/book/Image00024.jpg" alt="Image00024">
+                    </a>
+                    <div class="gallery-item-label">Image 00024</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00025.jpg" target="_blank">
+                        <img src="../images/book/Image00025.jpg" alt="Image00025">
+                    </a>
+                    <div class="gallery-item-label">Image 00025</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00026.jpg" target="_blank">
+                        <img src="../images/book/Image00026.jpg" alt="Image00026">
+                    </a>
+                    <div class="gallery-item-label">Image 00026</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00027.jpg" target="_blank">
+                        <img src="../images/book/Image00027.jpg" alt="Image00027">
+                    </a>
+                    <div class="gallery-item-label">Image 00027</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00028.jpg" target="_blank">
+                        <img src="../images/book/Image00028.jpg" alt="Image00028">
+                    </a>
+                    <div class="gallery-item-label">Image 00028</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00029.jpg" target="_blank">
+                        <img src="../images/book/Image00029.jpg" alt="Image00029">
+                    </a>
+                    <div class="gallery-item-label">Image 00029</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00030.jpg" target="_blank">
+                        <img src="../images/book/Image00030.jpg" alt="Image00030">
+                    </a>
+                    <div class="gallery-item-label">Image 00030</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00031.jpg" target="_blank">
+                        <img src="../images/book/Image00031.jpg" alt="Image00031">
+                    </a>
+                    <div class="gallery-item-label">Image 00031</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00032.jpg" target="_blank">
+                        <img src="../images/book/Image00032.jpg" alt="Image00032">
+                    </a>
+                    <div class="gallery-item-label">Image 00032</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00033.jpg" target="_blank">
+                        <img src="../images/book/Image00033.jpg" alt="Image00033">
+                    </a>
+                    <div class="gallery-item-label">Image 00033</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00034.jpg" target="_blank">
+                        <img src="../images/book/Image00034.jpg" alt="Image00034">
+                    </a>
+                    <div class="gallery-item-label">Image 00034</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00035.jpg" target="_blank">
+                        <img src="../images/book/Image00035.jpg" alt="Image00035">
+                    </a>
+                    <div class="gallery-item-label">Image 00035</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00036.jpg" target="_blank">
+                        <img src="../images/book/Image00036.jpg" alt="Image00036">
+                    </a>
+                    <div class="gallery-item-label">Image 00036</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00037.jpg" target="_blank">
+                        <img src="../images/book/Image00037.jpg" alt="Image00037">
+                    </a>
+                    <div class="gallery-item-label">Image 00037</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00038.jpg" target="_blank">
+                        <img src="../images/book/Image00038.jpg" alt="Image00038">
+                    </a>
+                    <div class="gallery-item-label">Image 00038</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00039.jpg" target="_blank">
+                        <img src="../images/book/Image00039.jpg" alt="Image00039">
+                    </a>
+                    <div class="gallery-item-label">Image 00039</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00040.jpg" target="_blank">
+                        <img src="../images/book/Image00040.jpg" alt="Image00040">
+                    </a>
+                    <div class="gallery-item-label">Image 00040</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00041.jpg" target="_blank">
+                        <img src="../images/book/Image00041.jpg" alt="Image00041">
+                    </a>
+                    <div class="gallery-item-label">Image 00041</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00042.jpg" target="_blank">
+                        <img src="../images/book/Image00042.jpg" alt="Image00042">
+                    </a>
+                    <div class="gallery-item-label">Image 00042</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00043.jpg" target="_blank">
+                        <img src="../images/book/Image00043.jpg" alt="Image00043">
+                    </a>
+                    <div class="gallery-item-label">Image 00043</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00044.jpg" target="_blank">
+                        <img src="../images/book/Image00044.jpg" alt="Image00044">
+                    </a>
+                    <div class="gallery-item-label">Image 00044</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00045.jpg" target="_blank">
+                        <img src="../images/book/Image00045.jpg" alt="Image00045">
+                    </a>
+                    <div class="gallery-item-label">Image 00045</div>
+                </div>
+
+                <div class="gallery-item">
+                    <a href="../images/book/Image00046.jpg" target="_blank">
+                        <img src="../images/book/Image00046.jpg" alt="Image00046">
+                    </a>
+                    <div class="gallery-item-label">Image 00046</div>
+                </div>
+
+            </div>
+        </section>
+
+    </div><!-- /main-content -->
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>本站内容基于《呼吸之间》整理，仅供入门体验参考</p>
+        <p>金丹大道需师承口授，深入修炼务必寻求明师指导</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

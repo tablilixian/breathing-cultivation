@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="100%">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fafafa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5f5f5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="900" height="1200" fill="#fafafa"/>
+  
+  <!-- 标题 -->
+  <text x="450" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#333">《呼吸之间》全身修炼参考图</text>
+  <text x="450" y="65" text-anchor="middle" font-size="14" fill="#666">（男女通用，特殊标注区分）</text>
+  
+  <!-- 左侧：正面人体图 -->
+  <g transform="translate(50, 100)">
+    <text x="150" y="20" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">正面 · 九窍与中脉</text>
+    
+    <!-- 人体轮廓 - 正面 -->
+    <ellipse cx="150" cy="120" rx="35" ry="45" fill="url(#bodyGrad)" stroke="#666" stroke-width="1.5"/>
+    <path d="M115 160 Q100 200 95 250 Q90 350 100 450 L120 550 L130 650 L140 750 L145 800" fill="none" stroke="#666" stroke-width="1.5"/>
+    <path d="M185 160 Q200 200 205 250 Q210 350 200 450 L180 550 L170 650 L160 750 L155 800" fill="none" stroke="#666" stroke-width="1.5"/>
+    
+    <!-- 头部九窍 - 正面 -->
+    <!-- 顶窍 -->
+    <circle cx="150" cy="80" r="6" fill="#e74c3c"/>
+    <text x="150" y="75" text-anchor="middle" font-size="8" fill="white" font-weight="bold">1</text>
+    <text x="170" y="75" font-size="10" fill="#333">顶窍（百会）</text>
+    
+    <!-- 意窍 -->
+    <circle cx="150" cy="105" r="6" fill="#e74c3c"/>
+    <text x="150" y="100" text-anchor="middle" font-size="8" fill="white" font-weight="bold">2</text>
+    <text x="170" y="100" font-size="10" fill="#333">意窍（上丹田）</text>
+    
+    <!-- 总窍（泥丸）- 脑内 -->
+    <circle cx="150" cy="95" r="4" fill="#9b59b6"/>
+    <text x="150" y="93" text-anchor="middle" font-size="6" fill="white">3</text>
+    
+    <!-- 膻中窍 -->
+    <circle cx="150" cy="220" r="6" fill="#3498db"/>
+    <text x="150" y="215" text-anchor="middle" font-size="8" fill="white" font-weight="bold">6</text>
+    <text x="170" y="215" font-size="10" fill="#333">膻中窍（中丹田）</text>
+    
+    <!-- 下丹田 -->
+    <circle cx="150" cy="320" r="6" fill="#3498db"/>
+    <text x="150" y="315" text-anchor="middle" font-size="8" fill="white" font-weight="bold">7</text>
+    <text x="170" y="315" font-size="10" fill="#333">下丹田（炁穴）</text>
+    
+    <!-- 会阴/阴窍 -->
+    <circle cx="150" cy="420" r="6" fill="#27ae60"/>
+    <text x="150" y="415" text-anchor="middle" font-size="8" fill="white" font-weight="bold">9</text>
+    <text x="170" y="415" font-size="10" fill="#333">阴窍（海底轮）</text>
+    
+    <!-- 中脉线 -->
+    <line x1="150" y1="80" x2="150" y2="420" stroke="#e74c3c" stroke-width="2" stroke-dasharray="5,3"/>
+    <text x="130" y="250" text-anchor="middle" font-size="10" fill="#e74c3c" font-weight="bold">中脉</text>
+    
+    <!-- 五轮标注 -->
+    <circle cx="150" cy="105" r="12" fill="none" stroke="#9b59b6" stroke-width="1"/>
+    <text x="110" y="105" text-anchor="end" font-size="9" fill="#9b59b6">顶轮</text>
+    
+    <circle cx="150" cy="160" r="12" fill="none" stroke="#9b59b6" stroke-width="1"/>
+    <text x="110" y="160" text-anchor="end" font-size="9" fill="#9b59b6">喉轮</text>
+    
+    <circle cx="150" cy="220" r="15" fill="none" stroke="#9b59b6" stroke-width="1"/>
+    <text x="110" y="220" text-anchor="end" font-size="9" fill="#9b59b6">心轮</text>
+    
+    <circle cx="150" cy="280" r="15" fill="none" stroke="#9b59b6" stroke-width="1"/>
+    <text x="110" y="280" text-anchor="end" font-size="9" fill="#9b59b6">脐轮</text>
+    
+    <circle cx="150" cy="320" r="15" fill="none" stroke="#9b59b6" stroke-width="1"/>
+    <text x="110" y="320" text-anchor="end" font-size="9" fill="#9b59b6">腹轮</text>
+    
+    <!-- 女性特殊标注 -->
+    <ellipse cx="135" cy="220" rx="8" ry="12" fill="none" stroke="#e91e63" stroke-width="1" stroke-dasharray="3,2"/>
+    <ellipse cx="165" cy="220" rx="8" ry="12" fill="none" stroke="#e91e63" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="80" y="220" text-anchor="end" font-size="9" fill="#e91e63">女：乳房</text>
+  </g>
+  
+  <!-- 右侧：背面人体图 -->
+  <g transform="translate(500, 100)">
+    <text x="150" y="20" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">背面 · 督脉与九窍</text>
+    
+    <!-- 人体轮廓 - 背面 -->
+    <ellipse cx="150" cy="120" rx="35" ry="45" fill="url(#bodyGrad)" stroke="#666" stroke-width="1.5"/>
+    <path d="M115 160 Q100 200 95 250 Q90 350 100 450 L120 550 L130 650 L140 750 L145 800" fill="none" stroke="#666" stroke-width="1.5"/>
+    <path d="M185 160 Q200 200 205 250 Q210 350 200 450 L180 550 L170 650 L160 750 L155 800" fill="none" stroke="#666" stroke-width="1.5"/>
+    
+    <!-- 脊柱线 -->
+    <line x1="150" y1="100" x2="150" y2="400" stroke="#333" stroke-width="2"/>
+    
+    <!-- 督脉穴位 -->
+    <!-- 百会 -->
+    <circle cx="150" cy="80" r="6" fill="#e74c3c"/>
+    <text x="150" y="75" text-anchor="middle" font-size="8" fill="white" font-weight="bold">1</text>
+    
+    <!-- 玉枕 -->
+    <circle cx="150" cy="115" r="6" fill="#e74c3c"/>
+    <text x="150" y="110" text-anchor="middle" font-size="8" fill="white" font-weight="bold">4</text>
+    <text x="170" y="110" font-size="10" fill="#333">玉枕窍（神窍）</text>
+    
+    <!-- 大椎 -->
+    <circle cx="150" cy="155" r="5" fill="#f39c12"/>
+    <text x="170" y="155" font-size="10" fill="#333">大椎</text>
+    
+    <!-- 夹脊 -->
+    <circle cx="150" cy="200" r="6" fill="#3498db"/>
+    <text x="150" y="195" text-anchor="middle" font-size="8" fill="white" font-weight="bold">8</text>
+    <text x="170" y="195" font-size="10" fill="#333">夹脊窍</text>
+    
+    <!-- 命门 -->
+    <circle cx="150" cy="260" r="5" fill="#f39c12"/>
+    <text x="170" y="260" font-size="10" fill="#333">命门</text>
+    
+    <!-- 尾闾 -->
+    <circle cx="150" cy="350" r="6" fill="#27ae60"/>
+    <text x="150" y="345" text-anchor="middle" font-size="8" fill="white" font-weight="bold">5</text>
+    <text x="170" y="345" font-size="10" fill="#333">尾闾窍</text>
+    
+    <!-- 督脉路线 -->
+    <path d="M150 80 L150 115 L150 155 L150 200 L150 260 L150 350" fill="none" stroke="#e74c3c" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="180" y="250" font-size="11" fill="#e74c3c" font-weight="bold">督脉 ↑</text>
+    
+    <!-- 三关标注 -->
+    <rect x="50" y="340" width="70" height="50" fill="#fff3cd" stroke="#ffc107" stroke-width="1" rx="4"/>
+    <text x="85" y="355" text-anchor="middle" font-size="9" fill="#856404" font-weight="bold">三关</text>
+    <text x="85" y="370" text-anchor="middle" font-size="8" fill="#856404">尾闾-夹脊-玉枕</text>
+    <text x="85" y="382" text-anchor="middle" font-size="8" fill="#856404">羊车-鹿车-牛车</text>
+  </g>
+  
+  <!-- 中间：周天路线图 -->
+  <g transform="translate(300, 550)">
+    <text x="150" y="20" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">丹道周天路线图</text>
+    
+    <!-- 小周天循环 -->
+    <ellipse cx="150" cy="120" rx="80" ry="100" fill="none" stroke="#3498db" stroke-width="2"/>
+    
+    <!-- 任脉（前） -->
+    <path d="M150 220 Q150 180 150 140 Q150 100 150 60" fill="none" stroke="#3498db" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="120" y="140" text-anchor="end" font-size="10" fill="#3498db" font-weight="bold">任脉↓</text>
+    
+    <!-- 督脉（后） -->
+    <path d="M150 20 Q230 60 230 120 Q230 180 150 220" fill="none" stroke="#e74c3c" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="240" y="100" font-size="10" fill="#e74c3c" font-weight="bold">督脉↑</text>
+    
+    <!-- 穴位标注 -->
+    <circle cx="150" cy="60" r="8" fill="#e74c3c"/>
+    <text x="150" y="55" text-anchor="middle" font-size="8" fill="white" font-weight="bold">百会</text>
+    
+    <circle cx="150" cy="100" r="6" fill="#9b59b6"/>
+    <text x="150" y="97" text-anchor="middle" font-size="7" fill="white">玉枕</text>
+    
+    <circle cx="150" cy="140" r="6" fill="#9b59b6"/>
+    <text x="150" y="137" text-anchor="middle" font-size="7" fill="white">夹脊</text>
+    
+    <circle cx="150" cy="180" r="6" fill="#9b59b6"/>
+    <text x="150" y="177" text-anchor="middle" font-size="7" fill="white">尾闾</text>
+    
+    <circle cx="150" cy="220" r="8" fill="#27ae60"/>
+    <text x="150" y="215" text-anchor="middle" font-size="8" fill="white" font-weight="bold">会阴</text>
+    
+    <circle cx="150" cy="190" r="6" fill="#f39c12"/>
+    <text x="125" y="190" text-anchor="end" font-size="8" fill="#f39c12">丹田</text>
+    
+    <!-- 路线说明 -->
+    <rect x="20" y="240" width="260" height="80" fill="#e8f4f8" stroke="#3498db" stroke-width="1" rx="4"/>
+    <text x="150" y="260" text-anchor="middle" font-size="11" fill="#333" font-weight="bold">伍柳仙宗周天路线</text>
+    <text x="150" y="280" text-anchor="middle" font-size="9" fill="#333">丹田→尾闾→夹脊→玉枕→百会</text>
+    <text x="150" y="295" text-anchor="middle" font-size="9" fill="#333">→山根→绕耳后→承浆→喉→膻中→丹田</text>
+    <text x="150" y="310" text-anchor="middle" font-size="9" fill="#e74c3c" font-weight="bold">特点：不经会阴、从山根绕耳后</text>
+  </g>
+  
+  <!-- 底部：九窍总表 -->
+  <g transform="translate(50, 750)">
+    <text x="400" y="20" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">九窍位置总表</text>
+    
+    <!-- 表头 -->
+    <rect x="0" y="35" width="80" height="25" fill="#34495e"/>
+    <rect x="80" y="35" width="120" height="25" fill="#34495e"/>
+    <rect x="200" y="35" width="200" height="25" fill="#34495e"/>
+    <rect x="400" y="35" width="150" height="25" fill="#34495e"/>
+    <rect x="550" y="35" width="250" height="25" fill="#34495e"/>
+    
+    <text x="40" y="52" text-anchor="middle" font-size="11" fill="white" font-weight="bold">序号</text>
+    <text x="140" y="52" text-anchor="middle" font-size="11" fill="white" font-weight="bold">窍名</text>
+    <text x="300" y="52" text-anchor="middle" font-size="11" fill="white" font-weight="bold">位置</text>
+    <text x="475" y="52" text-anchor="middle" font-size="11" fill="white" font-weight="bold">功能</text>
+    <text x="675" y="52" text-anchor="middle" font-size="11" fill="white" font-weight="bold">接收</text>
+    
+    <!-- 头上四窍 -->
+    <rect x="0" y="60" width="800" height="20" fill="#e74c3c" opacity="0.2"/>
+    <text x="400" y="74" text-anchor="middle" font-size="10" fill="#c0392b" font-weight="bold">【头上四窍 - 接天气】</text>
+    
+    <rect x="0" y="80" width="80" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="80" y="80" width="120" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="200" y="80" width="200" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="400" y="80" width="150" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="550" y="80" width="250" height="22" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="95" text-anchor="middle" font-size="10" fill="#333">1</text>
+    <text x="140" y="95" text-anchor="middle" font-size="10" fill="#333">顶窍</text>
+    <text x="300" y="95" text-anchor="middle" font-size="10" fill="#333">头顶百会穴</text>
+    <text x="475" y="95" text-anchor="middle" font-size="10" fill="#333">接收天气</text>
+    <text x="675" y="95" text-anchor="middle" font-size="10" fill="#e74c3c">天气</text>
+    
+    <rect x="0" y="102" width="80" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="80" y="102" width="120" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="200" y="102" width="200" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="400" y="102" width="150" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="550" y="102" width="250" height="22" fill="#fafafa" stroke="#ddd"/>
+    <text x="40" y="117" text-anchor="middle" font-size="10" fill="#333">2</text>
+    <text x="140" y="117" text-anchor="middle" font-size="10" fill="#333">意窍</text>
+    <text x="300" y="117" text-anchor="middle" font-size="10" fill="#333">两眉中间（上丹田）</text>
+    <text x="475" y="117" text-anchor="middle" font-size="10" fill="#333">意念收发</text>
+    <text x="675" y="117" text-anchor="middle" font-size="10" fill="#e74c3c">天气</text>
+    
+    <rect x="0" y="124" width="80" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="80" y="124" width="120" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="200" y="124" width="200" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="400" y="124" width="150" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="550" y="124" width="250" height="22" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="139" text-anchor="middle" font-size="10" fill="#333">3</text>
+    <text x="140" y="139" text-anchor="middle" font-size="10" fill="#333">玉枕窍</text>
+    <text x="300" y="139" text-anchor="middle" font-size="10" fill="#333">后脑玉枕穴</text>
+    <text x="475" y="139" text-anchor="middle" font-size="10" fill="#333">神窍，打开后脑胀开</text>
+    <text x="675" y="139" text-anchor="middle" font-size="10" fill="#e74c3c">天气</text>
+    
+    <rect x="0" y="146" width="80" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="80" y="146" width="120" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="200" y="146" width="200" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="400" y="146" width="150" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="550" y="146" width="250" height="22" fill="#fafafa" stroke="#ddd"/>
+    <text x="40" y="161" text-anchor="middle" font-size="10" fill="#333">4</text>
+    <text x="140" y="161" text-anchor="middle" font-size="10" fill="#333">总窍</text>
+    <text x="300" y="161" text-anchor="middle" font-size="10" fill="#333">脑内泥丸宫（脑垂体）</text>
+    <text x="475" y="161" text-anchor="middle" font-size="10" fill="#333">统管内分泌</text>
+    <text x="675" y="161" text-anchor="middle" font-size="10" fill="#e74c3c">天气</text>
+    
+    <!-- 胸部两窍 -->
+    <rect x="0" y="168" width="800" height="20" fill="#3498db" opacity="0.2"/>
+    <text x="400" y="182" text-anchor="middle" font-size="10" fill="#2980b9" font-weight="bold">【胸部两窍 - 接人气】</text>
+    
+    <rect x="0" y="188" width="80" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="80" y="188" width="120" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="200" y="188" width="200" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="400" y="188" width="150" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="550" y="188" width="250" height="22" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="203" text-anchor="middle" font-size="10" fill="#333">5</text>
+    <text x="140" y="203" text-anchor="middle" font-size="10" fill="#333">夹脊窍</text>
+    <text x="300" y="203" text-anchor="middle" font-size="10" fill="#333">两胳膊窝连接处</text>
+    <text x="475" y="203" text-anchor="middle" font-size="10" fill="#333">接人气，开心</text>
+    <text x="675" y="203" text-anchor="middle" font-size="10" fill="#3498db">人气</text>
+    
+    <rect x="0" y="210" width="80" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="80" y="210" width="120" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="200" y="210" width="200" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="400" y="210" width="150" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="550" y="210" width="250" height="22" fill="#fafafa" stroke="#ddd"/>
+    <text x="40" y="225" text-anchor="middle" font-size="10" fill="#333">6</text>
+    <text x="140" y="225" text-anchor="middle" font-size="10" fill="#333">膻中窍</text>
+    <text x="300" y="225" text-anchor="middle" font-size="10" fill="#333">胸部正中（中丹田）</text>
+    <text x="475" y="225" text-anchor="middle" font-size="10" fill="#333">胸腺所在，存储经气</text>
+    <text x="675" y="225" text-anchor="middle" font-size="10" fill="#3498db">人气</text>
+    
+    <!-- 腰腹三窍 -->
+    <rect x="0" y="232" width="800" height="20" fill="#27ae60" opacity="0.2"/>
+    <text x="400" y="246" text-anchor="middle" font-size="10" fill="#27ae60" font-weight="bold">【腰腹三窍 - 接地气】</text>
+    
+    <rect x="0" y="252" width="80" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="80" y="252" width="120" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="200" y="252" width="200" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="400" y="252" width="150" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="550" y="252" width="250" height="22" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="267" text-anchor="middle" font-size="10" fill="#333">7</text>
+    <text x="140" y="267" text-anchor="middle" font-size="10" fill="#333">尾闾窍</text>
+    <text x="300" y="267" text-anchor="middle" font-size="10" fill="#333">命门下一寸</text>
+    <text x="475" y="267" text-anchor="middle" font-size="10" fill="#333">肾上腺素集中地</text>
+    <text x="675" y="267" text-anchor="middle" font-size="10" fill="#27ae60">地气</text>
+    
+    <rect x="0" y="274" width="80" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="80" y="274" width="120" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="200" y="274" width="200" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="400" y="274" width="150" height="22" fill="#fafafa" stroke="#ddd"/>
+    <rect x="550" y="274" width="250" height="22" fill="#fafafa" stroke="#ddd"/>
+    <text x="40" y="289" text-anchor="middle" font-size="10" fill="#333">8</text>
+    <text x="140" y="289" text-anchor="middle" font-size="10" fill="#333">下丹田</text>
+    <text x="300" y="289" text-anchor="middle" font-size="10" fill="#333">脐内三寸（炁穴）</text>
+    <text x="475" y="289" text-anchor="middle" font-size="10" fill="#333">性激素存储地</text>
+    <text x="675" y="289" text-anchor="middle" font-size="10" fill="#27ae60">地气</text>
+    
+    <rect x="0" y="296" width="80" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="80" y="296" width="120" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="200" y="296" width="200" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="400" y="296" width="150" height="22" fill="#fff" stroke="#ddd"/>
+    <rect x="550" y="296" width="250" height="22" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="311" text-anchor="middle" font-size="10" fill="#333">9</text>
+    <text x="140" y="311" text-anchor="middle" font-size="10" fill="#333">阴窍</text>
+    <text x="300" y="311" text-anchor="middle" font-size="10" fill="#333">肛门前口（海底轮）</text>
+    <text x="475" y="311" text-anchor="middle" font-size="10" fill="#333">奇经八脉相会之处</text>
+    <text x="675" y="311" text-anchor="middle" font-size="10" fill="#27ae60">地气</text>
+  </g>
+  
+  <!-- 男女差异说明 -->
+  <g transform="translate(50, 1080)">
+    <text x="400" y="20" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">男女修炼差异要点</text>
+    
+    <rect x="0" y="35" width="380" height="90" fill="#e3f2fd" stroke="#2196f3" stroke-width="1" rx="4"/>
+    <text x="190" y="55" text-anchor="middle" font-size="12" fill="#1565c0" font-weight="bold">男性修炼</text>
+    <text x="10" y="75" font-size="10" fill="#333">• 意守：下丹田（脐内三寸）</text>
+    <text x="10" y="90" font-size="10" fill="#333">• 辅助功法：九九还阳术（搓睾丸81下）</text>
+    <text x="10" y="105" font-size="10" fill="#333">• 成功标志：马阴藏相（生殖器收缩如孩童）</text>
+    <text x="10" y="118" font-size="10" fill="#e91e63">• 禁忌时辰：酉时（17:00-19:00）不宜练功</text>
+    
+    <rect x="420" y="35" width="380" height="90" fill="#fce4ec" stroke="#e91e63" stroke-width="1" rx="4"/>
+    <text x="610" y="55" text-anchor="middle" font-size="12" fill="#c2185b" font-weight="bold">女性修炼</text>
+    <text x="430" y="75" font-size="10" fill="#333">• 意守：膻中窍（两乳中间下三横指）</text>
+    <text x="430" y="90" font-size="10" fill="#333">• 辅助功法：揉乳房（360-400次，配合呼吸72次）</text>
+    <text x="430" y="105" font-size="10" fill="#333">• 成功标志：斩赤龙（断月经）</text>
+    <text x="430" y="118" font-size="10" fill="#e91e63">• 禁忌：例假期间停止修炼</text>
+  </g>
+</svg>

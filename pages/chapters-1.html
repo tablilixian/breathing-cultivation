@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第一编：从身体入手 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 页面标题 ===== */
+        .page-title {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #8B4513;
+        }
+        .page-subtitle {
+            color: #D4A574;
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ===== 章节卡片 ===== */
+        .chapter-section {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08), 0 2px 12px rgba(0, 0, 0, 0.04);
+            padding: 1.8rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* ===== 内容区块标题 ===== */
+        .content-block {
+            margin-bottom: 2rem;
+        }
+        .content-block:last-child {
+            margin-bottom: 0;
+        }
+
+        h2.section-heading {
+            font-size: 1.5rem;
+            color: #8B4513;
+            margin: 2rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #D4A574;
+        }
+        h2.section-heading:first-child {
+            margin-top: 0;
+        }
+
+        h3.subsection-heading {
+            font-size: 1.25rem;
+            color: #a0522d;
+            margin: 1.5rem 0 0.8rem 0;
+            padding-left: 1rem;
+            border-left: 4px solid #D4A574;
+        }
+
+        h4.detail-heading {
+            font-size: 1.1rem;
+            color: #8B4513;
+            margin: 1.2rem 0 0.6rem 0;
+        }
+
+        /* ===== 概述区块 ===== */
+        .overview-box {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .overview-box h2 {
+            margin: 0 0 1rem;
+            color: #8B4513;
+        }
+        .overview-box p {
+            margin: 0;
+            line-height: 1.9;
+            color: #555;
+        }
+
+        /* ===== 理论框 ===== */
+        .theory-box {
+            background: linear-gradient(135deg, #faf5ef, #f0e8de);
+            border-left: 4px solid #8B4513;
+            border-radius: 0 8px 8px 0;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .theory-box h4 {
+            color: #8B4513;
+            margin: 0 0 0.8rem 0;
+            font-size: 1rem;
+        }
+        .theory-box p {
+            margin: 0;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* ===== 核心观点 ===== */
+        .core-point {
+            background: #fff;
+            border-left: 4px solid #8B4513;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .core-point strong {
+            color: #8B4513;
+        }
+        .core-point p {
+            margin: 0;
+        }
+
+        /* ===== 示例卡片 ===== */
+        .example-card {
+            background: #faf8f5;
+            border: 1px solid #e8e0d8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1.2rem 0;
+        }
+        .example-card h4 {
+            color: #8B4513;
+            margin: 0 0 0.8rem 0;
+            font-size: 1rem;
+        }
+        .example-card p {
+            margin: 0 0 0.8rem 0;
+            line-height: 1.8;
+        }
+        .example-card blockquote {
+            margin: 0.8rem 0;
+        }
+
+        /* ===== 方法框 ===== */
+        .method-box {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border-left: 4px solid #4caf50;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .method-box h4 {
+            color: #2e7d32;
+            margin: 0 0 0.6rem 0;
+            font-size: 1rem;
+        }
+        .method-box ul {
+            margin: 0;
+            padding-left: 1.5rem;
+        }
+        .method-box li {
+            margin-bottom: 0.3rem;
+        }
+
+        /* ===== 问答区块 ===== */
+        .qa-block {
+            background: #fff;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .qa-block .question {
+            font-weight: 600;
+            color: #8B4513;
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+        .qa-block .answer {
+            padding-left: 1rem;
+            border-left: 3px solid #D4A574;
+        }
+        .qa-block .answer p {
+            margin-bottom: 0.8rem;
+        }
+        .qa-block .answer ul, .qa-block .answer ol {
+            margin-bottom: 0.8rem;
+        }
+
+        /* ===== 九窍图示 ===== */
+        .meridian-diagram {
+            background: #f5f0ea;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem;
+            margin: 1rem 0;
+            font-family: "Source Han Serif SC", "Noto Serif SC", "SimSun", "STSong", serif;
+        }
+        .meridian-diagram pre {
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: #5a3e28;
+        }
+
+        /* ===== 金句摘录 ===== */
+        .quote-collection {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .quote-collection h3 {
+            color: #8B4513;
+            margin: 0 0 1rem 0;
+        }
+        .quote-collection blockquote {
+            margin: 1rem 0;
+            background: #fff;
+        }
+        .quote-item {
+            margin-bottom: 1.2rem;
+            padding-bottom: 1.2rem;
+            border-bottom: 1px dashed #e0d5c8;
+        }
+        .quote-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .quote-item blockquote {
+            margin: 0.5rem 0 0 0;
+        }
+
+        /* ===== 要点总结 ===== */
+        .summary-box {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border-left: 4px solid #1976d2;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .summary-box h4 {
+            color: #1565c0;
+            margin: 0 0 0.6rem 0;
+        }
+
+        /* ===== 返回链接 ===== */
+        .back-link {
+            display: inline-block;
+            background: #8B4513;
+            color: #fff;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 2rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .back-link:hover {
+            background: #a0522d;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        /* ===== 整理说明 ===== */
+        .note-footer {
+            text-align: center;
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e8e0d8;
+        }
+
+        /* ===== 手机适配 ===== */
+        @media (max-width: 600px) {
+            .chapter-section {
+                padding: 1rem 1.2rem;
+            }
+            h2.section-heading {
+                font-size: 1.3rem;
+            }
+            h3.subsection-heading {
+                font-size: 1.15rem;
+            }
+            .page-title {
+                font-size: 1.6rem;
+            }
+            .example-card {
+                padding: 1rem;
+            }
+            .qa-block {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html" class="active">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主内容 -->
+    <main class="main-content">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="chapters.html">各编精要</a>
+            <span>&gt;</span>
+            <span>第一编：从身体入手</span>
+        </div>
+
+        <h1 class="page-title">第一编《从身体入手》重点整理</h1>
+        <p class="page-subtitle">修道入门的基础篇 · 身正才能气通，气通才能意静，意静才能神活</p>
+
+        <!-- 概述区块 -->
+        <div class="overview-box">
+            <h2>本编概述</h2>
+            <p>第一编是修道入门的基础篇，核心观点是：<strong>修道必须从调整身体开始</strong>。身正才能气通，气通才能意静，意静才能神活。本编共分为四个主要部分，层层递进，从身体姿势到能量来源，再到开窍方法，最后落实到做人修心的道理。</p>
+        </div>
+
+        <hr>
+
+        <!-- ==================== 一、身体最不正的是脊柱 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">一、身体最不正的是脊柱</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>人的身体最不正的地方就是脊柱。现代人普遍弯腰驼背、鼻子前伸，导致体内气脉不通，百病丛生。</p>
+                </div>
+
+                <h4>原理说明：</h4>
+                <ul>
+                    <li>人的各种生命活动由大脑指挥，通过脊柱内的六十二根神经根来支配</li>
+                    <li>脊柱不正 → 神经受压迫 → 气不通 → 百病丛生</li>
+                    <li><strong>身正 → 气通 → 意静 → 神活</strong>（这是修道的四个递进层次）</li>
+                </ul>
+
+                <h4>正确姿势标准：</h4>
+                <ul>
+                    <li>鼻子与肚脐在同一条垂直线上</li>
+                    <li>收颌、收下巴，头微微回收</li>
+                    <li>挺腰直背，脊柱正直</li>
+                </ul>
+
+                <!-- 举例说明 -->
+                <h3 class="subsection-heading">【举例说明】</h3>
+
+                <div class="example-card">
+                    <h4>例子1：佛像与普通人的对比</h4>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>对比项</th>
+                                    <th>佛像</th>
+                                    <th>普通人</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>鼻子位置</td>
+                                    <td>与肚脐成垂直线，微微回收</td>
+                                    <td>冲前翘伸，在身体外</td>
+                                </tr>
+                                <tr>
+                                    <td>脊柱状态</td>
+                                    <td>正直，不侧歪</td>
+                                    <td>弯腰驼背，脊柱侧歪</td>
+                                </tr>
+                                <tr>
+                                    <td>两肩</td>
+                                    <td>平衡</td>
+                                    <td>一肩高一肩低</td>
+                                </tr>
+                                <tr>
+                                    <td>气脉</td>
+                                    <td>通畅</td>
+                                    <td>不通</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子2：雕塑家的故事</h4>
+                    <p>作者在山西大同云冈石窟华严寺遇到一位雕塑家，正在雕塑观世音像。雕塑家自豪地展示作品，作者评价说：</p>
+                    <blockquote>
+                        <p>"作为一个美女，你塑得很好；但作为观世音，你塑的不是观世音。"</p>
+                    </blockquote>
+                    <p><strong>原因：</strong>古人塑的观世音是收颌的，头和鼻子微微回收；而雕塑家塑的"美女"鼻子冲前、往前伸，鼻子在身体外。</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子3：神行太保戴宗的秘诀</h4>
+                    <p>《水浒传》中的神行太保戴宗能够日行几百里，窍门就是：</p>
+                    <ol>
+                        <li>挺腰直背</li>
+                        <li>鼻子微微回收</li>
+                        <li>周身气脉通</li>
+                        <li>走起路来好像后头有人在推着</li>
+                    </ol>
+                    <p><strong>对比：</strong></p>
+                    <ul>
+                        <li>错误走法：弯腰、抬头、伸着鼻子 → 越走越累，腿酸腿疼</li>
+                        <li>正确走法：挺腰拔背、鼻子微收 → 越走越快，越走越轻松</li>
+                    </ul>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子4：鞋跟磨损看脊柱</h4>
+                    <p>有些人全身一会儿这里痛、一会儿那里痛，医院给止痛药也不管用。作者让他们看自己鞋跟的外侧，结果磨损得很厉害——这说明脊柱不正，走路姿势有问题。直起脊柱后，怪毛病就渐渐消失了。</p>
+                </div>
+
+                <!-- 实修方法 -->
+                <h3 class="subsection-heading">【实修方法】</h3>
+
+                <div class="method-box">
+                    <h4>正身的基本要求：</h4>
+                    <ol>
+                        <li>放松全身</li>
+                        <li>挺腰</li>
+                        <li>直背</li>
+                        <li>正脊柱</li>
+                    </ol>
+                </div>
+
+                <div class="method-box">
+                    <h4>辅助工具：</h4>
+                    <ul>
+                        <li>驼背严重者可用"背背佳"</li>
+                        <li>上午戴两小时，下午戴两小时</li>
+                        <li>不能整天戴</li>
+                    </ul>
+                </div>
+
+                <div class="method-box">
+                    <h4>日常要求：</h4>
+                    <ul>
+                        <li>一天到晚做到坐有坐相、站有站相</li>
+                        <li>方法简单，但坚持非常难</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 二、人的精气神从哪里来 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">二、人的精气神从哪里来</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>人每天消耗的脑力和体力，单凭吃喝远远不够补充。实际上，我们每个人都在不断接收天地人三宝的能量。</p>
+                </div>
+
+                <h4>三宝体系：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>层次</th>
+                                <th>三宝</th>
+                                <th>作用</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>天</td>
+                                <td>日、月、星</td>
+                                <td>提供生气，补充元气</td>
+                            </tr>
+                            <tr>
+                                <td>地</td>
+                                <td>水、火、风</td>
+                                <td>提供地气，遇风则散，遇水则界</td>
+                            </tr>
+                            <tr>
+                                <td>人</td>
+                                <td>精、气、神</td>
+                                <td>生命活动的根本</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>关键概念：</h4>
+                <ol>
+                    <li><strong>生气：</strong>玄空造化场产生的能量，主要补充元气</li>
+                    <li><strong>玄空造化场：</strong>星体间引力波相互作用产生的漩涡能量场</li>
+                    <li><strong>天人感应：</strong>人出生时星体位置决定能量场，影响一生</li>
+                </ol>
+
+                <!-- 举例说明 -->
+                <h3 class="subsection-heading">【举例说明】</h3>
+
+                <div class="example-card">
+                    <h4>例子1：卫星为什么能悬在太空</h4>
+                    <p>卫星靠燃料挣脱地球引力，但为什么能在轨道上运转不掉下来？</p>
+                    <blockquote>
+                        <p>是其他星球产生的引力维持着它不掉落，不上也不下。</p>
+                    </blockquote>
+                    <p>这说明星球的引力波非常大，能把几十吨重的卫星托在太空中运转。</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子2：月亮与潮汐</h4>
+                    <p>月亮离我们三十八万公里，却能把地球表面的海水吸起，形成潮汐。这就是天有三宝日、月、星的力量。</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子3：月亮与月经</h4>
+                    <p>妇女的月经与月亮的影响分不开：</p>
+                    <ul>
+                        <li>传统针灸大夫在月圆时不敢给患者下补针</li>
+                        <li>月亏时不敢给人下泻针</li>
+                        <li>这就因为月球引力对人的影响</li>
+                    </ul>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子4：初一、十五与事故</h4>
+                    <p>人生病、死亡或遇险（飞机失事、汽车事故），每月的初一、十五前后总是多发期。这说明天体运行对人有直接影响。</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子5：生辰八字的原理</h4>
+                    <p>生辰八字的道理在于：人出生时，天上日、月、星的位置决定了星体间引力波的相互作用，产生类似星系的漩涡能量场（玄空造化场），在婴儿从先天到后天的刹那造化这个人，影响其一生。</p>
+                </div>
+
+                <!-- 时间问题 -->
+                <h3 class="subsection-heading">【时间问题】</h3>
+
+                <h4>最佳接收生气的时间：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>时间段</th>
+                                <th>状态</th>
+                                <th>效果</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>天黑到子夜</td>
+                                <td>生发气血</td>
+                                <td>最佳接收生气时间</td>
+                            </tr>
+                            <tr>
+                                <td>子夜后</td>
+                                <td>气血生发结束</td>
+                                <td>效果减弱</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>现代人的问题：</h4>
+                <ul>
+                    <li>晚上看电视、聊天、喝酒到十一二点甚至凌晨</li>
+                    <li>错过了生发气血的时间</li>
+                    <li>错过了玄空造化场以生气补元气的最佳时机</li>
+                    <li>结果：亏了元气，气色无华，脸苍白</li>
+                </ul>
+
+                <h4>建议：</h4>
+                <ul>
+                    <li>老年人最好晚上8点睡觉，别过9点</li>
+                    <li>小孩子最好晚上8点睡觉，哪怕半夜醒了再做功课</li>
+                </ul>
+
+                <div class="example-card">
+                    <h4>例子6：小孩长个儿与农作物拔节</h4>
+                    <ul>
+                        <li>小孩长个儿：天黑到子夜长得最快</li>
+                        <li>农作物：夜里能听到麦穗拔节的声音，但准在子夜以前结束</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 三、关键要"开窍" ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">三、关键要"开窍"</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>修道的人可以"开窍"，开发人身上的窍门，相当于安装了"信号放大器"，不但能接收天的生气、地的地气，还能接收人的的人气。</p>
+                </div>
+
+                <h4>窍与穴的区别：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>对比项</th>
+                                <th>穴位</th>
+                                <th>窍位</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>性质</td>
+                                <td>经络的小发电站</td>
+                                <td>与激素腺体有关</td>
+                            </tr>
+                            <tr>
+                                <td>影响</td>
+                                <td>影响一条经脉</td>
+                                <td>影响全身</td>
+                            </tr>
+                            <tr>
+                                <td>功能</td>
+                                <td>产生生物电，沿经络运行</td>
+                                <td>接收和发射能量</td>
+                            </tr>
+                            <tr>
+                                <td>位置</td>
+                                <td>经络学上的固定位置</td>
+                                <td>与腺体位置相关</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>九窍体系：</h4>
+                <div class="meridian-diagram">
+                    <pre>┌─────────────────────────────────────────────────────┐
+│                    【头上四窍】接天气                │
+│  1. 顶窍                                            │
+│  2. 意窍（上丹田）                                   │
+│  3. 玉枕窍（神窍）                                   │
+│  4. 总窍（泥丸宫）— 脑垂体，统管内分泌               │
+├─────────────────────────────────────────────────────┤
+│                  【腰腹三窍】接地气                  │
+│  5. 尾闾窍 — 肾上腺素集中地                          │
+│  6. 下丹田窍 — 性激素存储地                          │
+│  7. 阴窍（会阴窍）— 肛门前口，奇经八脉相会之处       │
+├─────────────────────────────────────────────────────┤
+│                  【胸部两窍】接人气                  │
+│  8. 夹脊窍 — 两胳膊窝连接处                          │
+│  9. 中丹田（绛宫）— 胸腺所在地                       │
+└─────────────────────────────────────────────────────┘</pre>
+                </div>
+
+                <!-- 各窍详解 -->
+                <h3 class="subsection-heading">【各窍详解】</h3>
+
+                <div class="summary-box">
+                    <h4>头上四窍（接天气）</h4>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>窍名</th>
+                                    <th>别名</th>
+                                    <th>位置</th>
+                                    <th>功能</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>顶窍</td>
+                                    <td>—</td>
+                                    <td>头顶</td>
+                                    <td>接收天气</td>
+                                </tr>
+                                <tr>
+                                    <td>意窍</td>
+                                    <td>上丹田</td>
+                                    <td>两眉两眼中间</td>
+                                    <td>意念接收发送，向性腺激素产生地</td>
+                                </tr>
+                                <tr>
+                                    <td>玉枕窍</td>
+                                    <td>神窍</td>
+                                    <td>后脑</td>
+                                    <td>打开后后脑胀开</td>
+                                </tr>
+                                <tr>
+                                    <td>总窍</td>
+                                    <td>泥丸宫</td>
+                                    <td>脑内</td>
+                                    <td>脑垂体，统管内分泌，花生米大小</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="caution-box">
+                    <p><strong>注意：</strong>打雷下大雨时不练功，这时天气不能接。</p>
+                </div>
+
+                <div class="summary-box">
+                    <h4>腰腹三窍（接地气）</h4>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>窍名</th>
+                                    <th>位置</th>
+                                    <th>功能</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>尾闾窍</td>
+                                    <td>命门下一寸，与气海相对</td>
+                                    <td>肾上腺素集中地，保持生命机能旺盛</td>
+                                </tr>
+                                <tr>
+                                    <td>下丹田窍</td>
+                                    <td>脐内三寸</td>
+                                    <td>性激素存储地，"炁穴"</td>
+                                </tr>
+                                <tr>
+                                    <td>阴窍</td>
+                                    <td>肛门前口</td>
+                                    <td>奇经八脉相会之处</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="caution-box">
+                    <p><strong>注意：</strong></p>
+                    <ul style="margin-bottom:0;">
+                        <li>尾闾窍 ≠ 下尾闾（尾骨第三节）</li>
+                        <li>阴窍 ≠ 会阴穴（两阴中间）</li>
+                    </ul>
+                </div>
+
+                <div class="summary-box">
+                    <h4>胸部两窍（接人气）</h4>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>窍名</th>
+                                    <th>位置</th>
+                                    <th>功能</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>夹脊窍</td>
+                                    <td>两胳膊窝连接处</td>
+                                    <td>接人气</td>
+                                </tr>
+                                <tr>
+                                    <td>中丹田</td>
+                                    <td>胸部正中</td>
+                                    <td>胸腺所在地，存储经气、荣气、营气</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 举例说明 -->
+                <h3 class="subsection-heading">【举例说明】</h3>
+
+                <div class="example-card">
+                    <h4>例子1：肾上腺素的威力</h4>
+                    <blockquote>
+                        <p>比如说，有个强盗在追我，我平时走十里路都很困难，可是他追我的时候，我可以一口气跑十里、二十里、三十里，甚至翻高墙都可以，因为只要有一滴两滴的肾上腺素，我立刻就能把无穷的潜力发挥出来。</p>
+                    </blockquote>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子2：杨老太太发功</h4>
+                    <blockquote>
+                        <p>有个修行不错的杨姓老太太，如果活着的话今年将近百岁了，她甚至可以用屁股发功发气，由脚心发功发气。这个功夫就深了，所谓人身无处不丹田。</p>
+                    </blockquote>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子3：地气与风水</h4>
+                    <p>地气的特性是"遇风则散，遇水则界"：</p>
+                    <ul>
+                        <li>喜欢水把它包围住</li>
+                        <li>遇水则截住它，把它留住</li>
+                        <li>遇到风就散了</li>
+                    </ul>
+                    <p>所以民间叫"风水"，正式学名叫"堪舆"（堪是天道，舆是地道）。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 四、现代人为什么不"开心" ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">四、现代人为什么不"开心"</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>夹脊窍和中丹田窍是接人气的。人与人交流，打开这两个窍，就叫"开心"。现代人天天防着别人，两窍紧闭，自然不接人气，活得不开心。</p>
+                </div>
+
+                <h4>开心与闭心的对比：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>状态</th>
+                                <th>表现</th>
+                                <th>结果</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>开心</td>
+                                <td>眉开眼笑，心胸开阔</td>
+                                <td>接人气，有人脉，气场对</td>
+                            </tr>
+                            <tr>
+                                <td>闭心</td>
+                                <td>愁眉苦脸，自我防卫</td>
+                                <td>不接人气，孤独，痛苦</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4>面相与心态的关系：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>纹路</th>
+                                <th>位置</th>
+                                <th>成因</th>
+                                <th>结果</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>烦恼线</td>
+                                <td>两眉中间靠两边</td>
+                                <td>愁眉苦脸</td>
+                                <td>—</td>
+                            </tr>
+                            <tr>
+                                <td>悬针纹</td>
+                                <td>两眉正中间</td>
+                                <td>长期不接人气</td>
+                                <td>上克父母，下克子女，老年孤独，非正常死亡</td>
+                            </tr>
+                            <tr>
+                                <td>阴骘纹</td>
+                                <td>悬针纹拐弯处</td>
+                                <td>多做好事</td>
+                                <td>逢凶化吉，贵人帮助</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 举例说明 -->
+                <h3 class="subsection-heading">【举例说明】</h3>
+
+                <div class="example-card">
+                    <h4>例子1：作者自身的经历</h4>
+                    <blockquote>
+                        <p>我从那个年代过来，人与人之间关系很紧张，也是不接人气，两眉中间就出现一条悬针纹，结果老年果然孤独，只好修道。</p>
+                    </blockquote>
+                    <p><strong>转机：</strong></p>
+                    <blockquote>
+                        <p>万幸啊，我这条悬针纹拐弯了。人活着要为别人做好事，做好事活着才有意义。如果烦恼很多接不到人气的人，能够强迫自己更多地为别人服务，他的悬针纹就会拐弯；这时候，这条线叫阴骘纹，也就是有阴德之纹。</p>
+                    </blockquote>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子2：人际交往的气场</h4>
+                    <blockquote>
+                        <p>我见到你，我很开心，你这个窍也就打开了。我见到你，你愁眉苦脸，怕我跟你借钱，赶紧自我防卫，这个窍也就闭上了。你不喜欢我，我也不会喜欢你，这两个窍不开，也就没"人气"。</p>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 五、重要问答摘录 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">五、重要问答摘录</h2>
+
+                <div class="qa-block">
+                    <div class="question">问1：习惯了弯腰驼背，纠正难吗？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong>驼背严重可用"背背佳"辅助：</p>
+                        <ul>
+                            <li>上午戴两小时，下午戴两小时</li>
+                            <li>不能整天戴</li>
+                            <li>慢慢训练坐有坐相、站有站相</li>
+                        </ul>
+                        <p><strong>坐相要点：</strong></p>
+                        <ul>
+                            <li>鼻子微微回收</li>
+                            <li>收下巴藏喉</li>
+                            <li>用下巴轻轻压住喉头</li>
+                            <li>头要正</li>
+                            <li>这样任脉立刻打通，有似尿非尿的感觉</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问2：S型脊柱不对吗？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong>S型脊柱已经是弯曲的，里面的神经都受到压迫。修炼时脊柱直起来，神经开始恢复，会产生"触"（感觉）。</p>
+                        <p><strong>八种常见触：</strong></p>
+                        <ul>
+                            <li>冷、热、酸、麻</li>
+                            <li>胀、痛、痒、蚁走感</li>
+                        </ul>
+                        <p><strong>共六十四种触：</strong>如感觉飘起来、沉下去、变大、变小等，都是神经恢复的反应。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问3：内视和返观是一回事吗？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong>是的。明朝李时珍说：</p>
+                        <blockquote>
+                            <p>"内景隧道，唯返观者能察照之。"</p>
+                        </blockquote>
+                        <p>经络的位置不是建立在解剖死人的基础上，而是修道的人返观内证感知到的。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问4：下丹田位置找不对会怎样？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong>起初找不对下丹田位置，将来就找不到"玄关一窍"的位置，炼精化气连起码的基础都没有，练也是盲修瞎练。</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问5：女性为什么要揉乳房？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong></p>
+                        <ol>
+                            <li><strong>斩赤龙：</strong>断月经，是女丹筑基功的完成</li>
+                            <li><strong>防治乳腺增生：</strong>现代女性十有七八得乳腺增生，揉乳房可防治</li>
+                        </ol>
+                        <p><strong>方法：</strong></p>
+                        <ul>
+                            <li>意守乳沟、膻中窍</li>
+                            <li>揉搓乳房、乳头</li>
+                            <li>由轻至重揉360-400次</li>
+                            <li>配合呼吸72次</li>
+                        </ul>
+                        <p><strong>原理：</strong>女性经血是从乳房的血下来的，修道返先天逆练，不是外排浪费，而是炼血化成气。</p>
+                        <p><strong>注意：</strong></p>
+                        <ul>
+                            <li>例假期间停止修炼</li>
+                            <li>排完月经后血色淡了再加紧练功</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问6：男性"九九还阳术"是什么？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong>男性修道筑基的辅助功法，就是搓睾丸。</p>
+                        <p><strong>方法：</strong></p>
+                        <ol>
+                            <li>手掌心扣住会阴</li>
+                            <li>用手指勾拉会阴，往上搓</li>
+                            <li>搂九九八十一下</li>
+                            <li>另一只手按着小肚子转圈</li>
+                            <li>左右换手，再来八十一下</li>
+                        </ol>
+                        <p><strong>效果：</strong>防病、治病、还阳、延寿</p>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问7：炼内丹必须双盘吗？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong></p>
+                        <ul>
+                            <li><strong>盘腿的作用：</strong>防漏。精气化为精液漏掉，连药也没法采。</li>
+                            <li><strong>《洗髓经》四动：</strong>不一定要盘腿，没有防漏问题。</li>
+                            <li><strong>炼内丹、求长寿、治大病：</strong>非得盘腿不可。</li>
+                            <li><strong>初学者：</strong>可以单盘或散盘，慢慢做到双盘。</li>
+                        </ul>
+                        <p><strong>案例：</strong>作者一位老师41岁时患肺结核、五更泻、遗精不止，用绳子把腿绑住硬盘，一口气盘坐四个半小时，疼得晕过去。结果：</p>
+                        <ul>
+                            <li>第二天不再拉稀</li>
+                            <li>一周后不再遗精</li>
+                            <li>一个半月后肺痨钙化</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问8：玄关一窍与下丹田是什么关系？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong>两者不是一回事。</p>
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>对比项</th>
+                                        <th>下丹田</th>
+                                        <th>玄关一窍</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>用途</td>
+                                        <td>初练时用</td>
+                                        <td>结丹结胎时用</td>
+                                    </tr>
+                                    <tr>
+                                        <td>位置</td>
+                                        <td>脐内三寸</td>
+                                        <td>中脉上，三脉七轮相连处</td>
+                                    </tr>
+                                    <tr>
+                                        <td>特点</td>
+                                        <td>固定位置</td>
+                                        <td>机至则显，机去则隐</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p><strong>道家三大秘密：</strong></p>
+                        <ol>
+                            <li>玄关一窍</li>
+                            <li>饮刀圭</li>
+                            <li>抽坎添离</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="qa-block">
+                    <div class="question">问9：海底轮和会阴穴是一回事吗？</div>
+                    <div class="answer">
+                        <p><strong>答：</strong>不是。</p>
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>名称</th>
+                                        <th>位置</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>海底轮（阴窍、阴跷窍）</td>
+                                        <td>肛门前口</td>
+                                    </tr>
+                                    <tr>
+                                        <td>会阴穴</td>
+                                        <td>两阴中间</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 六、本编核心要点总结 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">六、本编核心要点总结</h2>
+
+                <h3 class="subsection-heading">修道的四个递进层次</h3>
+                <div class="meridian-diagram">
+                    <pre>身正 → 气通 → 意静 → 神活</pre>
+                </div>
+
+                <h3 class="subsection-heading">九窍体系速记</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>类别</th>
+                                <th>窍名</th>
+                                <th>接收</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>头上四窍</td>
+                                <td>顶窍、意窍、玉枕窍、总窍</td>
+                                <td>天气</td>
+                            </tr>
+                            <tr>
+                                <td>腰腹三窍</td>
+                                <td>尾闾窍、下丹田、阴窍</td>
+                                <td>地气</td>
+                            </tr>
+                            <tr>
+                                <td>胸部两窍</td>
+                                <td>夹脊窍、中丹田</td>
+                                <td>人气</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 class="subsection-heading">日常实修要点</h3>
+                <ol>
+                    <li><strong>姿势：</strong>挺腰直背，鼻子微收，脊柱正直</li>
+                    <li><strong>作息：</strong>早睡（晚8-9点），抓住生气补充的最佳时间</li>
+                    <li><strong>心态：</strong>心胸开阔，多做好事，接人气</li>
+                    <li><strong>功法：</strong>
+                        <ul>
+                            <li>男性：九九还阳术（搓睾丸）</li>
+                            <li>女性：揉乳房（斩赤龙）</li>
+                        </ul>
+                    </li>
+                    <li><strong>盘腿后：</strong>30-60分钟内不能上卫生间，可喝水、吃东西、散步</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ==================== 七、金句摘录 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">七、金句摘录</h2>
+
+                <div class="quote-collection">
+                    <div class="quote-item">
+                        <ol>
+                            <li><strong>"身正才能气通，气通才能意静，意静才能神活。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="2">
+                            <li><strong>"修道不过就是修一个'静'字，心静意静。但修静的方法是什么？静修的方法就是开窍。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="3">
+                            <li><strong>"假传万卷书，真传一句话。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="4">
+                            <li><strong>"出死入生"</strong>：意念纷飞则气外放（出死），修静返观则气内收（入生）。</li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="5">
+                            <li><strong>"恬淡虚无，真气从之；精神内守，病安从来。"</strong> ——《内经知要》</li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="6">
+                            <li><strong>"凡不根于虚静者即是邪术，凡不归于易简者即是旁门。"</strong> ——《内经知要》</li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="7">
+                            <li><strong>"平衡曰静"</strong>：看一个人功夫高低，不是看他会表演，而是看他会不会平衡。</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 返回链接 -->
+        <a href="chapters.html" class="back-link">← 返回各编精要</a>
+
+        <!-- 整理说明 -->
+        <div class="note-footer">
+            <p>整理说明：本文档基于《呼吸之间》第一编内容整理，保留原文核心观点和举例，以理论+举例的方式呈现，便于理解和实修参考。</p>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 © 2024 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

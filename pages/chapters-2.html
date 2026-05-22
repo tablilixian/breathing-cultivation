@@ -1,0 +1,1614 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第二编：体会一个"静"字 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 页面标题 ===== */
+        .page-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid #e8e0d8;
+        }
+        .page-header h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #8B4513;
+        }
+        .page-header .subtitle {
+            color: #D4A574;
+            font-size: 1.1rem;
+        }
+
+        /* ===== 章节内容卡片 ===== */
+        .content-section {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08), 0 2px 12px rgba(0, 0, 0, 0.04);
+            padding: 1.8rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+        .content-section h2 {
+            font-size: 1.5rem;
+            color: #8B4513;
+            margin: 0 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #D4A574;
+        }
+        .content-section h3 {
+            font-size: 1.25rem;
+            color: #8B4513;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+        .content-section h4 {
+            font-size: 1.1rem;
+            color: #a0522d;
+            margin: 1.2rem 0 0.6rem 0;
+        }
+
+        /* ===== 小节标签 ===== */
+        .section-tag {
+            display: inline-block;
+            background: #f0e8de;
+            color: #8B4513;
+            padding: 0.2rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        /* ===== 核心观点框 ===== */
+        .core-point {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border-left: 4px solid #8B4513;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .core-point strong {
+            color: #8B4513;
+        }
+
+        /* ===== 引用块增强 ===== */
+        .content-section blockquote {
+            margin: 1.2rem 0;
+            padding: 1rem 1.5rem;
+            background-color: #faf5ef;
+            border-left: 4px solid #D4A574;
+            border-radius: 0 6px 6px 0;
+            color: #555;
+        }
+        .content-section blockquote p {
+            margin-bottom: 0.5rem;
+            font-style: italic;
+        }
+        .content-section blockquote p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ===== 表格样式 ===== */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 1rem 0;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+        }
+        .content-section table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+        .content-section thead {
+            background-color: #8B4513;
+            color: #FAF8F5;
+        }
+        .content-section thead th {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .content-section tbody td {
+            padding: 0.65rem 1rem;
+            border-bottom: 1px solid #e8e0d8;
+        }
+        .content-section tbody tr:nth-child(even) {
+            background-color: #faf5ef;
+        }
+        .content-section tbody tr:hover {
+            background-color: #f0e8de;
+        }
+
+        /* ===== 代码块 ===== */
+        .code-block {
+            background-color: #f5f0ea;
+            border: 1px solid #e0d5c8;
+            border-radius: 6px;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+            overflow-x: auto;
+            font-size: 1rem;
+            line-height: 1.9;
+            color: #5a3e28;
+            font-family: "Source Han Serif SC", "Noto Serif SC", "SimSun", "STSong", "Songti SC", serif;
+            text-align: center;
+        }
+
+        /* ===== 列表样式 ===== */
+        .content-section ul, .content-section ol {
+            padding-left: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        .content-section li {
+            margin-bottom: 0.5rem;
+            line-height: 1.7;
+        }
+
+        /* ===== 问答样式 ===== */
+        .qa-item {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+            padding: 1.2rem 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #8B4513;
+        }
+        .qa-item .question {
+            font-weight: 700;
+            color: #8B4513;
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+        }
+        .qa-item .question::before {
+            content: "问：";
+            color: #D4A574;
+        }
+        .qa-item .answer {
+            padding-left: 1rem;
+            border-left: 2px dashed #e0d5c8;
+        }
+        .qa-item .answer::before {
+            content: "答：";
+            font-weight: 700;
+            color: #8B4513;
+        }
+
+        /* ===== 金句摘录 ===== */
+        .golden-quotes {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 2px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .golden-quotes h3 {
+            text-align: center;
+            color: #8B4513;
+            margin-bottom: 1rem;
+        }
+        .golden-quotes ol {
+            padding-left: 1.5rem;
+        }
+        .golden-quotes li {
+            margin-bottom: 0.8rem;
+            line-height: 1.7;
+        }
+        .golden-quotes strong {
+            color: #8B4513;
+        }
+
+        /* ===== 返回链接 ===== */
+        .back-link {
+            display: block;
+            text-align: center;
+            margin: 2rem 0;
+            padding: 1rem;
+            background: linear-gradient(135deg, #f5f0ea, #ede5d8);
+            border-radius: 8px;
+            text-decoration: none;
+            color: #8B4513;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .back-link:hover {
+            background: linear-gradient(135deg, #ede5d8, #e0d5c8);
+            text-decoration: none;
+            color: #a0522d;
+        }
+
+        /* ===== 分隔线 ===== */
+        .section-divider {
+            border: none;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #D4A574, transparent);
+            margin: 2rem 0;
+        }
+
+        /* ===== 手机适配 ===== */
+        @media (max-width: 600px) {
+            .content-section {
+                padding: 1.2rem 1rem;
+            }
+            .content-section h2 {
+                font-size: 1.3rem;
+            }
+            .content-section h3 {
+                font-size: 1.15rem;
+            }
+            .page-header h1 {
+                font-size: 1.6rem;
+            }
+            .qa-item {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html" class="active">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主内容 -->
+    <main class="main-content">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="chapters.html">各编精要</a>
+            <span>&gt;</span>
+            第二编：体会一个"静"字
+        </div>
+
+        <!-- 页面标题 -->
+        <div class="page-header">
+            <h1>第二编：体会一个"静"字</h1>
+            <p class="subtitle">修道方法论的核心篇章</p>
+        </div>
+
+        <!-- 本编概述 -->
+        <div class="content-section">
+            <h2>本编概述</h2>
+            <div class="core-point">
+                <strong>核心观点：</strong>修道就是修"静"，但静不是不动，而是"意静而气动"，是在动中求静、求平衡。
+            </div>
+            <p>第二编是修道方法论的核心篇章，围绕一个"静"字展开。本编系统讲解了修道的方法、目的、如何理解和修"静"，以及具体的修炼技巧。核心观点是：修道就是修"静"，但静不是不动，而是"意静而气动"，是在动中求静、求平衡。</p>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 一、修道的方法 -->
+        <div class="content-section">
+            <h2>一、修道的方法</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>修道的方法有阶段性，分为有为法、半有为半无为、无为法三个阶段。
+            </div>
+
+            <h4>三阶段体系</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>阶段</th>
+                            <th>名称</th>
+                            <th>特点</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>初级</td>
+                            <td>炼精化气（筑基）</td>
+                            <td>有为法</td>
+                            <td>有意有为，"有欲观其窍"</td>
+                        </tr>
+                        <tr>
+                            <td>中级</td>
+                            <td>炼气化神</td>
+                            <td>半有为半无为</td>
+                            <td>过渡阶段</td>
+                        </tr>
+                        <tr>
+                            <td>高级</td>
+                            <td>炼神还虚</td>
+                            <td>无为法</td>
+                            <td>法法自生，法法自灭</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>有为法要领</h4>
+            <ul>
+                <li>"有欲观其窍"：用思维的"火"和呼吸的"风"去催逼加热窍位</li>
+                <li>守窍目的：使气血发热遍及全身，运化整体</li>
+                <li>守窍方法：似守非守，若有若无（死守会长气瘤，轻守等于不守）</li>
+            </ul>
+
+            <h4>无为法特点</h4>
+            <ul>
+                <li>不能教，一教就落入后天</li>
+                <li>是生命本能的调动，方法自己出现</li>
+                <li>老师的作用是"证法"——印证境界是否正确</li>
+            </ul>
+
+            <h3><span class="section-tag">举例说明</span></h3>
+
+            <h4>例子1：六祖慧能的说法</h4>
+            <p>《六祖坛经》里六祖慧能说：</p>
+            <blockquote>
+                <p>"我没有给你们讲过佛法，如果你们硬要说我给你们讲过佛法了，那我是在诓骗你们，那我就是在犯妄语戒。"</p>
+            </blockquote>
+            <p><strong>原因：</strong></p>
+            <ul>
+                <li>真正的佛法无理可说，无法可讲</li>
+                <li>非语言文字可以解说</li>
+                <li>非常规思维可以思维</li>
+                <li>能讲的都是比喻</li>
+            </ul>
+
+            <h4>例子2：《悟真篇》的论述</h4>
+            <blockquote>
+                <p>"始于有作人难见，及至无为众始知。但见无为为要妙，岂知有作是根基。"</p>
+            </blockquote>
+            <p><strong>说明：</strong>有为法是根基，和无为法同等重要。</p>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 二、修道的目的 -->
+        <div class="content-section">
+            <h2>二、修道的目的</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>通过有为法进入无为法，真正进入修大道之门。修道的目的因人而异，但最终都是返本还原、返璞归真。
+            </div>
+
+            <h4>不同层次的目的</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>层次</th>
+                            <th>目的</th>
+                            <th>内容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>初级</td>
+                            <td>健康长寿</td>
+                            <td>强身健体、防病治病</td>
+                        </tr>
+                        <tr>
+                            <td>中级</td>
+                            <td>延年益寿</td>
+                            <td>返老还童、开发智慧、适应环境</td>
+                        </tr>
+                        <tr>
+                            <td>高级</td>
+                            <td>避祸保平安</td>
+                            <td>趋吉避凶、预知感知</td>
+                        </tr>
+                        <tr>
+                            <td>更高级</td>
+                            <td>成仙成佛</td>
+                            <td>炼虚合道、与道合真</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>"八不怕"境界</h4>
+            <ul>
+                <li>不怕冷、不怕热</li>
+                <li>不怕活、不怕死</li>
+                <li>不怕撑、不怕饿</li>
+                <li>不怕醒、不怕睡</li>
+            </ul>
+
+            <h3><span class="section-tag">举例说明</span></h3>
+
+            <h4>例子1：修道人的生死观</h4>
+            <p>修道的人可以预知自己的生死，也可以和上天商量通融：</p>
+            <blockquote>
+                <p>"我可以预知将来五年内我不会死，五年后，如果我还想活，那么好好修行，再活五年。"</p>
+            </blockquote>
+
+            <h4>例子2：坐脱立亡</h4>
+            <p>有功夫的修行人可以做到"坐脱立亡"：</p>
+            <ul>
+                <li>意守膏、肓二窍</li>
+                <li>然后"命入膏肓"走人</li>
+                <li>提前告诉别人明天来，第二天已经"坐化升天"</li>
+            </ul>
+
+            <h4>例子3：崂山道人</h4>
+            <p>去过山东烟台青岛的崂山，那些山里头的道人一个一个都是在山洞中原地"坐化"的。</p>
+
+            <h3><span class="section-tag">重要概念</span></h3>
+
+            <h4>处世与养生</h4>
+            <blockquote>
+                <p>"处世就是养生。会处世的人一定会养生，会养生的人一定会处世。处世就是要以诚心、爱心、善心、慈心待人。"</p>
+            </blockquote>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 三、如何理解"静" -->
+        <div class="content-section">
+            <h2>三、如何理解"静"</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>静不是不动，而是"动中求静"，是全面的平衡和谐。
+            </div>
+
+            <h4>静的本质</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>误解</th>
+                            <th>正解</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>静就是不动</td>
+                            <td>静是动中之静</td>
+                        </tr>
+                        <tr>
+                            <td>静是身体不动</td>
+                            <td>静是意静而气血内动</td>
+                        </tr>
+                        <tr>
+                            <td>静是什么都不想</td>
+                            <td>静是什么都没想，又什么都清楚</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>"平衡曰静"</h4>
+            <ul>
+                <li>身体各部位必须平衡</li>
+                <li>心态必须平衡</li>
+                <li>静是全面的平衡</li>
+            </ul>
+
+            <h4>相对世界的特点</h4>
+            <p>我们这个世界一切都是相对的：</p>
+            <ul>
+                <li>有阴必有阳，有男必有女</li>
+                <li>有好必有坏，有增必有减</li>
+                <li>没有绝对的真理，只有相对中的绝对</li>
+            </ul>
+
+            <h4>五个对立统一</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>对立统一</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>松与张</td>
+                            <td>松中必有张，张中必有松</td>
+                        </tr>
+                        <tr>
+                            <td>动与静</td>
+                            <td>动中必有静，静中必有动</td>
+                        </tr>
+                        <tr>
+                            <td>虚与实</td>
+                            <td>虚中必有实，实中必有虚</td>
+                        </tr>
+                        <tr>
+                            <td>吸与斥</td>
+                            <td>吸中必有斥，斥中必有吸</td>
+                        </tr>
+                        <tr>
+                            <td>练与养</td>
+                            <td>练中必有养，养中必有练</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><span class="section-tag">举例说明</span></h3>
+
+            <h4>例子1：睡觉也在动</h4>
+            <blockquote>
+                <p>"睡着了，我们十二经脉的气血仍在运行，血管里的血液也在运行。我们的气血，差不多13～15分钟要运行一周。"</p>
+            </blockquote>
+
+            <h4>例子2：佛法无边的含义</h4>
+            <p>"佛法无边"不是"佛法万能"，而是：</p>
+            <blockquote>
+                <p>"佛法不着边际，不偏执一边，不极'左'也不极右。"</p>
+            </blockquote>
+            <p>释迦牟尼亲自说过有四不能：</p>
+            <ul>
+                <li>定业不可改</li>
+                <li>无缘不可度</li>
+            </ul>
+
+            <h4>例子3：含三归一</h4>
+            <p>大道讲"三"而不是"二"：</p>
+            <ul>
+                <li>不是合二为一，也不是一分为二</li>
+                <li>而是含三归一</li>
+                <li>阴、阳、含阴含阳</li>
+            </ul>
+            <blockquote>
+                <p>"根本没有纯粹的阴纯粹的阳，总是相互包含的。"</p>
+            </blockquote>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 四、如何修"静" -->
+        <div class="content-section">
+            <h2>四、如何修"静"</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>修静的方法是"返"字，通过六根（眼、耳、鼻、舌、身、意）中的一根来修炼，达到解脱。
+            </div>
+
+            <h4>修炼原则</h4>
+            <ul>
+                <li>一根解脱清净 → 带动其他五根都进入清净</li>
+                <li>尤其是意根，一定要清净</li>
+                <li>清净了就能"转识成智"</li>
+            </ul>
+
+            <h4>最佳修炼时间</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>时间范围</th>
+                            <th>最佳时间</th>
+                            <th>原因</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>一天</td>
+                            <td>子时、午时</td>
+                            <td>阴阳交替</td>
+                        </tr>
+                        <tr>
+                            <td>一月</td>
+                            <td>节气前后三天</td>
+                            <td>阴阳交替</td>
+                        </tr>
+                        <tr>
+                            <td>一年</td>
+                            <td>农历二八月</td>
+                            <td>最佳修炼时间</td>
+                        </tr>
+                        <tr>
+                            <td>特殊</td>
+                            <td>夏至、冬至</td>
+                            <td>身体转变的关键时刻</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>活子时与死子时</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>概念</th>
+                            <th>含义</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>死子时</td>
+                            <td>午夜23点-凌晨1点</td>
+                        </tr>
+                        <tr>
+                            <td>活子时</td>
+                            <td>身体阳气生发时（阳举）</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <blockquote>
+                <p>"不必天边寻子午，身中自有一阳生"</p>
+            </blockquote>
+
+            <h3><span class="section-tag">举例说明</span></h3>
+
+            <h4>例子1：《道德经》的正确理解</h4>
+            <p>"道可道，非常道"的正确含义：</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>误解</th>
+                            <th>正解</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>"大道是可以说的，但它不是一般平常的道理"</td>
+                            <td>"大道是可变之道，并非常住不变之道"</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><strong>依据：</strong>春秋战国时期"说"用的是"曰"字，不是"道"字。</p>
+
+            <h4>例子2：冬至的重要性</h4>
+            <p>古人认为冬至才是新的一年的开始。夏至和冬至这两天特别重要：</p>
+            <ul>
+                <li>是人身体转变的时候</li>
+                <li>要特别认真地对待</li>
+                <li>加强、加长做功夫的时间</li>
+                <li>会一年都舒畅无灾病</li>
+            </ul>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 五、观世音菩萨是怎样修成佛的 -->
+        <div class="content-section">
+            <h2>五、观世音菩萨是怎样修成佛的</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>观世音菩萨通过"返听"修成佛，以一根（耳根）带动六根解脱。
+            </div>
+
+            <h4>观世音菩萨的修行经历</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>阶段</th>
+                            <th>内容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>前身</td>
+                            <td>斯里兰卡太子，名宝尚</td>
+                        </tr>
+                        <tr>
+                            <td>遭遇</td>
+                            <td>被奸臣陷害，流放孤岛受苦十二年</td>
+                        </tr>
+                        <tr>
+                            <td>师父</td>
+                            <td>法藏（阿弥陀佛）</td>
+                        </tr>
+                        <tr>
+                            <td>修行方法</td>
+                            <td>听海潮音，返听</td>
+                        </tr>
+                        <tr>
+                            <td>成就</td>
+                            <td>修成正法明佛</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>修行方法</h4>
+            <ol>
+                <li>听海潮的潮起潮落</li>
+                <li>声音从外部进入耳朵</li>
+                <li>久而久之返听，发现声音从耳朵里来</li>
+                <li>渐渐感到潮水来自心中，心潮澎湃</li>
+                <li>心潮澎湃归于寂灭，妄念止息</li>
+            </ol>
+
+            <h4>原理</h4>
+            <blockquote>
+                <p>"通过一根，耳根返听，一直到妄听，以一根带动六根清净，解脱而得。一根得返还，六根俱解脱。"</p>
+            </blockquote>
+
+            <h3><span class="section-tag">不同修行方法举例</span></h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>修行者</th>
+                            <th>方法</th>
+                            <th>入定名称</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>观世音</td>
+                            <td>耳根返听</td>
+                            <td>声音闻定</td>
+                        </tr>
+                        <tr>
+                            <td>释迦牟尼</td>
+                            <td>观星悟道</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>达摩老祖</td>
+                            <td>意根</td>
+                            <td>明心定</td>
+                        </tr>
+                        <tr>
+                            <td>魏伯阳</td>
+                            <td>身根</td>
+                            <td>金丹</td>
+                        </tr>
+                        <tr>
+                            <td>陈抟老祖</td>
+                            <td>卧功意根</td>
+                            <td>无为</td>
+                        </tr>
+                        <tr>
+                            <td>其他</td>
+                            <td>眼根</td>
+                            <td>香火定</td>
+                        </tr>
+                        <tr>
+                            <td>其他</td>
+                            <td>鼻根</td>
+                            <td>息风定</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><span class="section-tag">重要说明</span></h3>
+
+            <h4>观世音菩萨本是男身，到中国后变成女身的原因</h4>
+            <ul>
+                <li>菩萨本无男女</li>
+                <li>东方女性苦难深重</li>
+                <li>为了传法救度她们</li>
+                <li>阿拉伯司水女神阿丽娜的性格太像观音</li>
+            </ul>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 六、少林寺的《洗髓经》 -->
+        <div class="content-section">
+            <h2>六、少林寺的《洗髓经》</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>《洗髓经》的方法是"返观"，通过脊柱的"四动"来入静。
+            </div>
+
+            <h4>四动要领</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>要领</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>轻</td>
+                            <td>不要用力</td>
+                        </tr>
+                        <tr>
+                            <td>柔</td>
+                            <td>不要僵硬</td>
+                        </tr>
+                        <tr>
+                            <td>慢</td>
+                            <td>不要快</td>
+                        </tr>
+                        <tr>
+                            <td>圆</td>
+                            <td>不要断，连续地动</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>四动类型</h4>
+            <ul>
+                <li>摆动</li>
+                <li>转动</li>
+                <li>蛹动</li>
+                <li>蠕动</li>
+            </ul>
+
+            <h4>修炼方法</h4>
+            <ol>
+                <li>闭上眼睛坐着</li>
+                <li>想脊柱直了、放松了</li>
+                <li>慢慢地连续地不用力地动</li>
+                <li>动到一定程度就忘掉了，不动了</li>
+                <li>很容易入静</li>
+            </ol>
+
+            <h3><span class="section-tag">举例说明</span></h3>
+
+            <h4>例子：返观的作用</h4>
+            <p>《洗髓经》里用的方法就是返观，观世音菩萨用的是返听。</p>
+            <blockquote>
+                <p>"顺则成人逆成仙。修炼就是要返要逆，由返，然后到忘了它，道自在其中。"</p>
+            </blockquote>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 七、"正身"必"内省" -->
+        <div class="content-section">
+            <h2>七、"正身"必"内省"</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>修道就是三件事——正身、内省、止息。正身必内省，内省必正身。
+            </div>
+
+            <h4>三件事的关系</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>项目</th>
+                            <th>内容</th>
+                            <th>关系</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>正身</td>
+                            <td>姿势要正，调形</td>
+                            <td>正身必内省</td>
+                        </tr>
+                        <tr>
+                            <td>内省</td>
+                            <td>凝神，返视返听</td>
+                            <td>内省必正身</td>
+                        </tr>
+                        <tr>
+                            <td>止息</td>
+                            <td>屏息、闭息</td>
+                            <td>高级阶段</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>正身的二十六个要点</h4>
+            <p>正身的要点有二十六个，各有秘诀。这些秘诀：</p>
+            <ul>
+                <li>古代亲传弟子快死时才传</li>
+                <li>极为保密</li>
+                <li>是多少代人的总结，血汗换来的</li>
+                <li>秘诀不是练的，是体会的窍门、捷径</li>
+            </ul>
+
+            <h4>正身与做人的关系</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>层面</th>
+                            <th>内容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>小道</td>
+                            <td>调整姿势，技术</td>
+                        </tr>
+                        <tr>
+                            <td>大道</td>
+                            <td>做人正派，堂堂正正</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><span class="section-tag">举例说明</span></h3>
+
+            <h4>例子1：墨子的内省方法</h4>
+            <blockquote>
+                <p>"吾日三省吾身"</p>
+            </blockquote>
+
+            <h4>例子2：袁了凡的反省方法</h4>
+            <p>《了凡四训》里袁了凡先生的做法：</p>
+            <ul>
+                <li>起恶念或做错事 → 搁一个黑棋子（黑豆）</li>
+                <li>起善念或做好事 → 搁一个白棋子（白豆）</li>
+            </ul>
+
+            <h4>例子3：仁者无敌</h4>
+            <blockquote>
+                <p>"仁者无敌，从大道来讲，是我绝不跟你争斗，绝对没有恨你、仇视你的心。心里没有敌人，当然就不会恐惧了。"</p>
+            </blockquote>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 八、谈"盘腿" -->
+        <div class="content-section">
+            <h2>八、谈"盘腿"</h2>
+
+            <h3><span class="section-tag">理论</span></h3>
+            
+            <div class="core-point">
+                <strong>核心观点：</strong>盘腿的首要目的是防漏（防止精气外泄），其次还能温暖脚心、入定不倒。
+            </div>
+
+            <h4>盘腿的三大作用</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>作用</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>防漏</td>
+                            <td>防止精气外泄</td>
+                        </tr>
+                        <tr>
+                            <td>温暖脚心</td>
+                            <td>促进血液循环</td>
+                        </tr>
+                        <tr>
+                            <td>入定不倒</td>
+                            <td>稳固身体</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>盘腿的十二种姿势</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>名称</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>散盘（铜盘）</td>
+                            <td>最简单</td>
+                        </tr>
+                        <tr>
+                            <td>单盘（银盘）</td>
+                            <td>一腿在上，一腿在下</td>
+                        </tr>
+                        <tr>
+                            <td>双盘</td>
+                            <td>最高等</td>
+                        </tr>
+                        <tr>
+                            <td>降魔坐</td>
+                            <td>先右脚压左股，后左脚压右股</td>
+                        </tr>
+                        <tr>
+                            <td>吉祥坐</td>
+                            <td>先左脚压右股，后右脚压左股，所有佛都这么坐</td>
+                        </tr>
+                        <tr>
+                            <td>骑鹤坐</td>
+                            <td>农村老太太常用</td>
+                        </tr>
+                        <tr>
+                            <td>象坐</td>
+                            <td>两腿前伸抱圆</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><span class="section-tag">盘腿的关键</span></h3>
+
+            <h4>关键不在腿，在腰和颈</h4>
+            <ul>
+                <li>坐姿不正确 → 臀尖疼、腿疼</li>
+                <li>痛是气不通</li>
+                <li>通则不痛，痛则不通</li>
+            </ul>
+
+            <h4>正确的坐法</h4>
+            <ol>
+                <li>先挺直腰</li>
+                <li>往前伏一下</li>
+                <li>上半身起来，下半身不动</li>
+                <li>重心落在中间，压在会阴穴上</li>
+                <li>不是90度，而是稍往前</li>
+            </ol>
+
+            <h4>重心位置</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>错误</th>
+                            <th>正确</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>重心压在臀尖上</td>
+                            <td>重心压在会阴穴上</td>
+                        </tr>
+                        <tr>
+                            <td>坐久了臀尖疼</td>
+                            <td>坐在"莲花座"上</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3><span class="section-tag">晃海方法</span></h3>
+
+            <h4>什么是晃海</h4>
+            <ul>
+                <li>海 = 海底轮 = 肛门前口 = 阴窍</li>
+                <li>以阴窍为中心画圈</li>
+                <li>像画冰激凌蛋卷</li>
+            </ul>
+
+            <h4>晃海要领</h4>
+            <ul>
+                <li>越慢越好</li>
+                <li>越柔和越好</li>
+                <li>不要用力</li>
+                <li>要慢，要圆</li>
+            </ul>
+
+            <h4>晃海的作用</h4>
+            <ul>
+                <li>调正和拉直脊柱</li>
+                <li>盘坐前的预备动作</li>
+                <li>使盘腿渐渐气通，不再疼</li>
+            </ul>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 九、重要问答摘录 -->
+        <div class="content-section">
+            <h2>九、重要问答摘录</h2>
+
+            <!-- 问1 -->
+            <div class="qa-item">
+                <div class="question">内家拳是从丹道来的吗？</div>
+                <div class="answer">
+                    <p><strong>答：</strong>是的。中华武术真正的根基是丹道。</p>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>对比</th>
+                                    <th>真太极拳</th>
+                                    <th>现代太极</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>来源</td>
+                                    <td>炼内丹自动出现</td>
+                                    <td>人为编成套路</td>
+                                </tr>
+                                <tr>
+                                    <td>性质</td>
+                                    <td>内丹的外动、外架</td>
+                                    <td>太极操、太极舞</td>
+                                </tr>
+                                <tr>
+                                    <td>特点</td>
+                                    <td>自发的</td>
+                                    <td>人为的</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><strong>内家高手过招：</strong></p>
+                    <ul>
+                        <li>先看眼睛</li>
+                        <li>各站一边走步转圈</li>
+                        <li>一方眼睛眨巴、气散 → 输赢已定</li>
+                        <li>根本不需要交手</li>
+                    </ul>
+                    <h4>例子：杨露蝉与董海川</h4>
+                    <p>太极拳高手杨露蝉和八卦掌高手董海川较量：</p>
+                    <ul>
+                        <li>两个人走了三天的圈</li>
+                        <li>互相听拳听了三天</li>
+                        <li>双方都浑然一体，了无破绽</li>
+                        <li>最后根本没交手，打了个平手</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问2 -->
+            <div class="qa-item">
+                <div class="question">内力和肌肉的力有什么区别？</div>
+                <div class="answer">
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>对比</th>
+                                    <th>力</th>
+                                    <th>劲</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>路线</td>
+                                    <td>走直线</td>
+                                    <td>走旋转</td>
+                                </tr>
+                                <tr>
+                                    <td>特点</td>
+                                    <td>发出去就没有了</td>
+                                    <td>整体的力</td>
+                                </tr>
+                                <tr>
+                                    <td>窍位</td>
+                                    <td>力窍在气海</td>
+                                    <td>劲窍在命门窍</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><strong>孔子的"中和之气"：</strong></p>
+                    <ul>
+                        <li>"中" = 引而未发谓之中</li>
+                        <li>"和" = 发而皆中谓之和</li>
+                    </ul>
+                    <blockquote>
+                        <p>"就像一张弓，拉开来要射未射，这个时候才有力量。"</p>
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- 问3 -->
+            <div class="qa-item">
+                <div class="question">内气究竟是什么气？</div>
+                <div class="answer">
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>气的名称</th>
+                                    <th>特点</th>
+                                    <th>能否练</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>卫气</td>
+                                    <td>走肌肉缝、真皮层，人体辉光</td>
+                                    <td>能练（意到气到）</td>
+                                </tr>
+                                <tr>
+                                    <td>营气</td>
+                                    <td>走经络血管，润泽脏腑</td>
+                                    <td>只能调</td>
+                                </tr>
+                                <tr>
+                                    <td>真气</td>
+                                    <td>先天一气，宇宙本体动能</td>
+                                    <td>只能养</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><strong>气的层次：</strong></p>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>层次</th>
+                                    <th>名称</th>
+                                    <th>别名</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>半先天</td>
+                                    <td>卫气</td>
+                                    <td>浮阳气</td>
+                                </tr>
+                                <tr>
+                                    <td>半先天</td>
+                                    <td>营气</td>
+                                    <td>正阳气、经气、荣气、和气</td>
+                                </tr>
+                                <tr>
+                                    <td>先天</td>
+                                    <td>真气</td>
+                                    <td>纯阳气、真元之气、先天一气</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 问4 -->
+            <div class="qa-item">
+                <div class="question">如何开中丹田窍？</div>
+                <div class="answer">
+                    <p><strong>答：</strong>打开中丹田窍的方法叫舒心、开心、开胸。</p>
+                    <p><strong>要领：</strong></p>
+                    <ul>
+                        <li>笑脸常开，面带慈祥</li>
+                        <li>心胸开阔</li>
+                        <li>胸肋骨微张</li>
+                        <li>撑肩包背</li>
+                        <li>两肩间好像有根弓弦在轻轻拉直</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问5 -->
+            <div class="qa-item">
+                <div class="question">修道怕风怎么防范？</div>
+                <div class="answer">
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>情况</th>
+                                    <th>防范方法</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>平时练功</td>
+                                    <td>膝盖一定要盖一层布（膝盖最怕受风）</td>
+                                </tr>
+                                <tr>
+                                    <td>咳嗽时</td>
+                                    <td>背后盖毛巾，盖住玉枕</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <blockquote>
+                        <p>"天热的时候可以什么都不穿，光屁股练功都可以，但膝盖一定要盖一层布。"</p>
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- 问6 -->
+            <div class="qa-item">
+                <div class="question">牙齿平时要轻叩，起什么作用？</div>
+                <div class="answer">
+                    <p><strong>叩齿的作用：</strong></p>
+                    <ol>
+                        <li>健肾（肾主骨齿）</li>
+                        <li>关住肾气不外漏</li>
+                        <li>帮助思想集中（牙一咬，输出神经受抑制）</li>
+                    </ol>
+                    <p><strong>小便时咬牙：</strong></p>
+                    <ul>
+                        <li>咬紧牙关小便</li>
+                        <li>防止肾气随尿排走</li>
+                        <li>固齿、健齿</li>
+                    </ul>
+                    <p><strong>肾气足的表现：</strong></p>
+                    <ul>
+                        <li>睡好早起</li>
+                        <li>牙齿轻轻一咬就有嘶嘶的声音</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问7 -->
+            <div class="qa-item">
+                <div class="question">卷舌的作用是什么？</div>
+                <div class="answer">
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>作用</th>
+                                    <th>说明</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>搭鹊桥</td>
+                                    <td>任督二脉相通</td>
+                                </tr>
+                                <tr>
+                                    <td>产生口水</td>
+                                    <td>口水含多种酶，叫"长生酒"、"神水"</td>
+                                </tr>
+                                <tr>
+                                    <td>专心一致</td>
+                                    <td>舌为心之苗</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><strong>金津玉液：</strong></p>
+                    <ul>
+                        <li>炼到"玉液还丹"时</li>
+                        <li>口水从脑间滴下来</li>
+                        <li>透明的，甜的，像葡萄糖一样甜</li>
+                    </ul>
+                    <p><strong>口水的别名：</strong></p>
+                    <ul>
+                        <li>黄婆</li>
+                        <li>真意</li>
+                        <li>龙虎交媾的媒介</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问8 -->
+            <div class="qa-item">
+                <div class="question">"鼻拉脐，降火气"是什么意思？</div>
+                <div class="answer">
+                    <p><strong>方法：</strong></p>
+                    <ul>
+                        <li>收颌，头部微向后收</li>
+                        <li>鼻子和肚脐垂直</li>
+                        <li>像拉了一条竖线</li>
+                    </ul>
+                    <p><strong>效果：</strong></p>
+                    <ul>
+                        <li>脉道打通</li>
+                        <li>卫气降下来</li>
+                        <li>肝火立即下降</li>
+                    </ul>
+                    <blockquote>
+                        <p>"假定我们很生气，要跟人吵架，只要这么一收颌，鼻拉脐，肝火立即下降，让你生不起气来。"</p>
+                    </blockquote>
+                    <p><strong>验证：</strong></p>
+                    <ul>
+                        <li>下部有似尿非尿的感觉</li>
+                        <li>说明任脉已经开通</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问9 -->
+            <div class="qa-item">
+                <div class="question">站桩时腿的要求是什么？</div>
+                <div class="answer">
+                    <p><strong>屈中有挺：</strong></p>
+                    <ul>
+                        <li>往下蹲是屈</li>
+                        <li>意念中是站起来、是挺</li>
+                        <li>时间长了，腿会不酸、不疼</li>
+                    </ul>
+                    <p><strong>注意事项：</strong></p>
+                    <ul>
+                        <li>膝盖不要超过脚尖</li>
+                        <li>别蹲太低</li>
+                    </ul>
+                    <h4>例子：郝大通的站桩</h4>
+                    <p>王重阳的徒弟郝大通：</p>
+                    <ul>
+                        <li>炼丹站在海边</li>
+                        <li>"童子拜观音"式</li>
+                        <li>一只脚落地闭着眼睛站</li>
+                        <li>能站九个小时</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问10 -->
+            <div class="qa-item">
+                <div class="question">坐在椅子上练功，最理想的坐姿是什么？</div>
+                <div class="answer">
+                    <p><strong>要点：</strong></p>
+                    <ol>
+                        <li>往前坐，坐在椅子前半部分</li>
+                        <li>或坐在椅子角</li>
+                        <li>椅子面压迫屁股面积越小越好</li>
+                        <li>直腰拔背</li>
+                    </ol>
+                    <p><strong>承扶穴的作用：</strong></p>
+                    <ul>
+                        <li>臀部尖上的穴位</li>
+                        <li>只压住承扶穴 = 把孙悟空压在五指山下</li>
+                        <li>帮助减少胡思乱想</li>
+                        <li>容易意静</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 问11 -->
+            <div class="qa-item">
+                <div class="question">直腰时肚子是鼓还是收？</div>
+                <div class="answer">
+                    <p><strong>初练时：</strong></p>
+                    <ul>
+                        <li>可以鼓，也可以收</li>
+                        <li>用腹式呼吸</li>
+                    </ul>
+                    <p><strong>打通气脉后：</strong></p>
+                    <ul>
+                        <li>小腹自然内收、贴背</li>
+                        <li>不需凸凹</li>
+                        <li>进入体呼吸阶段</li>
+                    </ul>
+                    <p><strong>虚心实腹：</strong></p>
+                    <ul>
+                        <li>肚子里有气，气海充满 → 实</li>
+                        <li>肚子内收 → 虚</li>
+                    </ul>
+                    <p><strong>验证：</strong></p>
+                    <ul>
+                        <li>背直了</li>
+                        <li>三阴自动提起</li>
+                        <li>松密处，开海底窍</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 十、本编核心要点总结 -->
+        <div class="content-section">
+            <h2>十、本编核心要点总结</h2>
+
+            <h3>修道的核心</h3>
+            <div class="code-block">
+修道 = 修"静"<br>
+静 = 动中求静 = 意静而气动 = 全面平衡<br>
+方法 = "返"字
+            </div>
+
+            <h3>三阶段修炼</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>阶段</th>
+                            <th>名称</th>
+                            <th>方法</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>初级</td>
+                            <td>炼精化气</td>
+                            <td>有为法</td>
+                        </tr>
+                        <tr>
+                            <td>中级</td>
+                            <td>炼气化神</td>
+                            <td>半有为半无为</td>
+                        </tr>
+                        <tr>
+                            <td>高级</td>
+                            <td>炼神还虚</td>
+                            <td>无为法</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>修道三件事</h3>
+            <ol>
+                <li><strong>正身：</strong>姿势要正，调形</li>
+                <li><strong>内省：</strong>凝神，返视返听</li>
+                <li><strong>止息：</strong>屏息、闭息（高级阶段）</li>
+            </ol>
+
+            <h3>盘腿要点</h3>
+            <ul>
+                <li>目的：防漏、温暖脚心、入定不倒</li>
+                <li>关键：腰和颈，不在腿</li>
+                <li>重心：压在会阴穴，不是臀尖</li>
+                <li>预备：先练晃海</li>
+            </ul>
+
+            <h3>最佳修炼时间</h3>
+            <ul>
+                <li>一天：子时、午时</li>
+                <li>一月：节气前后三天</li>
+                <li>一年：农历二八月</li>
+                <li>特殊：夏至、冬至</li>
+            </ul>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- 十一、金句摘录 -->
+        <div class="golden-quotes">
+            <h3>十一、金句摘录</h3>
+            <ol>
+                <li><strong>"修道就是修一个'静'字。"</strong></li>
+                <li><strong>"平衡曰静。"</strong></li>
+                <li><strong>"静不是不动，静是意静而气动。"</strong></li>
+                <li><strong>"动中求静，静中必有动。"</strong></li>
+                <li><strong>"一根得返还，六根俱解脱。"</strong></li>
+                <li><strong>"顺则成人逆成仙。"</strong></li>
+                <li><strong>"始于有作人难见，及至无为众始知。但见无为为要妙，岂知有作是根基。"</strong> ——《悟真篇》</li>
+                <li><strong>"不必天边寻子午，身中自有一阳生。"</strong></li>
+                <li><strong>"处世就是养生。会处世的人一定会养生，会养生的人一定会处世。"</strong></li>
+                <li><strong>"仁者无敌，从大道来讲，是我绝不跟你争斗，绝对没有恨你、仇视你的心。"</strong></li>
+                <li><strong>"凡是不简单、很复杂的，那就是旁门；凡是不'源于虚静'的，就是左道。"</strong></li>
+                <li><strong>"大道至简至易。"</strong></li>
+            </ol>
+        </div>
+
+        <!-- 返回链接 -->
+        <a href="chapters.html" class="back-link">← 返回各编精要</a>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 © 2024 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

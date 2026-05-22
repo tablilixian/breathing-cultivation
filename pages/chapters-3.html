@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第三编：修道的二十六个细节 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 页面标题 ===== */
+        .page-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid #e8e0d8;
+        }
+        .page-header h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #8B4513;
+        }
+        .page-header .subtitle {
+            color: #D4A574;
+            font-size: 1.1rem;
+        }
+
+        /* ===== 章节通用样式 ===== */
+        .section-block {
+            margin-bottom: 2.5rem;
+        }
+        .section-block h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #D4A574;
+            color: #8B4513;
+        }
+        .section-block h3 {
+            font-size: 1.25rem;
+            margin: 1.5rem 0 0.8rem;
+            color: #8B4513;
+        }
+        .section-block h4 {
+            font-size: 1.1rem;
+            margin: 1.2rem 0 0.6rem;
+            color: #a0522d;
+        }
+
+        /* ===== 概述区域 ===== */
+        .overview-box {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .overview-box p {
+            margin: 0;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* ===== 理论区域 ===== */
+        .theory-box {
+            background-color: #fff;
+            border-left: 4px solid #8B4513;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .theory-box strong {
+            color: #8B4513;
+        }
+
+        /* ===== 举例说明 ===== */
+        .example-section {
+            margin: 1.5rem 0;
+            padding-left: 1rem;
+            border-left: 3px solid #D4A574;
+        }
+        .example-section h4 {
+            font-size: 1rem;
+            color: #8B4513;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* ===== 表格样式增强 ===== */
+        .table-container {
+            margin: 1rem 0;
+            overflow-x: auto;
+        }
+        .table-container table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+        .table-container thead {
+            background-color: #8B4513;
+            color: #FAF8F5;
+        }
+        .table-container th {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            font-weight: 600;
+        }
+        .table-container td {
+            padding: 0.65rem 1rem;
+            border-bottom: 1px solid #e8e0d8;
+        }
+        .table-container tbody tr:nth-child(even) {
+            background-color: #faf5ef;
+        }
+        .table-container tbody tr:hover {
+            background-color: #f0e8de;
+        }
+
+        /* ===== 引用块（书中原文） ===== */
+        .quote-block {
+            background-color: #f5f0ea;
+            border-left: 4px solid #D4A574;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            color: #555;
+            font-style: italic;
+            line-height: 1.8;
+        }
+        .quote-block p {
+            margin-bottom: 0.5rem;
+        }
+        .quote-block p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ===== 代码块（功法口诀等） ===== */
+        .code-block {
+            background-color: #f5f0ea;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+            font-size: 1rem;
+            line-height: 1.9;
+            color: #5a3e28;
+            font-family: "Source Han Serif SC", "Noto Serif SC", "SimSun", "STSong", serif;
+            overflow-x: auto;
+        }
+
+        /* ===== 六个诀窍图示 ===== */
+        .six-formula {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        .six-formula-item {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 8px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .six-formula-item .name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #8B4513;
+            margin-bottom: 0.3rem;
+        }
+        .six-formula-item .desc {
+            font-size: 0.85rem;
+            color: #666;
+        }
+        .six-formula-summary {
+            grid-column: 1 / -1;
+            background: #8B4513;
+            color: #FAF8F5;
+            border-radius: 8px;
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* ===== 步骤流程 ===== */
+        .step-flow {
+            counter-reset: step;
+            margin: 1.5rem 0;
+        }
+        .step-item {
+            position: relative;
+            padding-left: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        .step-item::before {
+            counter-increment: step;
+            content: counter(step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2rem;
+            height: 2rem;
+            background-color: #8B4513;
+            color: #FAF8F5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        .step-item h4 {
+            margin-top: 0.2rem;
+            color: #8B4513;
+        }
+
+        /* ===== 要点列表 ===== */
+        .key-points {
+            list-style: none;
+            padding: 0;
+            margin: 1rem 0;
+        }
+        .key-points li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.6rem;
+            line-height: 1.6;
+        }
+        .key-points li::before {
+            content: "◆";
+            position: absolute;
+            left: 0;
+            color: #8B4513;
+        }
+
+        /* ===== 注意事项框 ===== */
+        .warning-box {
+            background-color: #fff8f0;
+            border-left: 4px solid #e65100;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            color: #bf360c;
+        }
+        .warning-box strong {
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        /* ===== 核心要点框 ===== */
+        .core-point-box {
+            background: linear-gradient(135deg, #fff8f0, #f5ebe0);
+            border: 2px solid #8B4513;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .core-point-box h3 {
+            color: #8B4513;
+            margin-top: 0;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        /* ===== 金句摘录 ===== */
+        .golden-quotes {
+            background-color: #f5f0ea;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .golden-quotes h3 {
+            color: #8B4513;
+            margin-top: 0;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .golden-quote-item {
+            padding: 0.8rem 0;
+            border-bottom: 1px dashed #D4A574;
+            font-size: 1.05rem;
+            color: #5a3e28;
+        }
+        .golden-quote-item:last-child {
+            border-bottom: none;
+        }
+        .golden-quote-item strong {
+            color: #8B4513;
+        }
+
+        /* ===== 返回链接 ===== */
+        .back-link {
+            display: inline-block;
+            background: #8B4513;
+            color: #FAF8F5;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 2rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .back-link:hover {
+            background: #a0522d;
+            text-decoration: none;
+            color: #FAF8F5;
+        }
+
+        /* ===== 分隔线 ===== */
+        hr.section-divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #D4A574, transparent);
+            margin: 2.5rem 0;
+        }
+
+        /* ===== 手机适配 ===== */
+        @media (max-width: 600px) {
+            .page-header h1 {
+                font-size: 1.5rem;
+            }
+            .section-block h2 {
+                font-size: 1.3rem;
+            }
+            .six-formula {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .step-item {
+                padding-left: 2.5rem;
+            }
+            .step-item::before {
+                width: 1.7rem;
+                height: 1.7rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html" class="active">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主内容 -->
+    <main class="main-content">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="chapters.html">各编精要</a>
+            <span>&gt;</span>
+            第三编：修道的二十六个细节
+        </div>
+
+        <!-- 页面标题 -->
+        <div class="page-header">
+            <h1>第三编《修道的二十六个细节》</h1>
+            <div class="subtitle">全书的实修操作手册</div>
+        </div>
+
+        <!-- ==================== 概述 ==================== -->
+        <div class="overview-box">
+            <p><strong>本编概述：</strong>第三编是全书的<strong>实修操作手册</strong>，详细讲解了正身四纲、七支坐、练静功六诀、生热安炉、打通中脉等核心功法。本编信息密度极高，包含大量修炼秘诀和实际操作指导，是"知道"到"做到"的关键桥梁。</p>
+        </div>
+
+        <!-- ==================== 一、七支坐详解 ==================== -->
+        <div class="section-block">
+            <h2>一、七支坐详解</h2>
+
+            <h3>【理论】</h3>
+            <div class="theory-box">
+                <strong>核心观点：</strong>七支坐是打坐修炼的基本姿势框架，七个要点缺一不可，是正身的基础。
+            </div>
+
+            <h4>七支坐总览：</h4>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>支序</th>
+                            <th>名称</th>
+                            <th>要领</th>
+                            <th>作用</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>第一支</td>
+                            <td>脚</td>
+                            <td>盘腿（双盘/单盘/散盘）</td>
+                            <td>防漏、稳固</td>
+                        </tr>
+                        <tr>
+                            <td>第二支</td>
+                            <td>手</td>
+                            <td>子午诀/合十</td>
+                            <td>防惊、通夹脊窍</td>
+                        </tr>
+                        <tr>
+                            <td>第三支</td>
+                            <td>腿</td>
+                            <td>盘紧，重心压会阴</td>
+                            <td>防漏精气</td>
+                        </tr>
+                        <tr>
+                            <td>第四支</td>
+                            <td>腰</td>
+                            <td>挺腰直背</td>
+                            <td>气通脊柱</td>
+                        </tr>
+                        <tr>
+                            <td>第五支</td>
+                            <td>颈</td>
+                            <td>收颌藏喉，松颈</td>
+                            <td>通任脉、开玉枕窍</td>
+                        </tr>
+                        <tr>
+                            <td>第六支</td>
+                            <td>头</td>
+                            <td>顶头悬，鼻拉脐</td>
+                            <td>贯通脊柱、降火气</td>
+                        </tr>
+                        <tr>
+                            <td>第七支</td>
+                            <td>眼</td>
+                            <td>垂帘、平视、返观、敛神</td>
+                            <td>敛神内照、得长寿</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <hr class="section-divider">
+
+            <h3>【各支详解与举例】</h3>
+
+            <h4>1. 嘴的要求</h4>
+            <p><strong>要领：</strong></p>
+            <ul class="key-points">
+                <li>嘴微张，牙轻叩</li>
+                <li>舌卷抵上颚（搭鹊桥）</li>
+                <li>面带微笑，似笑非笑</li>
+            </ul>
+
+            <h4>舌头的五大作用：</h4>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>作用</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>搭鹊桥</td>
+                            <td>连通任督二脉</td>
+                        </tr>
+                        <tr>
+                            <td>产生口水</td>
+                            <td>"长生酒"、"金津玉液"，含多种酶</td>
+                        </tr>
+                        <tr>
+                            <td>专心一致</td>
+                            <td>舌为心之苗，牙一咬输出神经受抑制</td>
+                        </tr>
+                        <tr>
+                            <td>防止漏精</td>
+                            <td>卷舌嘬舌可防止精气外泄</td>
+                        </tr>
+                        <tr>
+                            <td>治病</td>
+                            <td>治胃病、心脏病</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>【举例说明】</h3>
+
+            <div class="example-section">
+                <h4>例子1：古人抢救心脏病</h4>
+                <div class="quote-block">
+                    <p>古时候人犯了心脏病，就用筷子把病人的牙齿撬开，用手把病人的舌头拉出来，舌头底下有两根青筋，拿三棱针轻轻一刺，出红黑色的血，就把人给抢救过来了。</p>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h4>例子2：作者自身的经历</h4>
+                <div class="quote-block">
+                    <p>"我自己这三十年来，从来都是'返舌'的，连睡觉舌头都是卷着的。我的心脏病有多厉害啊，三根动脉有两根是打结的，只能用一根。我说我的方法就是卷舌头。"</p>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h4>例子3：口水治胃病</h4>
+                <div class="quote-block">
+                    <p>"因为我经常卷舌、嘬舌头，结果比平常人咽的口水多，因此胃病就容易好了。现在，我仍然想吃什么就吃什么，凉的热的都一样。"</p>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h4>例子4：饮刀圭（三大秘诀之一）</h4>
+                <div class="quote-block">
+                    <p>"什么叫'刀圭'？圭就是过去大臣上朝觐见皇帝时手里拿的东西。我们的舌头就像圭板、刀圭。"</p>
+                </div>
+                <p><strong>饮刀圭的含义：</strong></p>
+                <ul class="key-points">
+                    <li>戊土（口）+ 己土（胃）= 圭</li>
+                    <li>口水是"黄婆"、"真意"</li>
+                    <li>把情气带到下面与性气结合</li>
+                    <li>肚子里出现"咕噜咕噜"声 = "交罢"（水火既济）</li>
+                </ul>
+            </div>
+
+            <div class="example-section">
+                <h4>例子5：六根震动</h4>
+                <div class="quote-block">
+                    <p>"丹田如火烧，两肾如汤煎，眼睛冒金星，两耳灌风（左耳龙吟，右耳虎啸），脑后啄鸣，身体产生鼻擤、身涌的感觉。"</p>
+                </div>
+            </div>
+
+            <hr class="section-divider">
+
+            <h4>2. 眼的要求</h4>
+            <p><strong>要领（四步）：</strong></p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>步骤</th>
+                            <th>名称</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>一</td>
+                            <td>垂帘</td>
+                            <td>眼皮自然下垂，不闭死，有一线白光</td>
+                        </tr>
+                        <tr>
+                            <td>二</td>
+                            <td>平视</td>
+                            <td>不往上往下往左往右看</td>
+                        </tr>
+                        <tr>
+                            <td>三</td>
+                            <td>返观</td>
+                            <td>想背后、观内在，神光内敛</td>
+                        </tr>
+                        <tr>
+                            <td>四</td>
+                            <td>敛神</td>
+                            <td>返观敛神，久视长生</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p><strong>注意事项：</strong></p>
+            <ul class="key-points">
+                <li>不能闭紧眼睛 → 心火憋在里面，眼角出血</li>
+                <li>不能俯视 → 要正视</li>
+                <li>不能勉强翻白眼 → 血压升高</li>
+            </ul>
+
+            <h3>【举例说明】</h3>
+
+            <div class="example-section">
+                <h4>例子1：鼻拉直、眼拉横</h4>
+                <div class="quote-block">
+                    <p>"自古千佛万佛无不是顶天立地，鼻拉直，眼拉横，两眼看两眼。"</p>
+                </div>
+                <p>面部"十字架"：鼻拉直 = 竖线，眼拉横 = 横线。</p>
+            </div>
+
+            <div class="example-section">
+                <h4>例子2：两眼看两眼</h4>
+                <div class="quote-block">
+                    <p>"能看的'两眼'是一双眼睛，但眼睛看的'两眼'是什么？真懂密宗的人就知道，诸佛看住的这两个眼，其实就是密处的两个，是'无漏'的。"</p>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h4>例子3：展慧中</h4>
+                <div class="quote-block">
+                    <p>"抬头皮把头皮张开，别使劲，微微的，然后眉开嘴笑，展开'慧中'，一展开慧中，你的胡思乱想就断了。"</p>
+                </div>
+                <p><strong>紧箍咒的三个用途：</strong></p>
+                <ul class="key-points">
+                    <li>展慧中（头上）——降伏胡思乱想</li>
+                    <li>展肩膀（肩上）——打开夹脊窍</li>
+                    <li>敛臀（胯上）——挽胯收臀</li>
+                </ul>
+            </div>
+
+            <hr class="section-divider">
+
+            <h4>3. 鼻子的要求</h4>
+            <p><strong>要领：</strong></p>
+            <ul class="key-points">
+                <li>鼻拉脐，下巴微收</li>
+                <li>鼻子与肚脐垂直</li>
+                <li>意守鼻准（鼻尖）——保险装置</li>
+            </ul>
+
+            <p><strong>鼻准的作用：</strong></p>
+            <ul class="key-points">
+                <li>防止高血压</li>
+                <li>防止脑充血</li>
+                <li>守上丹田前的保护装置</li>
+            </ul>
+
+            <h3>【举例说明】</h3>
+
+            <div class="example-section">
+                <h4>例子1：鼻拉脐降火气</h4>
+                <div class="quote-block">
+                    <p>"假定我们很生气，只要这么一收颌，鼻拉脐，肝火立即下降，让你生不起气来。"</p>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h4>例子2：九节佛风法</h4>
+                <p>密宗通过鼻子练呼吸：</p>
+                <ul class="key-points">
+                    <li>男性：右鼻孔精微 → 用右鼻孔吸气</li>
+                    <li>女性：左鼻孔精微 → 用左鼻孔吸气，右鼻孔吐气</li>
+                </ul>
+            </div>
+
+            <hr class="section-divider">
+
+            <h4>4. 颈与玉枕窍</h4>
+            <p><strong>要领：</strong></p>
+            <ul class="key-points">
+                <li>收颔藏喉</li>
+                <li>脖子不能僵，轻轻一点一点动</li>
+                <li>好像夹着一个乒乓球在脖子下</li>
+            </ul>
+
+            <div class="warning-box">
+                <strong>验证：</strong>有似尿非尿的感觉 = 任脉打通了。
+            </div>
+
+            <p><strong>背后三关：</strong></p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>关</th>
+                            <th>名称</th>
+                            <th>难度</th>
+                            <th>比喻</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>第一关</td>
+                            <td>尾闾</td>
+                            <td>最易通</td>
+                            <td>羊车（慢、柔、等）</td>
+                        </tr>
+                        <tr>
+                            <td>第二关</td>
+                            <td>夹脊</td>
+                            <td>中等</td>
+                            <td>鹿车（快）</td>
+                        </tr>
+                        <tr>
+                            <td>第三关</td>
+                            <td>玉枕</td>
+                            <td>最难通</td>
+                            <td>牛车（最慢、最难、最负重）</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>【举例说明】</h3>
+
+            <div class="example-section">
+                <h4>例子1：常驭白牛车</h4>
+                <div class="quote-block">
+                    <p>"修道人在没有通过督脉的时候，就想象有一条带子绷在脑门上，拉着一辆牛车爬坡，这一爬坡，玉枕窍就通了。"</p>
+                </div>
+                <p><strong>为什么叫"白牛车"？</strong></p>
+                <ul class="key-points">
+                    <li>白 = 西方庚辛金</li>
+                    <li>人体背后属金</li>
+                    <li>通玉枕从后面用带子拉着牛车爬坡</li>
+                </ul>
+            </div>
+
+            <div class="example-section">
+                <h4>例子2：《西游记》的修道隐喻</h4>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>角色/物品</th>
+                                <th>修道含义</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>孙悟空</td>
+                                <td>心猿（第六识，胡思乱想）</td>
+                            </tr>
+                            <tr>
+                                <td>金箍棒</td>
+                                <td>定海神针（男根）</td>
+                            </tr>
+                            <tr>
+                                <td>如意金箍棒</td>
+                                <td>大小软硬变化多端</td>
+                            </tr>
+                            <tr>
+                                <td>紧箍咒</td>
+                                <td>展慧中，降伏杂念</td>
+                            </tr>
+                            <tr>
+                                <td>五指山</td>
+                                <td>承扶穴，压住心猿意马</td>
+                            </tr>
+                            <tr>
+                                <td>海底</td>
+                                <td>下阴，海底轮</td>
+                            </tr>
+                            <tr>
+                                <td>东海</td>
+                                <td>气海，储存生气</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <hr class="section-divider">
+
+            <h4>5. 手的要求</h4>
+            <p><strong>子午诀：</strong></p>
+            <ul class="key-points">
+                <li>右手食指和大拇指掐左手无名指根部</li>
+                <li>左手大拇指掐左手中指</li>
+                <li>放在腿上</li>
+            </ul>
+
+            <p><strong>合十：</strong></p>
+            <ul class="key-points">
+                <li>肩松开，背圆</li>
+                <li>通夹脊窍</li>
+            </ul>
+        </div>
+
+        <!-- ==================== 二、练静功的六个诀窍 ==================== -->
+        <div class="section-block">
+            <h2>二、练静功的六个诀窍</h2>
+
+            <h3>【理论】</h3>
+            <div class="theory-box">
+                <strong>核心观点：</strong>静功有五个要诀（松、圆、展、合、静）加一个总诀（自然），共六个。
+            </div>
+
+            <h4>六个诀窍体系：</h4>
+            <div class="code-block">
+┌─────────────────────────────────────┐
+│           总诀：自然                   │
+│     "道法自然"——万法归一              │
+├──────┬──────┬──────┬──────┬──────────┤
+│  松  │  圆  │  展  │  合  │    静     │
+│身体  │形成  │引而  │内外  │意静      │
+│放松  │圆形  │未发  │合一  │神明      │
+└──────┴──────┴──────┴──────┴──────────┘
+            </div>
+
+            <h3>1. 松</h3>
+            <p><strong>正解：</strong></p>
+            <ul class="key-points">
+                <li>不是软、泄、瘫、垂</li>
+                <li>像面包似的"发"起来</li>
+                <li>外挺拔，内虚灵</li>
+                <li>形象越来越高大、挺拔</li>
+            </ul>
+            <p><strong>错误做法：</strong></p>
+            <ul class="key-points">
+                <li>越放松越缩小 → 缩则紧，气必受阻</li>
+                <li>故意引气下降 → 日久形态萎缩</li>
+            </ul>
+
+            <h3>2. 圆</h3>
+            <p><strong>原理：</strong></p>
+            <ul class="key-points">
+                <li>四肢躯干形成圆形和半圆形</li>
+                <li>才会显出有内力、有生物电磁场</li>
+                <li>最坚固、最有力、最灵活、中心最稳定</li>
+            </ul>
+            <p><strong>效果：</strong></p>
+            <ul class="key-points">
+                <li>哪里有圆，哪里精气就到</li>
+                <li>就有生物电场</li>
+            </ul>
+
+            <h3>3. 展</h3>
+            <p><strong>含义：</strong>引而未发谓之"展"</p>
+            <p><strong>作用：</strong></p>
+            <ul class="key-points">
+                <li>产生势，势展才出神</li>
+                <li>由"有为"转为"无为"的关键</li>
+                <li>展中要有收，有包容一切的气概</li>
+            </ul>
+
+            <h3>4. 合</h3>
+            <p><strong>六合：</strong></p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>类型</th>
+                            <th>内容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>外三合</td>
+                            <td>手与足合、肘与膝合、肩与胯合</td>
+                        </tr>
+                        <tr>
+                            <td>内三合</td>
+                            <td>意与气合、气与形合、形与神合</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><strong>标准：</strong>一切无不动，一静无不静，六合一统。</p>
+
+            <h3>5. 静</h3>
+            <p><strong>正解：</strong></p>
+            <ul class="key-points">
+                <li>不是什么都不知道</li>
+                <li>不去想，而又知道得最全面</li>
+                <li>有感的能力而不去感，无觉而有灵感</li>
+            </ul>
+            <p><strong>前提条件：</strong>形正、势圆、松展统一、内外相合、气运平衡。</p>
+
+            <h3>6. 自然</h3>
+            <p><strong>含义：</strong></p>
+            <ul class="key-points">
+                <li>有规律的运动，顺其自然</li>
+                <li>不是随便自流</li>
+                <li>必须在"圆、松、展、合、静"五者统一条件下实现</li>
+            </ul>
+            <p><strong>原则：</strong></p>
+            <ul class="key-points">
+                <li>勿忘，勿助，勿求</li>
+                <li>顺其自然，采之、纳之、收之、养之</li>
+            </ul>
+        </div>
+
+        <!-- ==================== 三、全身热来自一窍 ==================== -->
+        <div class="section-block">
+            <h2>三、全身热来自一窍（生热安炉）</h2>
+
+            <h3>【理论】</h3>
+            <div class="theory-box">
+                <strong>核心观点：</strong>修炼的关键是"生热安炉"，通过意守和呼吸产生热量，打通气脉。
+            </div>
+
+            <h4>修炼步骤：</h4>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>步骤</th>
+                            <th>内容</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>一</td>
+                            <td>生热安炉</td>
+                            <td>意守下丹田/玄牝/上弦/玄关窍</td>
+                        </tr>
+                        <tr>
+                            <td>二</td>
+                            <td>马阴藏相</td>
+                            <td>握固，闭关锁阳，点滴不漏</td>
+                        </tr>
+                        <tr>
+                            <td>三</td>
+                            <td>用火</td>
+                            <td>"火者真意也"，用风（呼吸）和火（意念）</td>
+                        </tr>
+                        <tr>
+                            <td>四</td>
+                            <td>调节热度</td>
+                            <td>主要靠呼吸，降阴之法</td>
+                        </tr>
+                        <tr>
+                            <td>五</td>
+                            <td>转用神</td>
+                            <td>开始用意，渐渐转为用神</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p><strong>火候要点：</strong></p>
+            <ul class="key-points">
+                <li>"精因火化，火因风灼"</li>
+                <li>意比呼吸更重要</li>
+                <li>君火 = 先天真意；相火 = 后天意念</li>
+            </ul>
+
+            <h4>阴阳交的十种说法：</h4>
+            <div class="quote-block">
+                <p>心肾交、坎离交、水火交、龙虎交、婴儿姹女交（小周天）、任督交（大周天）、天地交、金木交、阴阳交、铅汞交——<strong>名异而实同</strong>。</p>
+            </div>
+
+            <h3>【举例说明】</h3>
+
+            <div class="example-section">
+                <h4>例子1：心脏病患者的"二意法"</h4>
+                <div class="quote-block">
+                    <p>"心脏病患者和老人，一开始就应该练'二意法'：想'展慧中'，'松密处'（想几分钟）；再想'展慧中'，'松密处'。"</p>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h4>例子2：快意与性感</h4>
+                <div class="quote-block">
+                    <p>"产生不同程度快感、性感，一开始快意极轻弱，稍纵即逝，要集中全部注意力才能保住（由似尿到似射）。"</p>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <strong>注意：</strong>快意发展到一定程度，用意要减轻甚至完全放掉，否则会漏。
+            </div>
+        </div>
+
+        <!-- ==================== 四、如何打通中脉 ==================== -->
+        <div class="section-block">
+            <h2>四、如何打通中脉</h2>
+
+            <h3>【理论】</h3>
+            <div class="theory-box">
+                <strong>核心观点：</strong>中脉是修道的核心通道，打通中脉是真气出现的关键。
+            </div>
+
+            <h4>人体经脉体系：</h4>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>经脉</th>
+                            <th>数量</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>十二正经</td>
+                            <td>12条</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>奇经八脉</td>
+                            <td>8条</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>中脉（冲脉）</td>
+                            <td>1条</td>
+                            <td>道家中脉</td>
+                        </tr>
+                        <tr>
+                            <td>左右二脉</td>
+                            <td>2条</td>
+                            <td>密宗所说</td>
+                        </tr>
+                        <tr>
+                            <td>海螺脉</td>
+                            <td>1条</td>
+                            <td>密宗所说</td>
+                        </tr>
+                        <tr>
+                            <td><strong>合计</strong></td>
+                            <td><strong>24条</strong></td>
+                            <td>通了什么病都没了</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>中脉九窍（从上到下）：</h4>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>序号</th>
+                            <th>名称</th>
+                            <th>位置</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>顶窍（灵窍）</td>
+                            <td>最上边</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>泥丸（总窍）</td>
+                            <td>间脑里面</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>悬膺</td>
+                            <td>泥丸下面</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>十二重楼</td>
+                            <td>悬膺下面</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>胸窍</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>绛宫</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>黄庭</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>炁穴</td>
+                            <td>黄庭下面</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>玄关一窍</td>
+                            <td>炁穴下面（无定所）</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>阴窍（海底）</td>
+                            <td>最下面</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>【举例说明】</h3>
+
+            <div class="example-section">
+                <h4>例子1：如何找到玄关一窍</h4>
+                <div class="quote-block">
+                    <p>"先用'定海神针'意守海底，守肛门前口的阴窍，守在这儿，这儿的肌肉就跳；跳了以后出现好像有小水泡，大约三个月，这个气就往上走，到了中脉的位置，它就不走了。这个位置大体上离肛门半尺以上，相当于关元穴的后位。"</p>
+                </div>
+                <p><strong>验证方法：</strong></p>
+                <ul class="key-points">
+                    <li>头顶和脚心出现跳动</li>
+                    <li>眼前出现亮的光圈</li>
+                </ul>
+                <div class="warning-box">
+                    <strong>注意：</strong>眼前光圈 ≠ 玄关一窍，真的玄关不在眼前。
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h4>例子2：打通中脉后的境界</h4>
+                <div class="quote-block">
+                    <p>"真正把中脉打通以后，一坐一定，闭着眼，漫天的星斗看得清清楚楚，密宗所讲的是真事，那种情境，就像坐太空船进入太空的境界一样。"</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 五、重要问答摘录 ==================== -->
+        <div class="section-block">
+            <h2>五、重要问答摘录</h2>
+
+            <h3>问1：展慧中怎么理解？</h3>
+            <p><strong>答：</strong>展慧中 = 展开眉头 = 打开意窍</p>
+            <div class="quote-block">
+                <p>"天大、地大，不如我天天胸怀大；命好、运好，不如我天天心情好。"</p>
+            </div>
+            <p><strong>方法：</strong></p>
+            <ul class="key-points">
+                <li>眉开眼笑</li>
+                <li>嘴微笑，笑口常开</li>
+                <li>面上和善</li>
+                <li>天天开心，不要生气</li>
+            </ul>
+
+            <h3>问2：身体放松还有其他诀窍吗？</h3>
+            <p><strong>答：</strong>可以吐气放松</p>
+            <ul class="key-points">
+                <li>轻轻地、缓慢地吐气</li>
+                <li>不要长时间吐气</li>
+                <li>观想全身像蓬松的软面包</li>
+                <li>"如醉如痴"——别拿劲，别绷紧</li>
+                <li>保持清明的心，不要昏沉</li>
+            </ul>
+
+            <h3>问3：打坐中鼻子痒可以挠吗？</h3>
+            <p><strong>答：</strong>不能！</p>
+            <div class="quote-block">
+                <p>"再难受都要忍！腰要挺直，弯了马上挺直，背痛要扛过去；流鼻涕不能擦鼻子，擦了手会痛；腿盘久了会疼，一定要忍过去；身上痒、流眼泪，都不要用手去擦。"</p>
+            </div>
+            <p><strong>原因：</strong>这个时候神经非常集中，如果做这些动作，手要疼或发木。</p>
+
+            <h3>问4：如何守下丹田？</h3>
+            <p><strong>答：</strong></p>
+            <ul class="key-points">
+                <li>开始以腹部呼吸最好</li>
+                <li>从身体内让肚子鼓瘪</li>
+                <li>要慢，不要用力</li>
+                <li>死死抱住守的念头反而守不住</li>
+                <li>守腹腔，好像气在转，带动全身都转</li>
+            </ul>
+
+            <h3>问5：打坐疼痛怎么办？</h3>
+            <p><strong>答：</strong></p>
+            <p><strong>疼痛规律：</strong></p>
+            <ul class="key-points">
+                <li>疼 → 更疼 → 疼 → 不疼（四天一个周期）</li>
+                <li>开始不疼 → 20分钟疼 → 不疼 → 40分钟又疼（像波浪起伏）</li>
+            </ul>
+            <p><strong>不同部位疼痛：</strong>每个人不一样，有人臀部疼，有人腿疼，有人脚腕疼。</p>
+            <p><strong>解决方法：</strong></p>
+            <ul class="key-points">
+                <li>腰越要挺直</li>
+                <li>拔腰，重心压在会阴上</li>
+                <li>疼本身是好事（通则不痛，痛则不通）</li>
+            </ul>
+
+            <h3>问6：收功（还原）怎么做？</h3>
+            <p><strong>答：</strong></p>
+            <p><strong>还原步骤：</strong></p>
+            <div class="step-flow">
+                <div class="step-item">
+                    <h4>第一步：先松开舌头和牙齿</h4>
+                    <p>（哼哼两下打不开）</p>
+                </div>
+                <div class="step-item">
+                    <h4>第二步：手打开放在膝盖上</h4>
+                </div>
+                <div class="step-item">
+                    <h4>第三步：把腿打开成"象坐"</h4>
+                </div>
+                <div class="step-item">
+                    <h4>第四步：双手扶小肚子</h4>
+                    <p>（男左下右上，女右下左上）</p>
+                </div>
+                <div class="step-item">
+                    <h4>第五步：轻轻哼气</h4>
+                    <p>观想气回丹田</p>
+                </div>
+                <div class="step-item">
+                    <h4>第六步：轻轻转小螺旋</h4>
+                    <p>（男逆时针，女顺时针）</p>
+                </div>
+                <div class="step-item">
+                    <h4>第七步：慢慢站起来，散步</h4>
+                </div>
+            </div>
+
+            <p><strong>还原的重要性：</strong></p>
+            <ul class="key-points">
+                <li>把散在全身的气收回来</li>
+                <li>出的汗会自动收进去</li>
+                <li>后面四五个小时内非常舒服</li>
+                <li>不做还原会疲劳</li>
+            </ul>
+
+            <h3>问7：打坐后注意事项？</h3>
+            <p><strong>答：</strong></p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>注意事项</th>
+                            <th>说明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>半小时内不上卫生间</td>
+                            <td>身体在吸收精华</td>
+                        </tr>
+                        <tr>
+                            <td>别喝凉水</td>
+                            <td>可以吃东西</td>
+                        </tr>
+                        <tr>
+                            <td>不能吹风</td>
+                            <td>毛孔都开着</td>
+                        </tr>
+                        <tr>
+                            <td>一定要散步</td>
+                            <td>散到腿不疼为止</td>
+                        </tr>
+                        <tr>
+                            <td>别使劲踏地</td>
+                            <td>慢慢扶着站起来</td>
+                        </tr>
+                        <tr>
+                            <td>别用手摁地</td>
+                            <td>手会疼一段时间</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ==================== 六、采药实操步骤 ==================== -->
+        <div class="section-block">
+            <h2>六、采药实操步骤</h2>
+
+            <h3>升阳火采药（完整流程）</h3>
+
+            <div class="step-flow">
+                <div class="step-item">
+                    <h4>第一步：盘腿</h4>
+                    <p>腿收进去，能盘到什么程度尽量做</p>
+                </div>
+                <div class="step-item">
+                    <h4>第二步：子午诀</h4>
+                    <p>右手食指和大拇指掐左手无名指根部<br>左手大拇指掐左手中指<br>手轻轻放在大腿根</p>
+                </div>
+                <div class="step-item">
+                    <h4>第三步：肘部外翻</h4>
+                    <p>胳膊不要贴着胸部<br>肘部向外翻</p>
+                </div>
+                <div class="step-item">
+                    <h4>第四步：搭桥</h4>
+                    <p>舌头向上卷向后，用力嘬舌头<br>牙齿咬紧，头要直<br>轻轻吸气，别管呼<br>吸长呼短，不想呼，忍一忍</p>
+                </div>
+            </div>
+
+            <div class="core-point-box">
+                <h3>采药秘诀：吸、提、嘬、闭</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>动作</th>
+                                <th>说明</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>吸</strong></td>
+                                <td>轻轻吸气，不想口鼻，想丹田</td>
+                            </tr>
+                            <tr>
+                                <td><strong>提</strong></td>
+                                <td>三阴内收</td>
+                            </tr>
+                            <tr>
+                                <td><strong>嘬</strong></td>
+                                <td>嘬紧舌头，用吃奶的劲</td>
+                            </tr>
+                            <tr>
+                                <td><strong>闭</strong></td>
+                                <td>闭气一秒钟再吸</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <p><strong>注意事项：</strong></p>
+            <ul class="key-points">
+                <li>千万不能想口鼻 → 血压升高</li>
+                <li>牙和舌始终不能松 → 松了从头来</li>
+                <li>口水多了才咽</li>
+                <li>痒痒难受都要忍</li>
+            </ul>
+        </div>
+
+        <!-- ==================== 七、本编核心要点总结 ==================== -->
+        <div class="section-block">
+            <h2>七、本编核心要点总结</h2>
+
+            <h3>七支坐速记</h3>
+            <div class="code-block">
+脚盘腿，手结印，腰挺直，颈放松
+头悬顶，眼垂帘，舌搭桥，鼻拉脐
+            </div>
+
+            <h3>六诀窍速记</h3>
+            <div class="code-block">
+松 → 圆 → 展 → 合 → 静 → 自然
+            </div>
+
+            <h3>生热安炉四步</h3>
+            <div class="code-block">
+意守窍位 → 马阴藏相 → 用火（风+意） → 转用神
+            </div>
+
+            <h3>中脉九窍</h3>
+            <div class="code-block">
+顶窍 → 泥丸 → 悬膺 → 十二重楼 → 胸窍 → 绛宫 → 黄庭 → 炁穴 → 玄关 → 阴窍
+            </div>
+
+            <h3>采药四字诀</h3>
+            <div class="code-block">
+吸、提、嘬、闭
+            </div>
+
+            <h3>收功还原</h3>
+            <div class="code-block">
+松牙舌 → 开手印 → 开腿 → 扶腹哼气 → 转螺旋 → 散步
+            </div>
+        </div>
+
+        <!-- ==================== 八、金句摘录 ==================== -->
+        <div class="section-block">
+            <h2>八、金句摘录</h2>
+
+            <div class="golden-quotes">
+                <h3>经典语录</h3>
+                <div class="golden-quote-item">
+                    <strong>1. "舌为心之苗。"</strong>
+                </div>
+                <div class="golden-quote-item">
+                    <strong>2. "久视才能长生。"</strong>
+                </div>
+                <div class="golden-quote-item">
+                    <strong>3. "天大、地大，不如我天天胸怀大；命好、运好，不如我天天心情好。"</strong>
+                </div>
+                <div class="golden-quote-item">
+                    <strong>4. "为学日益，为道日损。"</strong> ——《道德经》
+                </div>
+                <div class="golden-quote-item">
+                    <strong>5. "堕肢体，黜聪明，离形去知，同于大通，此谓坐忘。"</strong> ——《庄子》
+                </div>
+                <div class="golden-quote-item">
+                    <strong>6. "淡泊以明志，宁静以致远。"</strong> ——诸葛亮
+                </div>
+                <div class="golden-quote-item">
+                    <strong>7. "万法归一，万法归自然。"</strong>
+                </div>
+                <div class="golden-quote-item">
+                    <strong>8. "下士闻道大笑之，不笑不足以为道。"</strong> ——《道德经》
+                </div>
+                <div class="golden-quote-item">
+                    <strong>9. "道通屎溺。"</strong> ——《庄子》
+                </div>
+                <div class="golden-quote-item">
+                    <strong>10. "展慧中，就开心。"</strong>
+                </div>
+                <div class="golden-quote-item">
+                    <strong>11. "通则不痛，痛则不通。"</strong>
+                </div>
+                <div class="golden-quote-item">
+                    <strong>12. "全凭火候得，金丹传法不传火。"</strong>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 整理说明 ==================== -->
+        <div class="section-block">
+            <hr class="section-divider">
+            <p style="color: #888; font-size: 0.9rem; text-align: center;">
+                <em>整理说明：本文档基于《呼吸之间》第三编内容整理，保留原文核心观点和举例，以理论+举例的方式呈现，便于理解和实修参考。本编为全书最核心的实修操作指南，建议反复研读并结合实践。</em>
+            </p>
+        </div>
+
+        <!-- 返回链接 -->
+        <a href="chapters.html" class="back-link">← 返回各编精要</a>
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 &copy; 2024 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

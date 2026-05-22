@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2小时金丹体验 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 体验选择卡片 ===== */
+        .experience-selector {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        .experience-card {
+            flex: 1;
+            min-width: 200px;
+            background-color: #fff;
+            border: 2px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .experience-card:hover {
+            border-color: #D4A574;
+            transform: translateY(-2px);
+        }
+        .experience-card.active {
+            border-color: #8B4513;
+            background-color: #faf5ef;
+        }
+        .experience-card a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .experience-card h3 {
+            color: #8B4513;
+            margin-bottom: 0.5rem;
+        }
+        .experience-card .duration {
+            display: inline-block;
+            background-color: #8B4513;
+            color: #FAF8F5;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+        .experience-card p {
+            font-size: 0.9rem;
+            color: #666;
+            margin: 0;
+        }
+
+        /* ===== 时间段标题 ===== */
+        .time-slot {
+            margin-bottom: 2rem;
+        }
+        .time-slot-header {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e8e0d8;
+        }
+        .time-badge {
+            display: inline-block;
+            background-color: #8B4513;
+            color: #FAF8F5;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .time-slot-title {
+            font-size: 1.2rem;
+            color: #8B4513;
+            margin: 0;
+        }
+
+        /* ===== 子功法卡片 ===== */
+        .method-card {
+            background-color: #fff;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        .method-card h4 {
+            color: #8B4513;
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+        }
+        .method-card .duration {
+            display: inline-block;
+            background-color: #f5f0ea;
+            color: #8B4513;
+            padding: 0.15rem 0.5rem;
+            border-radius: 3px;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ===== 核心修炼区域高亮 ===== */
+        .core-section {
+            background: linear-gradient(135deg, #faf5ef 0%, #fff 100%);
+            border: 2px solid #D4A574;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .core-section-title {
+            color: #8B4513;
+            font-size: 1.15rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #e0d5c8;
+        }
+
+        /* ===== 返回链接 ===== */
+        .back-link {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 0.6rem 1.2rem;
+            background-color: #f5f0ea;
+            border: 1px solid #D4A574;
+            border-radius: 6px;
+            color: #8B4513;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .back-link:hover {
+            background-color: #8B4513;
+            color: #FAF8F5;
+        }
+
+        /* ===== 移动端适配 ===== */
+        @media (max-width: 480px) {
+            .experience-selector {
+                flex-direction: column;
+            }
+            .experience-card {
+                min-width: auto;
+            }
+            .time-slot-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="main-content">
+
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="experience.html">金丹修炼体验</a>
+            <span>&gt;</span>
+            2小时体验版
+        </div>
+
+        <!-- 页面标题 -->
+        <h1>2小时金丹修炼体验</h1>
+        <p>基于《呼吸之间》——李谨伯 著。这是一个更深层的入门体验，在1小时版本的基础上增加了呼吸法门和胎息法入门体验，适合想要深入感受金丹修炼的修炼者。</p>
+
+        <!-- 体验版本选择 -->
+        <div class="experience-selector">
+            <div class="experience-card">
+                <a href="experience-1h.html">
+                    <span class="duration">60分钟</span>
+                    <h3>1小时体验版</h3>
+                    <p>基础入门：调身、入静、意守丹田</p>
+                </a>
+            </div>
+            <div class="experience-card active">
+                <span class="duration">120分钟</span>
+                <h3>2小时体验版</h3>
+                <p>深层体验：加入呼吸法门与胎息法入门</p>
+            </div>
+        </div>
+
+        <!-- 安全提醒 -->
+        <div class="caution-box">
+            <strong>重要提醒（修炼前必读）</strong>
+            <ol>
+                <li><strong>金丹大道需师承口授</strong>，本书公开的方法仅为入门体验，深入修炼务必寻求明师指导</li>
+                <li><strong>活子时必须无欲兴阳</strong>——有念是浊，无念是清，有念不能采</li>
+                <li><strong>不可盲目采药</strong>——过早采药轻者炼成幻丹，重者头晕目眩，甚至引发"喷顶"</li>
+                <li><strong>收功后30~60分钟内不能上卫生间</strong>，少说话，怕风</li>
+                <li><strong>打雷下大雨时不练功</strong></li>
+                <li><strong>修炼期间清心寡欲</strong>，戒酒色财气</li>
+                <li><strong>天热时膝盖一定要盖一层布</strong></li>
+                <li><strong>女子例假期间停止修炼</strong></li>
+            </ol>
+        </div>
+
+        <!-- 总览 -->
+        <h2 class="section-title">2小时修炼总览</h2>
+        <div class="card">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>时间段</th><th>修炼内容</th><th>时长</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>0-5 min</td><td>准备与调身</td><td>5分钟</td></tr>
+                        <tr><td>5-20 min</td><td>预备功（晃海 + 洗髓经四动）</td><td>15分钟</td></tr>
+                        <tr><td>20-25 min</td><td>叩齿卷舌与调息</td><td>5分钟</td></tr>
+                        <tr><td>25-85 min</td><td>核心修炼（七支坐法 + 意守 + 呼吸法门）</td><td>60分钟</td></tr>
+                        <tr><td>85-110 min</td><td>胎息法入门体验</td><td>25分钟</td></tr>
+                        <tr><td>110-120 min</td><td>收功</td><td>10分钟</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ==================== 第一阶段：准备 ==================== -->
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">0-5 min</span>
+                <h3 class="time-slot-title">准备与调身</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>环境准备</h4>
+                <ul>
+                    <li>选择安静、通风但不直接吹风的环境</li>
+                    <li>准备坐垫或蒲团，保持臀部略高于膝盖</li>
+                    <li>膝盖盖上薄布或毯子（保护关节）</li>
+                    <li>穿着宽松舒适的衣物</li>
+                </ul>
+            </div>
+
+            <div class="method-card">
+                <h4>正身调形</h4>
+                <p><strong>目的</strong>：使脊柱正直，全身气脉通畅，实现"身正→气通→意静→神活"</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>放松身体，挺腰，直背，正脊柱</li>
+                    <li>鼻子微微回收，收下巴藏喉</li>
+                    <li>用下巴轻轻压住喉头，但头要正</li>
+                    <li>使鼻子与肚脐在同一条垂直线上</li>
+                </ol>
+                <blockquote>
+                    <p><strong>关键口诀</strong>：腰始终拔直 + 收下巴 + 头轻顶 + 鼻拉脐</p>
+                </blockquote>
+            </div>
+        </div>
+
+        <!-- ==================== 第二阶段：预备功 ==================== -->
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">5-20 min</span>
+                <h3 class="time-slot-title">预备功</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>晃海（10分钟）</h4>
+                <span class="duration">10分钟</span>
+                <p><strong>目的</strong>：调正和拉直脊柱，使盘腿时渐渐气通不再疼</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>意守海底轮（肛门的前口，即阴窍），以它为中心</li>
+                    <li>上身转圈，跟画冰激凌蛋卷似的画圈</li>
+                    <li>手往后一背（打开中丹田窍接人气，打开胸椎）</li>
+                    <li><strong>越慢越好，越柔和越好</strong></li>
+                    <li>不要用力，要慢，要圆</li>
+                    <li>先顺时针转36圈，再逆时针转36圈</li>
+                </ol>
+                <div class="warning-box">
+                    <strong>注意</strong>：晃海不是转腰体操！一定要慢、柔和、不用力、圆转。
+                </div>
+            </div>
+
+            <div class="method-card">
+                <h4>洗髓经"四动"（10分钟）</h4>
+                <span class="duration">10分钟</span>
+                <p><strong>目的</strong>：洗涤脊椎骨中的髓，帮助入静</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>盘坐（散盘即可），把身体坐直</li>
+                    <li>闭眼观想脊柱——将脊椎骨拉直，想脊椎骨在动</li>
+                    <li>可以是摆动、前后蠕动、转动、扭动（"四动"）</li>
+                    <li>可以用身体微微带动，但一定不能用力</li>
+                    <li><strong>要轻（不用力）、要柔（不僵硬）、要慢、要圆（不间断连续）</strong></li>
+                    <li>意念集中在脊柱上（万念化一念，一念化无念）</li>
+                    <li>眼皮垂帘放松，嘴巴微微张开</li>
+                    <li>动到一定程度就忘掉了，就不动了，容易入静</li>
+                </ol>
+                <div class="warning-box">
+                    <strong>注意</strong>：修道不是体操，不能猛，非常柔和、非常慢。
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 第三阶段：叩齿调息 ==================== -->
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">20-25 min</span>
+                <h3 class="time-slot-title">叩齿卷舌与调息</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>叩齿卷舌法</h4>
+                <span class="duration">5分钟</span>
+                <p><strong>目的</strong>：健肾固齿，关住肾气不外漏，帮助思想集中，搭鹊桥接通任督</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>牙齿轻轻叩住</li>
+                    <li>舌头卷住（卷舌塞喉），舌抵上腭搭鹊桥</li>
+                    <li>轻轻叩齿36次</li>
+                    <li>卷舌产生口水后自然吞咽（这就是"长生酒"）</li>
+                </ol>
+                <p><strong>感受</strong>：口中产生清甜口水，这就是修炼中的"金津玉液"。</p>
+            </div>
+        </div>
+
+        <!-- ==================== 第四阶段：核心修炼 ==================== -->
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">25-85 min</span>
+                <h3 class="time-slot-title">核心修炼</h3>
+            </div>
+
+            <div class="core-section">
+                <div class="core-section-title">七支坐法调整（5分钟）</div>
+                <p><strong>目的</strong>：防止精气外泄（防漏），炼内丹的基础</p>
+                <p><strong>姿势要领</strong>（逐项调整）：</p>
+                <ol>
+                    <li><strong>盘腿</strong>：散盘即可（初学者不必勉强双盘）</li>
+                    <li><strong>头上顶</strong>：想象头顶一本书，不使书掉下，头要轻顶</li>
+                    <li><strong>眼垂帘</strong>：眼皮放松下垂，不要完全闭合</li>
+                    <li><strong>鼻下垂</strong>：鼻准要下垂</li>
+                    <li><strong>口微张</strong>：嘴巴自然微微张开</li>
+                    <li><strong>收颌压喉</strong>：下巴要收，用下巴轻轻压住喉头</li>
+                    <li><strong>开心法</strong>：两肩伸开、扩胸、包背（打开中丹田和夹脊窍）</li>
+                    <li><strong>挺腰拔腰</strong>：腰要挺直</li>
+                    <li><strong>小腹内收</strong>：小腹要微微内收</li>
+                    <li><strong>三阴前提</strong>：三阴要向前提起（不要向后提）</li>
+                    <li><strong>脚平吸</strong>：脚心有一点平吸的感觉</li>
+                    <li><strong>虚腋</strong>：两手臂似有向外微微张开的感觉，不要用力</li>
+                    <li><strong>手结印</strong>：两手结印或合手后，手心向上一翻</li>
+                </ol>
+                <p><strong>重心调整（关键！）</strong>：</p>
+                <ol>
+                    <li>先挺直腰，往前伏一下</li>
+                    <li>然后上半身起来，下半身不动</li>
+                    <li>重心落在中间压在会阴穴上（不是臀尖上）</li>
+                    <li>稍往前而非90度垂直</li>
+                </ol>
+            </div>
+
+            <div class="core-section">
+                <div class="core-section-title">意守下丹田基础（20分钟）</div>
+                <p><strong>目的</strong>：把意念集中在下丹田，慢慢训练到入静的状态</p>
+                <p><strong>下丹田位置</strong>：</p>
+                <ul>
+                    <li>脐内三寸（四横指处）为中点</li>
+                    <li>以此为中点划一直径三寸的圆</li>
+                    <li>即为下丹田</li>
+                </ul>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>按上述七支坐法坐好</li>
+                    <li>叩齿36次，卷舌搭鹊桥</li>
+                    <li>自然呼吸，不要刻意控制</li>
+                    <li>意念轻轻放在下丹田</li>
+                    <li><strong>似守非守，若有若无</strong>——不要死守，不要用力想</li>
+                    <li>脑中杂念来了不要管它，来了就走，不追不拒</li>
+                    <li>慢慢进入入静状态</li>
+                </ol>
+                <p><strong>入静的判断</strong>：</p>
+                <ul>
+                    <li>杂念减少</li>
+                    <li>呼吸变得细长</li>
+                    <li>身体感觉温暖</li>
+                    <li>有时会出现身体轻飘飘的感觉</li>
+                </ul>
+            </div>
+
+            <div class="core-section">
+                <div class="core-section-title">延长呼气法/降阴法（20分钟）</div>
+                <p><strong>目的</strong>：降阴清热，为炼丹创造条件（降阴符）</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>保持七支坐法姿势</li>
+                    <li>吸气时不想吸，只想小肚子</li>
+                    <li>呼气时自然慢慢呼出</li>
+                    <li>开始呼出3秒，练到16秒</li>
+                    <li>吐后闭气停不到1秒，已自然吸了</li>
+                </ol>
+                <p><strong>感受</strong>：阴气下降，身心平静，小腿微微出汗即为合格。</p>
+                <div class="note-box">
+                    <strong>原理</strong>：降阴符时不断呼气，一部分血管被抽扁，人为造成体内"负压现象"，为后续修炼创造条件。
+                </div>
+            </div>
+
+            <div class="core-section">
+                <div class="core-section-title">腹式深呼吸法（15分钟）</div>
+                <p><strong>目的</strong>：同时增强交感神经及副交感神经</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>混合延长吸气法和延长呼气法</li>
+                    <li>呼气及吸气都须把气拉长</li>
+                    <li>呼吸深长均匀，不急不促</li>
+                    <li>意念放在呼吸上，体会一呼一吸</li>
+                    <li>吸气时腹部微微隆起，呼气时腹部内收</li>
+                </ol>
+                <p><strong>要点</strong>：呼吸要细、要长、要慢、要匀，如丝如缕，绵绵不绝。</p>
+            </div>
+        </div>
+
+        <!-- ==================== 第五阶段：胎息法入门 ==================== -->
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">85-110 min</span>
+                <h3 class="time-slot-title">胎息法入门体验</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>胎息法入门</h4>
+                <span class="duration">25分钟</span>
+                <p><strong>目的</strong>：体验胎儿般的呼吸状态，为炼丹做准备</p>
+                <blockquote>
+                    <p><strong>胎息经原文</strong>："三十六咽，一咽为先。吐唯细细，纳唯绵绵。坐卧亦尔，行立坦然。戒于喧杂，忌以腥膻。假名胎息，实曰内丹。非唯治病，决定延年。"</p>
+                </blockquote>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>盘坐，七支坐法</li>
+                    <li>想自己是胎儿，在娘胎里靠胎脐喘气</li>
+                    <li>用肚脐收缩呼吸</li>
+                    <li>全身有麻胀运走、发热的感觉</li>
+                    <li>心神专注在脐内胎儿之脐在喘息</li>
+                    <li>保持身体放松，脑子不想事</li>
+                    <li>吐气要细，吸气要绵</li>
+                    <li>做36次咽气（一咽为先）</li>
+                </ol>
+                <p><strong>成功标志</strong>：</p>
+                <ul>
+                    <li>口鼻呼吸逐渐变细变慢</li>
+                    <li>肚脐有节律地收缩</li>
+                    <li>全身发热</li>
+                </ul>
+                <div class="note-box">
+                    <strong>注意</strong>：胎息法是金丹修炼的重要基础，体验即可，不必强求达到标准。随着修炼深入，胎息会自然出现。
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 第六阶段：收功 ==================== -->
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">110-120 min</span>
+                <h3 class="time-slot-title">收功</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>收功方法（重要！不可省略）</h4>
+                <span class="duration">10分钟</span>
+                <p><strong>步骤</strong>：</p>
+                <ol>
+                    <li>慢慢恢复自然呼吸</li>
+                    <li>意念从下丹田移开</li>
+                    <li>双手搓热，干洗脸36次</li>
+                    <li>拍打全身（从上到下）</li>
+                    <li>睁开眼睛，慢慢活动身体</li>
+                </ol>
+                <div class="caution-box">
+                    <strong>重要</strong>：收功后30~60分钟内不能上卫生间，少说话，怕风。
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 附录 ==================== -->
+        <h2 class="section-title">附录：修炼要点速查</h2>
+
+        <div class="card">
+            <h3>核心口诀</h3>
+            <div class="code-block">
+腰始终拔直 + 收下巴 + 头轻顶 + 鼻拉脐
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>七支坐法口诀</h3>
+            <div class="code-block">
+盘腿坐稳头轻顶，眼垂帘兮鼻下垂
+口微张时颌压喉，开心扩胸背如弓
+挺腰拔腰小腹收，三阴前提脚平吸
+虚腋手印有讲究，重心落在会阴中
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>呼吸法门要点</h3>
+            <ul>
+                <li><strong>降阴法</strong>：重在呼气，呼气细长，吸则自然</li>
+                <li><strong>腹式呼吸</strong>：吸隆呼收，深长均匀</li>
+                <li><strong>胎息法</strong>：意想胎儿，脐息绵绵</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>修炼验证标志</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>阶段</th><th>标志</th><th>说明</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>入静</td><td>杂念减少、呼吸细长</td><td>初步静下来</td></tr>
+                        <tr><td>降阴合格</td><td>小腿微微出汗</td><td>阴气下降</td></tr>
+                        <tr><td>胎息入门</td><td>口鼻呼吸变细、脐有节律</td><td>进入胎息状态</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>与1小时版本的区别</h3>
+            <ul>
+                <li>延长了核心修炼时间（60分钟 vs 30分钟）</li>
+                <li>增加了<strong>降阴法</strong>（延长呼气法）训练</li>
+                <li>增加了<strong>腹式深呼吸法</strong>训练</li>
+                <li>增加了<strong>胎息法入门体验</strong>（25分钟）</li>
+                <li>整体修炼更深入，体验更丰富</li>
+            </ul>
+        </div>
+
+        <!-- 返回链接 -->
+        <a href="experience.html" class="back-link">← 返回金丹修炼体验</a>
+
+    </div><!-- /main-content -->
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>本站内容基于《呼吸之间》整理，仅供入门体验参考</p>
+        <p>金丹大道需师承口授，深入修炼务必寻求明师指导</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

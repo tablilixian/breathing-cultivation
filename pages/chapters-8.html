@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>附录 重点整理 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 页面标题 ===== */
+        .page-title {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #8B4513;
+        }
+        .page-subtitle {
+            color: #D4A574;
+            font-size: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ===== 章节卡片 ===== */
+        .chapter-section {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08), 0 2px 12px rgba(0, 0, 0, 0.04);
+            padding: 1.8rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* ===== 内容区块标题 ===== */
+        .content-block {
+            margin-bottom: 2rem;
+        }
+        .content-block:last-child {
+            margin-bottom: 0;
+        }
+
+        h2.section-heading {
+            font-size: 1.5rem;
+            color: #8B4513;
+            margin: 2rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #D4A574;
+        }
+        h2.section-heading:first-child {
+            margin-top: 0;
+        }
+
+        h3.subsection-heading {
+            font-size: 1.25rem;
+            color: #a0522d;
+            margin: 1.5rem 0 0.8rem 0;
+            padding-left: 1rem;
+            border-left: 4px solid #D4A574;
+        }
+
+        h4.detail-heading {
+            font-size: 1.1rem;
+            color: #8B4513;
+            margin: 1.2rem 0 0.6rem 0;
+        }
+
+        /* ===== 概述区块 ===== */
+        .overview-box {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .overview-box h2 {
+            margin: 0 0 1rem;
+            color: #8B4513;
+        }
+        .overview-box p {
+            margin: 0;
+            line-height: 1.9;
+            color: #555;
+        }
+
+        /* ===== 理论框 ===== */
+        .theory-box {
+            background: linear-gradient(135deg, #faf5ef, #f0e8de);
+            border-left: 4px solid #8B4513;
+            border-radius: 0 8px 8px 0;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .theory-box h4 {
+            color: #8B4513;
+            margin: 0 0 0.8rem 0;
+            font-size: 1rem;
+        }
+        .theory-box p {
+            margin: 0;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* ===== 核心观点 ===== */
+        .core-point {
+            background: #fff;
+            border-left: 4px solid #8B4513;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .core-point strong {
+            color: #8B4513;
+        }
+        .core-point p {
+            margin: 0;
+        }
+
+        /* ===== 示例卡片 ===== */
+        .example-card {
+            background: #faf8f5;
+            border: 1px solid #e8e0d8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1.2rem 0;
+        }
+        .example-card h4 {
+            color: #8B4513;
+            margin: 0 0 0.8rem 0;
+            font-size: 1rem;
+        }
+        .example-card p {
+            margin: 0 0 0.8rem 0;
+            line-height: 1.8;
+        }
+        .example-card blockquote {
+            margin: 0.8rem 0;
+        }
+
+        /* ===== 方法框 ===== */
+        .method-box {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border-left: 4px solid #4caf50;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .method-box h4 {
+            color: #2e7d32;
+            margin: 0 0 0.6rem 0;
+            font-size: 1rem;
+        }
+        .method-box ul {
+            margin: 0;
+            padding-left: 1.5rem;
+        }
+        .method-box li {
+            margin-bottom: 0.3rem;
+        }
+
+        /* ===== 步骤框 ===== */
+        .step-box {
+            background: linear-gradient(135deg, #fff8e1, #ffecb3);
+            border-left: 4px solid #f9a825;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .step-box h4 {
+            color: #f57f17;
+            margin: 0 0 0.6rem 0;
+            font-size: 1rem;
+        }
+        .step-box ul, .step-box ol {
+            margin: 0;
+            padding-left: 1.5rem;
+        }
+        .step-box li {
+            margin-bottom: 0.3rem;
+        }
+
+        /* ===== 阶段框 ===== */
+        .stage-box {
+            background: linear-gradient(135deg, #e8eaf6, #c5cae9);
+            border-left: 4px solid #5c6bc0;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .stage-box h4 {
+            color: #3949ab;
+            margin: 0 0 0.6rem 0;
+            font-size: 1rem;
+        }
+        .stage-box ul, .stage-box ol {
+            margin: 0;
+            padding-left: 1.5rem;
+        }
+        .stage-box li {
+            margin-bottom: 0.3rem;
+        }
+
+        /* ===== 功法口诀框 ===== */
+        .technique-box {
+            background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+            border-left: 4px solid #ec407a;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .technique-box h4 {
+            color: #c2185b;
+            margin: 0 0 0.6rem 0;
+            font-size: 1rem;
+        }
+
+        /* ===== 问答区块 ===== */
+        .qa-block {
+            background: #fff;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .qa-block .question {
+            font-weight: 600;
+            color: #8B4513;
+            margin-bottom: 0.8rem;
+            font-size: 1rem;
+        }
+        .qa-block .answer {
+            padding-left: 1rem;
+            border-left: 3px solid #D4A574;
+        }
+        .qa-block .answer p {
+            margin-bottom: 0.8rem;
+        }
+        .qa-block .answer ul, .qa-block .answer ol {
+            margin-bottom: 0.8rem;
+        }
+
+        /* ===== 路线图示 ===== */
+        .pathway-diagram {
+            background: #f5f0ea;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem;
+            margin: 1rem 0;
+            font-family: "Source Han Serif SC", "Noto Serif SC", "SimSun", "STSong", serif;
+        }
+        .pathway-diagram pre {
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #5a3e28;
+        }
+
+        /* ===== 金句摘录 ===== */
+        .quote-collection {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .quote-collection h3 {
+            color: #8B4513;
+            margin: 0 0 1rem 0;
+        }
+        .quote-collection blockquote {
+            margin: 1rem 0;
+            background: #fff;
+        }
+        .quote-item {
+            margin-bottom: 1.2rem;
+            padding-bottom: 1.2rem;
+            border-bottom: 1px dashed #e0d5c8;
+        }
+        .quote-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .quote-item blockquote {
+            margin: 0.5rem 0 0 0;
+        }
+
+        /* ===== 要点总结 ===== */
+        .summary-box {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border-left: 4px solid #1976d2;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .summary-box h4 {
+            color: #1565c0;
+            margin: 0 0 0.6rem 0;
+        }
+        .summary-box ul, .summary-box ol {
+            margin: 0;
+            padding-left: 1.5rem;
+        }
+        .summary-box li {
+            margin-bottom: 0.3rem;
+        }
+
+        /* ===== 重点提示 ===== */
+        .highlight-box {
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            border: 1px solid #ff9800;
+            border-radius: 8px;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .highlight-box strong {
+            color: #e65100;
+        }
+
+        /* ===== 返回链接 ===== */
+        .back-link {
+            display: inline-block;
+            background: #8B4513;
+            color: #fff;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 2rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .back-link:hover {
+            background: #a0522d;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        /* ===== 整理说明 ===== */
+        .note-footer {
+            text-align: center;
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e8e0d8;
+        }
+
+        /* ===== 验证现象 ===== */
+        .phenomenon-box {
+            background: linear-gradient(135deg, #f1f8e9, #dcedc8);
+            border-left: 4px solid #7cb342;
+            border-radius: 0 8px 8px 0;
+            padding: 1rem 1.2rem;
+            margin: 1rem 0;
+        }
+        .phenomenon-box h4 {
+            color: #558b2f;
+            margin: 0 0 0.6rem 0;
+            font-size: 1rem;
+        }
+
+        /* ===== 手机适配 ===== */
+        @media (max-width: 600px) {
+            .chapter-section {
+                padding: 1rem 1.2rem;
+            }
+            h2.section-heading {
+                font-size: 1.3rem;
+            }
+            h3.subsection-heading {
+                font-size: 1.15rem;
+            }
+            .page-title {
+                font-size: 1.6rem;
+            }
+            .example-card {
+                padding: 1rem;
+            }
+            .qa-block {
+                padding: 1rem;
+            }
+            .pathway-diagram pre {
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html" class="active">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主内容 -->
+    <main class="main-content">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="chapters.html">各编精要</a>
+            <span>&gt;</span>
+            <span>附录</span>
+        </div>
+
+        <h1 class="page-title">附录 重点整理</h1>
+        <p class="page-subtitle">全书内容最丰富的部分 · 完整的实修操作手册</p>
+
+        <!-- 概述区块 -->
+        <div class="overview-box">
+            <h2>本编概述</h2>
+            <p>附录是全书内容最丰富的部分（占全书近一半），包含五篇重要文献：物理学步入禅境、怎样修炼金丹大道（详细步骤）、怎样研读《伍柳仙宗》、怎样修炼中脉十法、六字大明咒真言解。核心价值在于提供了<strong>完整的实修操作手册</strong>，从筑基到出神的每一步都有详细方法。</p>
+        </div>
+
+        <hr>
+
+        <!-- ==================== 一、物理学步入禅境：缘起性空 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">一、物理学步入禅境：缘起性空</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>现代物理学的前沿发现与东方古老智慧不谋而合，"缘起性空"是量子力学和佛学的共同结论。</p>
+                </div>
+
+                <h4>量子力学与佛学的对应：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>物理学概念</th>
+                                <th>佛学概念</th>
+                                <th>说明</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>量子纠缠</td>
+                                <td>万法因缘生</td>
+                                <td>一切事物相互关联</td>
+                            </tr>
+                            <tr>
+                                <td>不确定性原理</td>
+                                <td>缘起性空</td>
+                                <td>没有独立存在的实体</td>
+                            </tr>
+                            <tr>
+                                <td>观察者效应</td>
+                                <td>唯心所造</td>
+                                <td>观察改变被观察对象</td>
+                            </tr>
+                            <tr>
+                                <td>能量-物质转化</td>
+                                <td>色即是空</td>
+                                <td>物质本质是能量</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 举例说明 -->
+                <h3 class="subsection-heading">【举例说明】</h3>
+
+                <div class="example-card">
+                    <h4>例子1：朱清时院士的观点</h4>
+                    <blockquote>
+                        <p>"物理学步入禅境：缘起性空。"</p>
+                    </blockquote>
+                    <p>朱清时院士（中国科学技术大学前校长、南方科技大学创校校长）用物理学验证了佛学的"缘起性空"理论。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 二、怎样修炼金丹大道（详细步骤） ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">二、怎样修炼金丹大道（详细步骤）</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>金丹大道修炼有严格的次第，一步有一步的方法，一步有一步的验证，非常科学。</p>
+                </div>
+
+                <!-- 完整修炼次第 -->
+                <h3 class="subsection-heading">【完整修炼次第】</h3>
+
+                <!-- 第一阶段：炼精化炁（筑基） -->
+                <div class="stage-box">
+                    <h4>第一阶段：炼精化炁（筑基）</h4>
+
+                    <div class="step-box">
+                        <h4>第一步：收心止念（炼己）</h4>
+                        <ul>
+                            <li>把意念集中在下丹田</li>
+                            <li>慢慢训练到入静</li>
+                            <li>返观内照下丹田</li>
+                            <li>聚集精微的先天气</li>
+                        </ul>
+                    </div>
+
+                    <div class="step-box">
+                        <h4>第二步：活子时</h4>
+                        <ul>
+                            <li>男性：生殖器勃起</li>
+                            <li>女性：子宫与阴道阵阵收缩</li>
+                            <li>表明先天元气发动</li>
+                        </ul>
+                    </div>
+
+                    <div class="step-box">
+                        <h4>第三步：正子时</h4>
+                        <ul>
+                            <li>酥麻胀满的兴奋状态</li>
+                            <li>呼吸出现变化，有胎息现象</li>
+                            <li>此时方可采药</li>
+                        </ul>
+                    </div>
+
+                    <div class="step-box">
+                        <h4>第四步：采药</h4>
+                        <ul>
+                            <li>把下丹田先天之气采回来凝聚成丹</li>
+                            <li>"吸、提、嘬、闭"四字诀</li>
+                        </ul>
+                    </div>
+
+                    <div class="step-box">
+                        <h4>第五步：马阴藏相</h4>
+                        <ul>
+                            <li>男性：生殖器收缩变小如孩童</li>
+                            <li>女性：斩赤龙（断月经）</li>
+                            <li>精气内敛，精已炼化为气</li>
+                        </ul>
+                    </div>
+
+                    <div class="step-box">
+                        <h4>第六步：运转丹道周天</h4>
+                        <ul>
+                            <li>肘后飞金晶：金丹沿督脉上升</li>
+                            <li>玉液还丹：金丹化为液体下降</li>
+                            <li>甘甜如蜜，自动落入口中</li>
+                        </ul>
+                    </div>
+
+                    <div class="phenomenon-box">
+                        <h4>验证现象（六根震动）：</h4>
+                        <ul>
+                            <li>两肾汤煎（温温热热）</li>
+                            <li>丹田火炽</li>
+                            <li>身涌鼻抽</li>
+                            <li>脑后生风</li>
+                            <li>两耳鹫鸣</li>
+                            <li>眼吐金光</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 第二阶段：炼炁化神 -->
+                <div class="stage-box">
+                    <h4>第二阶段：炼炁化神</h4>
+                    <ul>
+                        <li>运行中脉</li>
+                        <li>呼升吸降</li>
+                        <li>意在呼，吸随之</li>
+                        <li>数呼十次为一轮</li>
+                    </ul>
+                </div>
+
+                <!-- 第三阶段：炼神还虚 -->
+                <div class="stage-box">
+                    <h4>第三阶段：炼神还虚</h4>
+                    <ul>
+                        <li>体内炁从百会冲出与太虚元炁相接</li>
+                        <li>意守融为一体的先天元炁</li>
+                        <li>在体外与体内相互交流</li>
+                        <li>收在膻中，最后收在下丹田</li>
+                    </ul>
+                </div>
+
+                <!-- 第四阶段：炼虚合道 -->
+                <div class="stage-box">
+                    <h4>第四阶段：炼虚合道</h4>
+                    <ul>
+                        <li>先天元炁从百会入，走中脉</li>
+                        <li>合在慧命处</li>
+                        <li>与道合真</li>
+                    </ul>
+                </div>
+
+                <!-- 断淫方法比较 -->
+                <h3 class="subsection-heading">【断淫方法比较】</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>宗派</th>
+                                <th>方法</th>
+                                <th>评价</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>佛家显宗</td>
+                                <td>不净观（白骨观）</td>
+                                <td>很难做到</td>
+                            </tr>
+                            <tr>
+                                <td>藏密</td>
+                                <td>拙火定+双修</td>
+                                <td>见效快但有弊病</td>
+                            </tr>
+                            <tr>
+                                <td><strong>道家清修</strong></td>
+                                <td><strong>采药法</strong></td>
+                                <td><strong>最殊胜、最方便，妙法中的妙法</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 举例说明 -->
+                <h3 class="subsection-heading">【举例说明】</h3>
+
+                <div class="example-card">
+                    <h4>例子1：老年人的"敲竹唤龟"秘法</h4>
+                    <blockquote>
+                        <p>"对老年修炼者，华山派中还有一种'敲竹唤龟'的秘法，来帮助老年人练活子时。"</p>
+                    </blockquote>
+                </div>
+
+                <div class="example-card">
+                    <h4>例子2：金丹与气丹的区别</h4>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>对比</th>
+                                    <th>金丹</th>
+                                    <th>气丹</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>结丹时机</td>
+                                    <td>先结丹后再转周天</td>
+                                    <td>未结丹就转周天</td>
+                                </tr>
+                                <tr>
+                                    <td>死后</td>
+                                    <td>不散，可超脱生死</td>
+                                    <td>散掉，不管用</td>
+                                </tr>
+                                <tr>
+                                    <td>功能</td>
+                                    <td>消除疾病+超脱生死</td>
+                                    <td>只能消除一些疾病</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 三、怎样研读《伍柳仙宗》 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">三、怎样研读《伍柳仙宗》</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>研读《伍柳仙宗》的指导思想是"在继承的基础上求得发展"，既肯定又否定。</p>
+                </div>
+
+                <!-- 筑基全法（炼精化炁） -->
+                <h3 class="subsection-heading">【筑基全法（炼精化炁）】</h3>
+
+                <!-- （一）调药 -->
+                <div class="stage-box">
+                    <h4>（一）调药</h4>
+
+                    <div class="method-box">
+                        <h4>方法：</h4>
+                        <ul>
+                            <li>以玄关观想窍中窍</li>
+                            <li>玄关：印堂上二横指与上星之间</li>
+                            <li>窍中窍：男子阴茎冠状棱下尿道口内交叉点</li>
+                            <li>入静达到"虚极静笃"时，阳物忽然勃起</li>
+                        </ul>
+                    </div>
+
+                    <div class="highlight-box">
+                        <h4>活子时的三个条件：</h4>
+                        <ol>
+                            <li>睡好觉醒来无邪念而兴阳</li>
+                            <li>看窗帘好像有光（"光透帘帷"）</li>
+                            <li>"欲火内烧"</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- （二）产药 -->
+                <div class="stage-box">
+                    <h4>（二）产药</h4>
+                    <ul>
+                        <li>药生有时，药产神知</li>
+                        <li>有内景有外景</li>
+                        <li>外景：阳物勃起</li>
+                        <li>一定要提起正念</li>
+                    </ul>
+                </div>
+
+                <!-- （三）采药 -->
+                <div class="stage-box">
+                    <h4>（三）采药</h4>
+
+                    <div class="method-box">
+                        <h4>方法：</h4>
+                        <ul>
+                            <li>以神驭炁，将药采回丹田</li>
+                            <li>取时用吸气的方法</li>
+                            <li>"意在吸，呼随之"</li>
+                            <li>一般吸十次，阳物即倒</li>
+                        </ul>
+                    </div>
+
+                    <div class="highlight-box">
+                        <h4>丹田位置：</h4>
+                        <ul>
+                            <li>脐内三寸（四横指处）为中点</li>
+                            <li>以此为中点划一直径三寸的圆</li>
+                            <li>即为下丹田</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- （四）炼药归炉 -->
+                <div class="stage-box">
+                    <h4>（四）炼药归炉</h4>
+
+                    <div class="highlight-box">
+                        <h4>炉的位置：</h4>
+                        <p>脐与丹田之间</p>
+                    </div>
+
+                    <div class="method-box">
+                        <h4>方法：</h4>
+                        <ul>
+                            <li>改用平稳呼吸（文火）</li>
+                            <li>意守炉中之药</li>
+                            <li>神炁会合一处，同炉而炼</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- （五）行周天之火 -->
+                <div class="stage-box">
+                    <h4>（五）行周天之火</h4>
+
+                    <div class="highlight-box">
+                        <h4>路线（与流行功法有两点不同）：</h4>
+                        <div class="table-wrapper">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>不同点</th>
+                                        <th>流行功法</th>
+                                        <th>伍柳功法</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>经会阴</td>
+                                        <td><strong>直过尾闾，不经会阴</strong>（避免漏炁）</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>从鼻下</td>
+                                        <td><strong>从山根返回绕耳后</strong>（避免流玉柱）</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="pathway-diagram">
+                        <h4>完整路线：</h4>
+                        <pre>丹田 → 尾闾 → 夹脊 → 玉枕 → 百会 → 山根 → 绕耳后 → 承浆 → 廉泉 → 喉 → 膻中 → 丹田</pre>
+                    </div>
+                </div>
+
+                <!-- （六）大周天 -->
+                <div class="stage-box">
+                    <h4>（六）大周天</h4>
+
+                    <div class="pathway-diagram">
+                        <h4>路线：</h4>
+                        <pre>尾闾 → 环跳 → 大腿阳经 → 足 → 大腿阴经 → 会阴 → 丹田 → 尾闾 → 督脉 → 百会 → 山根 → 承浆 → 任脉 → 丹田</pre>
+                    </div>
+
+                    <div class="highlight-box">
+                        <h4>特点：</h4>
+                        <p>突出肾经，效力大于一般大周天功法。</p>
+                    </div>
+
+                    <div class="caution-box">
+                        <h4>注意：</h4>
+                        <ul style="margin-bottom:0;">
+                            <li>大周天仍属炼精化炁阶段</li>
+                            <li>炼炁化神只能靠中脉功法完成</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 四、怎样修炼中脉十法 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">四、怎样修炼中脉十法</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>中脉法是佛家功法的核心和真谛，道家也是以中脉统帅任督二脉。</p>
+                </div>
+
+                <!-- 《行气玉铭》——中脉法的最早记载 -->
+                <h3 class="subsection-heading">【《行气玉铭》——中脉法的最早记载】</h3>
+
+                <div class="highlight-box">
+                    <h4>年代：</h4>
+                    <p>战国时期（公元前三世纪）</p>
+                </div>
+
+                <div class="example-card">
+                    <h4>铭文（45字）：</h4>
+                    <blockquote>
+                        <p>"行气，深则蓄，蓄则伸，伸则下，下则定，定则固，固则萌，萌则畏，畏则退，退则天。天机舂在上，地机舂在下。顺则生，逆则死。"</p>
+                    </blockquote>
+                </div>
+
+                <h4>四步练法：</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>步骤</th>
+                                <th>铭文</th>
+                                <th>内容</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>一</td>
+                                <td>深则蓄，蓄则伸，伸则下</td>
+                                <td>外呼吸导引，吸气入内</td>
+                            </tr>
+                            <tr>
+                                <td>二</td>
+                                <td>下则定，定则固</td>
+                                <td>凝集神气，外呼吸转内呼吸</td>
+                            </tr>
+                            <tr>
+                                <td>三</td>
+                                <td>固则萌，萌则长，长则退，退则天</td>
+                                <td>内气产生，沿中脉运行</td>
+                            </tr>
+                            <tr>
+                                <td>四</td>
+                                <td>天机舂在上，地机舂在下</td>
+                                <td>内炁在百会与会阴间上下运行</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 中脉十法 -->
+                <h3 class="subsection-heading">【中脉十法】</h3>
+
+                <div class="technique-box">
+                    <h4>第一法：分段升降法</h4>
+                    <ul>
+                        <li>摩尼至百会、阴囊下至头顶、会阴前至前顶、根穴至后顶</li>
+                        <li>每段都有升降</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第二法：根穴至膻中</h4>
+                    <ul>
+                        <li>意在升，数升的次数</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第三法：囊下至喉</h4>
+                    <ul>
+                        <li>意在升，双手可做导引</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第四法：会阴至百会</h4>
+                    <ul>
+                        <li>意在升降，双手放会阴做导引</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第五法：整体中脉旋转法</h4>
+                    <ul>
+                        <li>五轮（百会、喉、膻中、脐、下丹田）整体旋转</li>
+                        <li>先右转十圈，再左转十圈</li>
+                        <li><strong>中脉一通，全身百脉皆通</strong></li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第六法：体内通天达地</h4>
+                    <ul>
+                        <li>摩尼→脐→百会（通天）</li>
+                        <li>百会→摩尼（达地）</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第七法：体外通天达地</h4>
+                    <ul>
+                        <li>配合呼吸，吸升呼降</li>
+                        <li>冲出百会和会阴</li>
+                        <li>连续十次，收在会阴窍</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第八法：横贯中脉法</h4>
+                    <ul>
+                        <li>双手侧平举划弧至百会</li>
+                        <li>引体外元炁走中脉</li>
+                        <li>形成百会-会阴循环混元整体</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第九法：五轮纵转法</h4>
+                    <ul>
+                        <li><strong>升法：</strong>下丹田→脐→膻中→喉→百会，各转十圈，最后下丹田转36-200圈</li>
+                        <li><strong>降法：</strong>下丹田→百会→喉→膻中→脐→下丹田，各转十圈</li>
+                        <li><strong>两侧下降法：</strong>中脉两侧从百会至外踝旋转36圈</li>
+                    </ul>
+                </div>
+
+                <div class="technique-box">
+                    <h4>第十法：中脉五轮横转法</h4>
+                    <ul>
+                        <li><strong>下降法</strong>（高血压宜用）：各轮先左转十圈再右转十圈</li>
+                        <li><strong>上升法：</strong>各轮先左转十圈再右转十圈</li>
+                    </ul>
+                </div>
+
+                <!-- 中脉收功法 -->
+                <h3 class="subsection-heading">【中脉收功法】</h3>
+
+                <div class="method-box">
+                    <h4>方法一：循环收功法</h4>
+                    <div class="pathway-diagram">
+                        <pre>百会→脐→命门→玉枕→山根
+山根→脐→命门→风府→鼻尖
+鼻尖→脐→命门→哑门→承浆
+承浆→脐→命门→大椎→喉
+喉→脐→命门→陶道→璇玑
+璇玑→脐→命门→夹脊→膻中
+膻中→脐→命门→中枢→鸠尾
+鸠尾→脐→命门→脊中→中脘
+中脘→脐
+脐→下丹田（转十圈）</pre>
+                    </div>
+                </div>
+
+                <div class="method-box">
+                    <h4>方法二：点按收功法</h4>
+                    <ol>
+                        <li>双手在百会穴点按五次，前推至玄关再回百会，共十次</li>
+                        <li>从百会下降至下丹田</li>
+                        <li>下丹田从后向前旋转36圈</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 五、六字大明咒真言解 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">五、六字大明咒真言解</h2>
+
+                <!-- 理论 -->
+                <div class="theory-box">
+                    <h4>【理论】</h4>
+                    <p><strong>核心观点：</strong>六字大明咒的本质是授人以一种独特的功法，通过唱读发音将六根活动与先天炁、后天气运行和声波共鸣统一。</p>
+                </div>
+
+                <!-- 六字与五轮对应 -->
+                <h3 class="subsection-heading">【六字与五轮对应】</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>字</th>
+                                <th>读音</th>
+                                <th>意及炁和声波位置</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>唵</td>
+                                <td>翁（OM嗡）</td>
+                                <td>头轮（上丹田）</td>
+                            </tr>
+                            <tr>
+                                <td>嚤</td>
+                                <td>摩</td>
+                                <td>喉轮</td>
+                            </tr>
+                            <tr>
+                                <td>呢</td>
+                                <td>泥</td>
+                                <td>中丹田轮</td>
+                            </tr>
+                            <tr>
+                                <td>叭</td>
+                                <td>悲</td>
+                                <td>脐轮</td>
+                            </tr>
+                            <tr>
+                                <td>咪</td>
+                                <td>咩</td>
+                                <td>下丹田轮</td>
+                            </tr>
+                            <tr>
+                                <td>礧</td>
+                                <td>哄</td>
+                                <td>慧命</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- 练习方法 -->
+                <h3 class="subsection-heading">【练习方法】</h3>
+
+                <div class="stage-box">
+                    <h4>第一阶段（打基础）：</h4>
+                    <ol>
+                        <li>学会唱读六字音</li>
+                        <li>体会声波震动感</li>
+                        <li>学会声波与意炁同行</li>
+                        <li>增强唱读气量</li>
+                    </ol>
+                </div>
+
+                <div class="stage-box">
+                    <h4>第二阶段（十法）：</h4>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>法</th>
+                                    <th>内容</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>一</td>
+                                    <td>唱"唵"字，声波神炁运行大周天</td>
+                                </tr>
+                                <tr>
+                                    <td>二</td>
+                                    <td>唱"唵"字，下肢循行法</td>
+                                </tr>
+                                <tr>
+                                    <td>三</td>
+                                    <td>唱"唵"字，上下肢循行法</td>
+                                </tr>
+                                <tr>
+                                    <td>四</td>
+                                    <td>唱"唵"字，循行督、中、任三脉</td>
+                                </tr>
+                                <tr>
+                                    <td>五</td>
+                                    <td>唱"唵"字，循行督、任、中三脉（变体）</td>
+                                </tr>
+                                <tr>
+                                    <td>六</td>
+                                    <td>唱"唵"字，沿中脉下降十次</td>
+                                </tr>
+                                <tr>
+                                    <td>七</td>
+                                    <td>唱六字真言，大周天循行法</td>
+                                </tr>
+                                <tr>
+                                    <td>八</td>
+                                    <td>开头轮诸窍法</td>
+                                </tr>
+                                <tr>
+                                    <td>九</td>
+                                    <td>贯通五轮法</td>
+                                </tr>
+                                <tr>
+                                    <td>十</td>
+                                    <td>开中脉通五轮法</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="example-card">
+                    <h4>六字真言循行路线：</h4>
+                    <div class="pathway-diagram">
+                        <pre>唵（尾闾→头）→ 嚤（承浆）→ 呢（脐）→ 叭（尾闾）→ 咪（足）→ 礧（会阴→下丹田）</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 六、结束语要点 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">六、结束语要点</h2>
+
+                <!-- 核心观点 -->
+                <div class="theory-box">
+                    <h4>【核心观点】</h4>
+                    <p>有为法八万四千门，不可能样样学练。普通人只需：</p>
+                    <ol>
+                        <li><strong>保精保血，"练己"守静</strong></li>
+                        <li><strong>"天门常开，地户永闭"</strong></li>
+                        <li><strong>坚持"守一"</strong></li>
+                        <li><strong>"一"是道，也是"玄关一窍"</strong></li>
+                    </ol>
+                </div>
+
+                <!-- 日常修炼要点 -->
+                <h3 class="subsection-heading">【日常修炼要点】</h3>
+                <div class="method-box">
+                    <ul>
+                        <li>像"致虚极，守静笃"</li>
+                        <li>不想事，心平气和</li>
+                        <li>腰始终拔直</li>
+                        <li>收下巴，缩颈</li>
+                        <li>头轻顶，鼻拉脐</li>
+                        <li>静坐静卧，自然呼吸</li>
+                        <li>一定有效</li>
+                    </ul>
+                </div>
+
+                <!-- 注意事项 -->
+                <h3 class="subsection-heading">【注意事项】</h3>
+                <div class="highlight-box">
+                    <ul>
+                        <li>"玄关一窍"就是"窍中窍"</li>
+                        <li>只要有恒心坚持习练</li>
+                        <li>练到一定阶段老师自会告诉你</li>
+                        <li>过早知道会出偏差</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 七、本编核心要点总结 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">七、本编核心要点总结</h2>
+
+                <!-- 金丹大道完整次第 -->
+                <h3 class="subsection-heading">金丹大道完整次第</h3>
+                <div class="pathway-diagram">
+                    <pre>收心止念 → 活子时 → 正子时 → 采药 → 马阴藏相 → 丹道周天
+    → 炼炁化神（中脉）→ 炼神还虚 → 炼虚合道</pre>
+                </div>
+
+                <!-- 伍柳仙宗筑基八步 -->
+                <h3 class="subsection-heading">伍柳仙宗筑基八步</h3>
+                <div class="pathway-diagram">
+                    <pre>调药 → 产药 → 采药 → 炼药归炉 → 行周天之火 → 宿于世尊之树下 → 大周天 → 收功</pre>
+                </div>
+
+                <!-- 中脉十法核心 -->
+                <h3 class="subsection-heading">中脉十法核心</h3>
+                <div class="pathway-diagram">
+                    <pre>分段升降 → 根穴膻中 → 囊下喉 → 会阴百会 → 整体旋转
+    → 体内通天达地 → 体外通天达地 → 横贯中脉 → 五轮纵转 → 五轮横转</pre>
+                </div>
+
+                <!-- 六字大明咒 -->
+                <h3 class="subsection-heading">六字大明咒</h3>
+                <div class="pathway-diagram">
+                    <pre>唵（头）→ 嚤（喉）→ 呢（心）→ 叭（脐）→ 咪（下丹田）→ 礧（慧命）</pre>
+                </div>
+
+                <!-- 最简单的修炼方法 -->
+                <h3 class="subsection-heading">最简单的修炼方法</h3>
+                <div class="pathway-diagram">
+                    <pre>腰拔直 + 收下巴 + 头轻顶 + 鼻拉脐 + 守静 + 自然呼吸</pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== 八、金句摘录 ==================== -->
+        <div class="chapter-section">
+            <div class="content-block">
+                <h2 class="section-heading">八、金句摘录</h2>
+
+                <div class="quote-collection">
+                    <div class="quote-item">
+                        <ol>
+                            <li><strong>"我命由我，不由天。"</strong> ——张伯端《悟真篇》</li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="2">
+                            <li><strong>"顺则排而生人，逆取则成仙。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="3">
+                            <li><strong>"有为法八万四千门，不可能样样学练。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="4">
+                            <li><strong>"天门常开，地户永闭。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="5">
+                            <li><strong>"致虚极，守静笃。"</strong> ——《道德经》</li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="6">
+                            <li><strong>"顺则生，逆则死。"</strong> ——《行气玉铭》</li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="7">
+                            <li><strong>"丹道乃实人、实物、实证之事，丹道决非唯心之说，决非迷信。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="8">
+                            <li><strong>"丹道科学是以自我身心作为实验对象。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="9">
+                            <li><strong>"钱学森称之为人体科学是当今世界上最最尖端的科学。"</strong></li>
+                        </ol>
+                    </div>
+                    <div class="quote-item">
+                        <ol start="10">
+                            <li><strong>"大道至简至易。"</strong></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 返回链接 -->
+        <a href="chapters.html" class="back-link">← 返回各编精要</a>
+
+        <!-- 整理说明 -->
+        <div class="note-footer">
+            <p>整理说明：本文档基于《呼吸之间》附录内容整理，保留原文核心观点和举例，以理论+举例的方式呈现。附录包含完整的实修操作手册（中脉十法、六字大明咒十法、伍柳仙宗筑基八步等），是全书最具实操价值的部分，建议在明师指导下实修。</p>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 © 2024 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第六编：修炼与养生 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .breadcrumb { padding: 0.5rem 0; margin-bottom: 1rem; font-size: 0.9rem; color: #999; }
+        .breadcrumb a { color: #8B4513; }
+        .breadcrumb a:hover { color: #D4A574; }
+        .breadcrumb span { margin: 0 0.4rem; color: #ccc; }
+        .page-title { text-align: center; margin-bottom: 0.5rem; }
+        .page-subtitle { text-align: center; color: #D4A574; font-size: 1.1rem; margin-bottom: 2rem; }
+        .content-section { background: #fff; border-radius: 10px; padding: 1.8rem 2rem; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .content-section h2 { border-bottom: 2px solid #D4A574; padding-bottom: 0.5rem; margin-bottom: 1.5rem; font-size: 1.4rem; }
+        .content-section h3 { color: #8B4513; margin-top: 1.5rem; margin-bottom: 1rem; font-size: 1.2rem; padding-left: 0.8rem; border-left: 4px solid #D4A574; }
+        .content-section h4 { color: #8B4513; margin-top: 1.2rem; margin-bottom: 0.8rem; font-size: 1.1rem; }
+        .core-point { background: linear-gradient(135deg, #fff8f0, #f5ebe0); border-left: 5px solid #8B4513; padding: 1rem 1.2rem; margin: 1.2rem 0; border-radius: 0 8px 8px 0; }
+        .core-point strong { color: #8B4513; }
+        .table-wrapper { overflow-x: auto; margin: 1.2rem 0; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+        table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        thead { background-color: #8B4513; color: #FAF8F5; }
+        thead th { padding: 0.75rem 1rem; text-align: left; font-weight: 600; white-space: nowrap; }
+        tbody td { padding: 0.65rem 1rem; border-bottom: 1px solid #e8e0d8; }
+        tbody tr:nth-child(even) { background-color: #faf5ef; }
+        tbody tr:hover { background-color: #f0e8de; }
+        blockquote { background: linear-gradient(135deg, #faf5ef, #f5ebe0); border-left: 4px solid #D4A574; padding: 1rem 1.5rem; margin: 1.2rem 0; border-radius: 0 8px 8px 0; color: #555; font-style: italic; line-height: 1.9; }
+        blockquote p { margin-bottom: 0.5rem; }
+        blockquote p:last-child { margin-bottom: 0; }
+        .code-block { background: linear-gradient(135deg, #f5ebe0, #ede0d0); border: 1px solid #D4A574; border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; font-size: 1rem; line-height: 2; color: #5a3e28; font-family: "Source Han Serif SC", "Noto Serif SC", "SimSun", "STSong", serif; text-align: center; }
+        .example-box { background: #fff; border: 1px dashed #D4A574; border-radius: 8px; padding: 1rem 1.2rem; margin: 1rem 0; }
+        .example-title { color: #8B4513; font-weight: 700; margin-bottom: 0.8rem; font-size: 1.05rem; }
+        .key-points { list-style: none; padding-left: 0; }
+        .key-points li { padding: 0.5rem 0 0.5rem 1.5rem; position: relative; border-bottom: 1px dashed #e8e0d8; }
+        .key-points li:last-child { border-bottom: none; }
+        .key-points li::before { content: "●"; position: absolute; left: 0; color: #8B4513; }
+        .numbered-list { counter-reset: item; list-style: none; padding-left: 0; }
+        .numbered-list li { counter-increment: item; padding: 0.5rem 0 0.5rem 2rem; position: relative; }
+        .numbered-list li::before { content: counter(item); position: absolute; left: 0; width: 1.5rem; height: 1.5rem; background: #8B4513; color: #FAF8F5; border-radius: 50%; text-align: center; line-height: 1.5rem; font-size: 0.85rem; font-weight: 600; }
+        .quote-box { background: linear-gradient(135deg, #8B4513, #a0522d); color: #FAF8F5; padding: 1.2rem 1.5rem; border-radius: 8px; margin: 1.2rem 0; text-align: center; font-size: 1.1rem; font-weight: 500; line-height: 1.8; }
+        .back-link { display: inline-block; background: #8B4513; color: #FAF8F5; padding: 0.8rem 1.5rem; border-radius: 8px; text-decoration: none; margin-top: 1.5rem; font-weight: 600; transition: background 0.2s; }
+        .back-link:hover { background: #D4A574; text-decoration: none; }
+        .section-divider { border: none; height: 1px; background: linear-gradient(to right, transparent, #D4A574, transparent); margin: 2rem 0; }
+        .overview-card { background: linear-gradient(135deg, #fff8f0, #f5ebe0); border: 2px solid #D4A574; border-radius: 12px; padding: 1.5rem; margin-bottom: 2rem; }
+        .overview-card h2 { margin-top: 0; margin-bottom: 1rem; color: #8B4513; }
+        .subtitle { color: #D4A574; font-size: 0.95rem; margin-bottom: 1rem; }
+        .summary-box { background: linear-gradient(135deg, #f5ebe0, #ede0d0); border-radius: 10px; padding: 1.5rem; margin: 1.5rem 0; }
+        .summary-box h3 { border-left: none; padding-left: 0; margin-top: 0; text-align: center; }
+        .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+        .tag { background: #f0e8de; color: #8B4513; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.85rem; }
+        @media (max-width: 768px) { .content-section { padding: 1.2rem 1rem; } .content-section h2 { font-size: 1.25rem; } .content-section h3 { font-size: 1.1rem; } blockquote { padding: 0.8rem 1rem; } .code-block { padding: 1rem; font-size: 0.95rem; } }
+        @media (max-width: 480px) { .content-section { padding: 1rem 0.8rem; } .table-wrapper { font-size: 0.85rem; } }
+    </style>
+</head>
+<body>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html" class="active">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="chapters.html">各编精要</a>
+            <span>&gt;</span>
+            第六编：修炼与养生
+        </div>
+
+        <h1 class="page-title">第六编：修炼与养生</h1>
+        <p class="page-subtitle">《呼吸之间》全书的养生实践篇</p>
+
+        <div class="overview-card">
+            <h2>本编概述</h2>
+            <p>第六编是全书的<strong>养生实践篇</strong>，系统讲解了气功与养生的关系、练功修持的方法、无为还虚的境界，以及正身的二十四要秘诀。核心观点是：<strong>养生就是养精气神，通过正身、调息、修心，达到身心健康、益寿延年的目的</strong>。本编内容极为实用，是日常修炼的重要指南。</p>
+        </div>
+<div class="content-section">
+<h2>一、气功与养生</h2>
+<h3>【理论】</h3>
+<p><strong>核心观点</strong>：气功是祖国传统文化的瑰宝，养生就是养精气神，通过修炼达到祛病健身的目的。</p>
+<p><strong>气功名称的由来</strong>：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>时间</th>
+<th>人物</th>
+<th>说明</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>东晋</td>
+<td>许逊</td>
+<td>首次使用"气功"一词，指武术内气</td>
+</tr>
+<tr>
+<td>1953年</td>
+<td>刘贵珍</td>
+<td>在唐山气功疗养所正式命名，沿用至今</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>政府对气功的政策</strong>：</p>
+<ul class="key-points">
+<li>肯定气功是祖国传统文化的瑰宝</li>
+<li>与"法轮功"根本是两回事</li>
+<li>"取其精华，去其糟粕，加强管理"</li>
+<li>医疗气功归卫生部管理</li>
+<li>健身气功归国家体育总局管理</li>
+</ul>
+<p><strong>四种治病手段</strong>（《黄帝内经》）：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>顺序</th>
+<th>手段</th>
+<th>说明</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>第一</td>
+<td>导引布气</td>
+<td>首选治病方法</td>
+</tr>
+<tr>
+<td>第二</td>
+<td>针熨</td>
+<td>针灸，需运气下针</td>
+</tr>
+<tr>
+<td>第三</td>
+<td>按矫</td>
+<td>手按、脚踩</td>
+</tr>
+<tr>
+<td>第四</td>
+<td>药饵</td>
+<td>膏丹丸散，最后手段</td>
+</tr>
+</tbody>
+</table></div>
+<h3>【三种气的修炼方法】</h3>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>气的类型</th>
+<th>别名</th>
+<th>特点</th>
+<th>修炼方法</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>卫气</td>
+<td>浮阳气、皮毛气、意念气</td>
+<td>走皮毛，可意领</td>
+<td><strong>可练</strong></td>
+</tr>
+<tr>
+<td>营气</td>
+<td>经气、荣气</td>
+<td>走经络血管，润泽脏腑</td>
+<td><strong>只能调</strong></td>
+</tr>
+<tr>
+<td>真炁</td>
+<td>元气、先天一炁</td>
+<td>宇宙本体动能</td>
+<td><strong>只能养</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>卫气的特点</strong>：</p>
+<ul class="key-points">
+<li>人体周围有一层卫气保护人体</li>
+<li>经过训练可以看到，有六十多种颜色</li>
+<li>也叫"人体辉光"、"奥拉气"</li>
+<li>可用杰里安照相机拍摄</li>
+</ul>
+<p><strong>卫气的颜色与状态</strong>：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>状态</th>
+<th>气色</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>有病</td>
+<td>灰色、灰黑色</td>
+</tr>
+<tr>
+<td>恋爱</td>
+<td>粉红色</td>
+</tr>
+<tr>
+<td>静养</td>
+<td>淡绿色</td>
+</tr>
+<tr>
+<td>大怒</td>
+<td>冒火</td>
+</tr>
+</tbody>
+</table></div>
+<div class="example-box">
+<div class="example-title">【举例说明】</div>
+</div>
+<h4>例子1：美国研究中国气功</h4>
+<blockquote>
+<p>"现在美国已设立一百多所（包括大学在内）专门研究机构，专门研究中国的中医药、针灸、气功。美国政府拿钱培训医院护士，现在有75%的护士都会用外气为病人调理。他们不叫'外气'，而是叫'替代疗法'、'自然疗法'。"</p>
+</blockquote>
+<h4>例子2：国际针灸大会</h4>
+<blockquote>
+<p>"1984年联合国招标成立国际气功学院，中国未中标，日本人却中标了。1985年在日本召开全世界针灸协会大会，选的理事长不是中国人，而是日本人。"</p>
+</blockquote>
+<p><strong>原因</strong>：中国针灸师只知找穴位留针，不懂运气，针力不能渗透。</p>
+<h4>例子3：中医的合法化历程</h4>
+<blockquote>
+<p>"刚解放时，中医是不许看病的，看病是非法的，不让注册登记，连北京四大名医之一的施今墨也是'地下'看病。直到1956年毛泽东主席讲了'中医是中国文化的宝藏，要认真加以发掘'，中医才开始合法起来。"</p>
+</blockquote>
+</div>
+<hr class="section-divider">
+<div class="content-section">
+<h2>二、练功与修持</h2>
+<h3>【理论】</h3>
+<p><strong>核心观点</strong>：练功的关键是"退六根"，使后天功能退化，先天功能显现。</p>
+<p><strong>六根与修炼</strong>：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>六根</th>
+<th>功能</th>
+<th>修炼要求</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>眼</td>
+<td>视</td>
+<td>视而不见</td>
+</tr>
+<tr>
+<td>耳</td>
+<td>听</td>
+<td>听而不闻</td>
+</tr>
+<tr>
+<td>鼻</td>
+<td>嗅</td>
+<td>不分辨</td>
+</tr>
+<tr>
+<td>舌</td>
+<td>味</td>
+<td>不分辨</td>
+</tr>
+<tr>
+<td>身</td>
+<td>触</td>
+<td>不执着</td>
+</tr>
+<tr>
+<td>意</td>
+<td>念</td>
+<td>不妄想</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>修炼原理</strong>：</p>
+<div class="code-block">
+退六根 → 识神退位 → 元神就位 → 先天功能显现<br>
+</div>
+<p><strong>《道德经》对"道"的描述</strong>：</p>
+<blockquote>
+<p>"视之不见，名曰夷；听之不闻，名曰希；搏之不得，名曰微。"</p>
+</blockquote>
+<p><strong>两次否定</strong>：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>层次</th>
+<th>否定内容</th>
+<th>结果</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>第一次</td>
+<td>六根清净</td>
+<td>恢复五眼六通</td>
+</tr>
+<tr>
+<td>第二次</td>
+<td>五眼六通</td>
+<td>进入"般若"（大智慧）</td>
+</tr>
+</tbody>
+</table></div>
+<div class="example-box">
+<div class="example-title">【举例说明】</div>
+<div class="example-title">【举例说明】</div>
+</div>
+<h4>例子1：陆锦川的无为讲课</h4>
+<blockquote>
+<p>"1991年，有一个欧洲的'气功学院'让我介绍一位高级气功师去讲学。我介绍了一位很有学问的气功师叫陆锦川。我介绍之后，请他开始讲课，大家都洗耳恭听。可他瞪眼看了十几分钟没出一声，我急得满头大汗，可他还是不出声。我让他讲，他说：'讲什么，我讲完了。'人家用的是'无为'的，已经在发动了，而我们搞不清楚。"</p>
+</blockquote>
+<p><strong>说明</strong>：高级功法是无为的，一说就是"有为"了。"大道无言，开口便错。"</p>
+<h4>例子2：《金刚经》的核心</h4>
+<blockquote>
+<p>"一部《金刚经》它的核心只是八个字：'因无所住，而生其心'。读金刚经是先让你傻读，不去分辨意思。只傻读，脑子好像一片空白。一分辨就'有为'了。要的就是脑子好像一片空白，读完了一合书，满脑子空澈，元神出来了，就有功能了。"</p>
+</blockquote>
+<h4>例子3：释迦牟尼的说法</h4>
+<blockquote>
+<p>"释迦牟尼19岁出家，30岁得道，出家讲经四十九年后，对弟子们说：'我什么都没给你们说。'他的意思是让弟子们把他的话都忘了，方可进入另外一个时空界。"</p>
+</blockquote>
+</div>
+<hr class="section-divider">
+<div class="content-section">
+<h2>三、太极拳与内丹</h2>
+<h3>【理论】</h3>
+<p><strong>核心观点</strong>：太极拳是内丹的外架，通过圆弧运动锻炼内气。</p>
+<p><strong>太极拳的核心要领</strong>：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>要领</th>
+<th>说明</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>圆弧运动</td>
+<td>任何部位不能"出尖"，一出尖气就断了</td>
+</tr>
+<tr>
+<td>三十六个球</td>
+<td>腋窝、腿裆、脚缝都要夹个球</td>
+</tr>
+<tr>
+<td>腋半虚、臂半圆</td>
+<td>不压迫胸腔，呼吸顺畅</td>
+</tr>
+<tr>
+<td>撑中有抱，抱中有撑</td>
+<td>七分抱三分撑</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>力与劲的区别</strong>：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>对比</th>
+<th>力</th>
+<th>劲</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>下丹田（气海）</td>
+<td>腰肌（尾闾窍）</td>
+</tr>
+<tr>
+<td>路线</td>
+<td>直线</td>
+<td>螺旋</td>
+</tr>
+<tr>
+<td>特点</td>
+<td>发出去就没有了</td>
+<td>整体的力</td>
+</tr>
+<tr>
+<td>效果</td>
+<td>按摩久了会累</td>
+<td>不会累</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>六合</strong>：</p>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>类型</th>
+<th>内容</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>外三合</td>
+<td>肩与胯合、肘与膝合、手与脚合</td>
+</tr>
+<tr>
+<td>内三合</td>
+<td>形与意合、意与气合、气与神合</td>
+</tr>
+</tbody>
+</table></div>
+<div class="example-box">
+<div class="example-title">【举例说明】</div>
+<div class="example-title">【举例说明】</div>
+</div>
+<h4>例子：抱球健身</h4>
+<blockquote>
+<p>"一些老人在家没事，两手抱空球玩也可以健身，也可以练圆弧运动。"</p>
+</blockquote>
+</div>
+<hr class="section-divider">
+<div class="content-section">
+<h2>四、开窍方法详解</h2>
+<h3>【理论】</h3>
+<p><strong>核心观点</strong>：开窍的关键是"松"与"撑"的对立统一，周围绷紧中间松。</p>
+<h3>【各窍开法】</h3>
+<h4>1. 开下丹田（气窍）</h4>
+<p><strong>方法</strong>：</p>
+<ul class="key-points">
+<li>肚皮周围略绷紧</li>
+<li>腰背形成弓背，与脚成弓弦</li>
+<li>意想轻轻拉直</li>
+<li>形成生理上的拱桥</li>
+</ul>
+<p><strong>走路时</strong>：</p>
+<ul class="key-points">
+<li>低着头走路 → 肚皮松 → 窍关闭 → 脚发沉</li>
+<li>腰背成弓 → 丹田开 → 越走越轻松</li>
+</ul>
+<p><strong>睡觉时</strong>：</p>
+<ul class="key-points">
+<li>平躺时腰部空 → 形成弓</li>
+<li>可在腰眼处放两个小球</li>
+<li>在风池穴也可放小球</li>
+<li>不要用软枕头</li>
+</ul>
+<h4>2. 开中丹田</h4>
+<p><strong>方法</strong>：</p>
+<ul class="key-points">
+<li>两肘放床上，两手抱球</li>
+<li>意想夹脊窍慢慢拉开</li>
+<li>形成十字架</li>
+</ul>
+<h4>3. 开意窍</h4>
+<p><strong>方法</strong>：</p>
+<ul class="key-points">
+<li>鼻拉直，眼拉横</li>
+<li>形成面部十字架</li>
+</ul>
+<h4>4. 开神窍（玉枕窍）</h4>
+<p><strong>方法</strong>：</p>
+<ul class="key-points">
+<li>躺在硬枕头上</li>
+<li>收颌藏喉</li>
+</ul>
+<h4>5. 开尾闾窍（劲窍）</h4>
+<p><strong>方法</strong>：</p>
+<ul class="key-points">
+<li>敛臂挽胯</li>
+<li>不要撅臀部</li>
+<li>臀部收敛包着</li>
+<li>用意挽胯</li>
+</ul>
+<p><strong>注意</strong>：</p>
+<ul class="key-points">
+<li>不要提肛引气导引周天</li>
+<li>否则上焦上火、牙痛眼发炎</li>
+</ul>
+<h3>【四个关键】</h3>
+<div class="code-block">
+身正、颈直、肱圆、足平吸<br>
+</div>
+<h3>【降血压方法】</h3>
+<blockquote>
+<p>"如果血压高，就想脚心（窍）空，排病气，同时，用嘴哈气。一般低压90，高压150，只要做十分钟，血压就降下来了；高压200的人，需做二十分钟；高压200以上的人，需做半小时，但不要超过半小时。"</p>
+</blockquote>
+<h3>【失眠的治疗方法】</h3>
+<ul class="key-points">
+<li>白天练转头颈（向右转，超过100次）</li>
+<li>临睡想脚心冒病气，口中哈气</li>
+<li>再睡不着，想脚心一开一合</li>
+<li>温水洗脚，散步</li>
+</ul>
+<p><strong>最重要的一点</strong>：<strong>鼻拉脐</strong>——从鼻子尖与肚脐拉成垂直线。</p>
+</div>
+<hr class="section-divider">
+<div class="content-section">
+<h2>五、无为还虚（练功的最高境界）</h2>
+<h3>【理论】</h3>
+<p><strong>核心观点</strong>：无为还虚是练功的最高境界，必须打开空窍、虚窍、灵窍三者。</p>
+<h3>【三窍详解】</h3>
+<h4>1. 空窍（泥丸宫）</h4>
+<p><strong>境界</strong>：</p>
+<ul class="key-points">
+<li>不是混混沌沌、一无所知（那是顽空）</li>
+<li>什么也没想，又什么都清清楚楚</li>
+<li>"心无所著"</li>
+<li>"心如明镜，性似太空"</li>
+<li>我即是宇宙，包容万物</li>
+</ul>
+<p><strong>条件</strong>：</p>
+<ul class="key-points">
+<li>八脉气通</li>
+<li>九窍开</li>
+<li>神气与意气统一混化</li>
+<li>息灭尽</li>
+<li>明心见性</li>
+</ul>
+<h4>2. 灵窍（顶窍、阳窍）</h4>
+<p><strong>位置</strong>：头顶，中脉第一个窍</p>
+<p><strong>功能</strong>：出神的地方，又叫天门</p>
+<p><strong>条件</strong>：</p>
+<ul class="key-points">
+<li>气（卫气）与劲统一于真元之炁</li>
+<li>真炁运化平衡</li>
+<li>有感无觉自然活力</li>
+<li>"寂然不动，感而遂通"</li>
+</ul>
+<p><strong>真炁的特点</strong>：</p>
+<ul class="key-points">
+<li>无象的</li>
+<li>只有在性空、体虚的情况下才能感到</li>
+<li>稍微一着意，真炁即消失</li>
+</ul>
+<h4>3. 虚窍（阴窍）</h4>
+<p><strong>位置</strong>：肛门前口</p>
+<p><strong>开法</strong>：形松势展</p>
+<p><strong>条件</strong>：</p>
+<ul class="key-points">
+<li>形窍、势窍同时打开</li>
+<li>撑肩、包背、开胸</li>
+<li>形正而松，势圆而展</li>
+<li>松展统一</li>
+</ul>
+<h3>【三步功法】</h3>
+<div class="code-block">
+第一步：神与空合（玉枕气与泥丸气合）<br>
+第二步：空与虚合（泥丸气与阴跷气合）<br>
+第三步：虚与灵合（阴跷气与顶窍气合）<br>
+</div>
+<h3>【九窍三阶段】</h3>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>阶段</th>
+<th>内容</th>
+<th>窍位</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>初级</td>
+<td>开三丹窍</td>
+<td>形（中丹）、力（下丹）、意（上丹）</td>
+</tr>
+<tr>
+<td>中级</td>
+<td>通三关</td>
+<td>神（玉枕）、劲（命门）、势（夹脊）</td>
+</tr>
+<tr>
+<td>高级</td>
+<td>展通中脉</td>
+<td>空（泥丸）、灵（头顶）、虚（阴窍）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<hr class="section-divider">
+<div class="content-section">
+<h2>六、正身的二十四要秘诀</h2>
+<h3>【头部要领（1-9）】</h3>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>序号</th>
+<th>要领</th>
+<th>说明</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>头要轻顶</td>
+<td>百会上领，神气贯顶</td>
+</tr>
+<tr>
+<td>2</td>
+<td>颈要顶直而松</td>
+<td>筋骨拉直，肌肉放松</td>
+</tr>
+<tr>
+<td>3</td>
+<td>收颌藏喉</td>
+<td>下巴内收，压住喉结</td>
+</tr>
+<tr>
+<td>4</td>
+<td>眼帘要松</td>
+<td>垂帘，不完全闭眼</td>
+</tr>
+<tr>
+<td>5</td>
+<td>含神正视</td>
+<td>定睛凝神，内视敛神</td>
+</tr>
+<tr>
+<td>6</td>
+<td>闭口要轻</td>
+<td>闭而未全闭</td>
+</tr>
+<tr>
+<td>7</td>
+<td>舌卷而抵</td>
+<td>搭鹊桥，接通任督</td>
+</tr>
+<tr>
+<td>8</td>
+<td>牙齿微着</td>
+<td>似着非着，微微颤动</td>
+</tr>
+<tr>
+<td>9</td>
+<td>松腰竖脊</td>
+<td>以头顶上领，尾闾下松</td>
+</tr>
+</tbody>
+</table></div>
+<h3>【躯干要领（10-14）】</h3>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>序号</th>
+<th>要领</th>
+<th>说明</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>合肩开腋</td>
+<td>两肩微向前合，包背</td>
+</tr>
+<tr>
+<td>11</td>
+<td>舒胸松腹</td>
+<td>胸舒平，腹放松</td>
+</tr>
+<tr>
+<td>12</td>
+<td>掖胯敛臀</td>
+<td>髋关节掖住，臀部收敛</td>
+</tr>
+<tr>
+<td>13</td>
+<td>裆开要圆</td>
+<td>合膝，两腿成弓形</td>
+</tr>
+<tr>
+<td>14</td>
+<td>曲膝要挺</td>
+<td>曲中有直，意要挺</td>
+</tr>
+</tbody>
+</table></div>
+<h3>【下肢要领（15-16）】</h3>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>序号</th>
+<th>要领</th>
+<th>说明</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>15</td>
+<td>脚腕要提</td>
+<td>有上提的意识</td>
+</tr>
+<tr>
+<td>16</td>
+<td>脚要平吸</td>
+<td>脚心有吸力感，如吸盘</td>
+</tr>
+</tbody>
+</table></div>
+<h3>【上肢要领（17-24）】</h3>
+<div class="table-wrapper"><table>
+<thead><tr>
+<th>序号</th>
+<th>要领</th>
+<th>说明</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>17</td>
+<td>拔背要圆</td>
+<td>脊背左右拔开</td>
+</tr>
+<tr>
+<td>18</td>
+<td>松肩要平</td>
+<td>肩井穴与大椎穴平齐下松</td>
+</tr>
+<tr>
+<td>19</td>
+<td>坠肘要合</td>
+<td>肘尖不用力，有合力</td>
+</tr>
+<tr>
+<td>20</td>
+<td>提腕要展</td>
+<td>舒展腕关节</td>
+</tr>
+<tr>
+<td>21</td>
+<td>指根要塌</td>
+<td>掌骨指骨平顺</td>
+</tr>
+<tr>
+<td>22</td>
+<td>指尖要抠</td>
+<td>五指自然分开微扣</td>
+</tr>
+<tr>
+<td>23</td>
+<td>虎口要圆</td>
+<td>大指食指各带弧形合住</td>
+</tr>
+<tr>
+<td>24</td>
+<td>手心空含</td>
+<td>手心微空，五心相合</td>
+</tr>
+</tbody>
+</table></div>
+<h3>【身形四纲】</h3>
+<div class="code-block">
+头正、身直、脚平吸、肱圆<br>
+</div>
+</div>
+<hr class="section-divider">
+<div class="content-section">
+<h2>七、本编核心要点总结</h2>
+<h3>三种气的修炼</h3>
+<div class="code-block">
+卫气 → 可练（意到气到）<br>
+营气 → 只能调（调经顺气）<br>
+真炁 → 只能养（心静不想）<br>
+</div>
+<h3>六根退化</h3>
+<div class="code-block">
+眼视而不见，耳听而不闻<br>
+鼻舌身不分辨，意不妄想<br>
+→ 识神退位，元神就位<br>
+</div>
+<h3>开窍关键</h3>
+<div class="code-block">
+周围绷紧中间松<br>
+形松势展<br>
+鼻拉脐（最重要）<br>
+</div>
+<h3>无为还虚三窍</h3>
+<div class="code-block">
+空窍（泥丸）→ 性空<br>
+虚窍（阴窍）→ 体虚<br>
+灵窍（顶窍）→ 气灵<br>
+</div>
+<h3>正身四纲</h3>
+<div class="code-block">
+头正、身直、脚平吸、肱圆<br>
+</div>
+<h3>降血压方法</h3>
+<div class="code-block">
+想脚心空 + 嘴哈气<br>
+10-30分钟见效<br>
+</div>
+</div>
+<hr class="section-divider">
+<div class="content-section">
+<h2>八、金句摘录</h2>
+<ol class="numbered-list" style="list-style-type: none; padding-left: 0;">
+<li><strong>"有病，药力只起到三分作用，另外七分靠'养'。"</strong></li>
+<li><strong>"养就是不想事，清静，无为，不耗神，养神。"</strong></li>
+<li><strong>"大道无言，开口便错。"</strong></li>
+<li><strong>"因无所住，而生其心。"</strong> ——《金刚经》</li>
+<li><strong>"视之不见，名曰夷；听之不闻，名曰希；搏之不得，名曰微。"</strong> ——《道德经》</li>
+<li><strong>"寂然不动，感而遂通。"</strong></li>
+<li><strong>"白云朝升上，甘露洒须弥，自饮长生酒，逍遥谁得知。"</strong> ——《百字碑》</li>
+<li><strong>"以神存炁，以炁存形。"</strong> ——关尹喜</li>
+<li><strong>"心为君，神为主，气为用，精从气，意为媒。"</strong> ——张紫阳《青华秘文》</li>
+<li><strong>"腰为人身第一主宰。"</strong></li>
+<li><strong>"机在目。"</strong></li>
+<li><strong>"头顶青天心中悬，两膀轻松气自然。"</strong></li>
+</ol>
+<hr class="section-divider">
+<p>*整理说明：本文档基于《呼吸之间》第六编内容整理，保留原文核心观点和举例，以理论+举例的方式呈现，便于理解和实修参考。本编为养生实践篇，包含正身二十四要秘诀，是日常修炼的重要指南。*</p>
+        <a href="chapters.html" class="back-link">← 返回各编精要</a>
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 &copy; 2024 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

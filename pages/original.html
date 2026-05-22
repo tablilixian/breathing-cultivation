@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>原文阅读 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 内容区域样式 ===== */
+        .original-card {
+            background: linear-gradient(135deg, #f5f0ea, #ede5d8);
+            border: 1px solid #e0d5c8;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .original-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .original-card h2 {
+            margin: 0 0 0.5rem;
+            color: #8B4513;
+            font-size: 1.3rem;
+        }
+        .original-card .subtitle {
+            color: #D4A574;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+        .original-card p {
+            margin: 0 0 1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+        .original-card .btn-detail {
+            display: inline-block;
+            background: #8B4513;
+            color: #fff;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 0.5rem;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .original-card .btn-detail:hover {
+            background: #D4A574;
+        }
+
+        .note-section {
+            background: linear-gradient(135deg, #fff8f0, #f5f0ea);
+            border: 1px solid #D4A574;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .note-section h2 {
+            margin: 0 0 1rem;
+            color: #8B4513;
+        }
+        .note-section p {
+            margin: 0;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* 卡片网格布局 */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .cards-grid .original-card {
+            margin-bottom: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        .cards-grid .original-card p {
+            flex-grow: 1;
+        }
+
+        /* ===== 手机适配 ===== */
+        @media (max-width: 600px) {
+            .original-card {
+                padding: 1rem;
+            }
+            .original-card h2 {
+                font-size: 1.1rem;
+            }
+            .cards-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html">各编精要</a></li>
+                <li><a href="original.html" class="active">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主内容 -->
+    <main class="main-content">
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            原文阅读
+        </div>
+
+        <h1 class="page-title">原文阅读</h1>
+        <p style="color:#888; margin-bottom:1.5rem;">《呼吸之间》全书完整原文，逐字逐句，原汁原味呈现李谨伯老先生的修道智慧。</p>
+
+        <!-- 说明区域 -->
+        <div class="note-section">
+            <h2>📖 阅读说明</h2>
+            <p>本页面提供《呼吸之间》全书的完整原文内容，包括前言、七编正文及附录。所有内容均忠实于原著，未作删减。建议配合"各编精要"页面的整理笔记一起研读，先读精要了解框架，再读原文深入细节，效果更佳。</p>
+        </div>
+
+        <!-- 前言部分 -->
+        <div class="original-card">
+            <h2>前言部分</h2>
+            <div class="subtitle">作者自述与成书缘起</div>
+            <p>李谨伯老先生在九十岁高龄时撰写此书，前言中阐述了他一生修炼的心得体会，以及写作本书的初衷。这是理解全书精神的重要入口。</p>
+            <a href="original-0.html" class="btn-detail">▶ 阅读前言</a>
+        </div>
+
+        <!-- 卡片网格 -->
+        <div class="cards-grid">
+            <!-- 第一编 -->
+            <div class="original-card">
+                <h2>第一编：从身体入手</h2>
+                <div class="subtitle">修道入门的基础篇</div>
+                <p>从调整身体开始修道，讲解脊柱正身、九窍体系、精气神来源以及开窍方法，层层递进，是修道入门的基础篇章。</p>
+                <a href="original-1.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+
+            <!-- 第二编 -->
+            <div class="original-card">
+                <h2>第二编：体会一个"静"字</h2>
+                <div class="subtitle">修道方法论的核心篇章</div>
+                <p>修道就是修"静"，但静不是不动，而是"意静而气动"。系统讲解修道的方法、目的、如何理解和修"静"。</p>
+                <a href="original-2.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+
+            <!-- 第三编 -->
+            <div class="original-card">
+                <h2>第三编：修道的二十六个细节</h2>
+                <div class="subtitle">全书的实修操作手册</div>
+                <p>详细讲解正身四纲、七支坐、练静功六诀、生热安炉、打通中脉等核心功法，是"知道"到"做到"的关键桥梁。</p>
+                <a href="original-3.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+
+            <!-- 第四编 -->
+            <div class="original-card">
+                <h2>第四编：怎样调整呼吸</h2>
+                <div class="subtitle">全书的呼吸法门专论</div>
+                <p>系统讲解调息、吐纳、胎息等呼吸修炼方法。呼吸是修道的重要法门，通过调息可以控制自主神经，达到入静入定。</p>
+                <a href="original-4.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+
+            <!-- 第五编 -->
+            <div class="original-card">
+                <h2>第五编：修炼金丹大道</h2>
+                <div class="subtitle">全书的核心理篇章</div>
+                <p>系统讲解金丹大道的修炼理论和方法，通过炼精化气、炼气化神、炼神还虚、炼虚合道四个阶段，最终与道合真。</p>
+                <a href="original-5.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+
+            <!-- 第六编 -->
+            <div class="original-card">
+                <h2>第六编：修炼与养生</h2>
+                <div class="subtitle">全书的养生实践篇</div>
+                <p>系统讲解气功与养生的关系、练功修持的方法、无为还虚的境界，以及正身的二十四要秘诀，是日常修炼的重要指南。</p>
+                <a href="original-6.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+
+            <!-- 第七编 -->
+            <div class="original-card">
+                <h2>第七编：关于气功科学性的探究</h2>
+                <div class="subtitle">全书的科学论证篇</div>
+                <p>从现代科学、哲学、历史的角度论证气功和丹道文化的科学性，阐述气功是尖端科学，丹道文化是高科技。</p>
+                <a href="original-7.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+
+            <!-- 附录 -->
+            <div class="original-card">
+                <h2>附录</h2>
+                <div class="subtitle">全书内容最丰富的部分</div>
+                <p>包含五篇重要文献：物理学步入禅境、怎样修炼金丹大道、怎样研读《伍柳仙宗》、怎样修炼中脉十法、六字大明咒真言解，提供完整的实修操作手册。</p>
+                <a href="original-8.html" class="btn-detail">▶ 阅读原文</a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>《呼吸之间》修炼指南 &copy; 2024 | 内容整理自李谨伯著《呼吸之间》</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

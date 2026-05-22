@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1周金丹体验 - 呼吸之间·修炼指南</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 面包屑导航 ===== */
+        .breadcrumb {
+            padding: 0.5rem 0;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        .breadcrumb a {
+            color: #8B4513;
+        }
+        .breadcrumb a:hover {
+            color: #D4A574;
+        }
+        .breadcrumb span {
+            margin: 0 0.4rem;
+            color: #ccc;
+        }
+
+        /* ===== 时间段标题 ===== */
+        .time-slot {
+            margin-bottom: 2rem;
+        }
+        .time-slot-header {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e8e0d8;
+        }
+        .time-badge {
+            display: inline-block;
+            background-color: #8B4513;
+            color: #FAF8F5;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .time-slot-title {
+            font-size: 1.2rem;
+            color: #8B4513;
+            margin: 0;
+        }
+
+        /* ===== 天标题 ===== */
+        .day-header {
+            text-align: center;
+            padding: 1.2rem;
+            margin: 2rem 0 1.5rem;
+            border-radius: 8px;
+            font-size: 1.4rem;
+            color: #fff;
+        }
+        .day-header.day1 {
+            background: linear-gradient(135deg, #8B4513, #D4A574);
+        }
+        .day-header.day2 {
+            background: linear-gradient(135deg, #a0522d, #cd853f);
+        }
+        .day-header.day3 {
+            background: linear-gradient(135deg, #6b4423, #a0522d);
+        }
+        .day-header.day4 {
+            background: linear-gradient(135deg, #5d3a1a, #8B4513);
+        }
+        .day-header.day5 {
+            background: linear-gradient(135deg, #4a3728, #6b4423);
+        }
+        .day-header.day6 {
+            background: linear-gradient(135deg, #8B4513, #b8860b);
+        }
+        .day-header.day7 {
+            background: linear-gradient(135deg, #2c1810, #5d3a1a);
+        }
+        .day-header p {
+            color: rgba(255,255,255,0.85);
+            font-size: 0.95rem;
+            margin: 0.3rem 0 0;
+        }
+
+        /* ===== 子功法卡片 ===== */
+        .method-card {
+            background-color: #fff;
+            border: 1px solid #e0d5c8;
+            border-radius: 8px;
+            padding: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        .method-card h4 {
+            color: #8B4513;
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+        }
+        .method-card .duration {
+            display: inline-block;
+            background-color: #f5f0ea;
+            color: #8B4513;
+            padding: 0.15rem 0.5rem;
+            border-radius: 3px;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* ===== 周总览表格 ===== */
+        .week-overview {
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+        }
+        .week-overview table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .week-overview th {
+            background-color: #8B4513;
+            color: #FAF8F5;
+            padding: 0.8rem 0.5rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        .week-overview td {
+            padding: 0.8rem 0.5rem;
+            text-align: center;
+            border-bottom: 1px solid #e8e0d8;
+            font-size: 0.9rem;
+        }
+        .week-overview tr:nth-child(even) {
+            background-color: #faf5ef;
+        }
+        .week-overview tr:hover {
+            background-color: #f0e8de;
+        }
+        .week-overview .day-num {
+            font-weight: 600;
+            color: #8B4513;
+        }
+
+        /* ===== 进度指示器 ===== */
+        .progress-bar {
+            display: flex;
+            justify-content: space-between;
+            margin: 2rem 0;
+            padding: 1rem;
+            background-color: #f5f0ea;
+            border-radius: 8px;
+        }
+        .progress-step {
+            text-align: center;
+            flex: 1;
+            position: relative;
+        }
+        .progress-step::after {
+            content: "";
+            position: absolute;
+            top: 15px;
+            right: -50%;
+            width: 100%;
+            height: 2px;
+            background-color: #d4c4b0;
+        }
+        .progress-step:last-child::after {
+            display: none;
+        }
+        .progress-dot {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #d4c4b0;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .progress-step.active .progress-dot {
+            background-color: #8B4513;
+        }
+        .progress-step.completed .progress-dot {
+            background-color: #5d3a1a;
+        }
+        .progress-label {
+            font-size: 0.75rem;
+            color: #666;
+        }
+
+        /* ===== 返回链接 ===== */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+            padding: 0.6rem 1.2rem;
+            background-color: #8B4513;
+            color: #FAF8F5;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background-color 0.2s;
+        }
+        .back-link:hover {
+            background-color: #a0522d;
+            text-decoration: none;
+        }
+
+        /* ===== 总结卡片 ===== */
+        .summary-card {
+            background: linear-gradient(135deg, #f5f0ea, #faf5ef);
+            border: 2px solid #D4A574;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        .summary-card h3 {
+            color: #8B4513;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        /* ===== 移动端适配 ===== */
+        @media (max-width: 768px) {
+            .week-overview {
+                overflow-x: auto;
+            }
+            .week-overview table {
+                min-width: 600px;
+            }
+            .progress-bar {
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+            .progress-step {
+                flex: 0 0 calc(25% - 0.5rem);
+            }
+            .progress-step::after {
+                display: none;
+            }
+        }
+        @media (max-width: 480px) {
+            .time-slot-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.3rem;
+            }
+            .day-header {
+                font-size: 1.2rem;
+                padding: 1rem;
+            }
+            .progress-step {
+                flex: 0 0 calc(33.33% - 0.5rem);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航栏 -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <header class="nav-header">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">呼吸之间·修炼指南</a>
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="roadmap.html">修炼进阶路线</a></li>
+                <li><a href="methods.html">功法大全</a></li>
+                <li><a href="manual.html">修炼手册</a></li>
+                <li><a href="experience.html">金丹体验</a></li>
+                <li><a href="chapters.html">各编精要</a></li>
+                <li><a href="original.html">原文阅读</a></li>
+                <li><a href="gallery.html">图片库</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="main-content">
+
+        <!-- 面包屑导航 -->
+        <div class="breadcrumb">
+            <a href="../index.html">首页</a>
+            <span>&gt;</span>
+            <a href="experience.html">金丹修炼体验</a>
+            <span>&gt;</span>
+            1周体验版
+        </div>
+
+        <!-- 页面标题 -->
+        <h1>一周金丹修炼体验指南</h1>
+        <p>基于《呼吸之间》——李谨伯 著。这是一个系统性的7天渐进式修炼课程，适合假期或闭关周进行。每天在前一天的基础上深入，循序渐进地体验金丹大道的完整次第。</p>
+
+        <!-- 安全提醒 -->
+        <div class="caution-box">
+            <strong>重要提醒（修炼前必读）</strong>
+            <ol>
+                <li><strong>金丹大道需师承口授</strong>，本书公开的方法仅为入门体验，深入修炼务必寻求明师指导</li>
+                <li><strong>活子时必须无欲兴阳</strong>——有念是浊，无念是清，有念不能采</li>
+                <li><strong>不可盲目采药</strong>——过早采药轻者炼成幻丹，重者头晕目眩，甚至引发"喷顶"</li>
+                <li><strong>收功后30~60分钟内不能上卫生间</strong>，少说话，怕风</li>
+                <li><strong>打雷下大雨时不练功</strong></li>
+                <li><strong>修炼期间清心寡欲</strong>，戒酒色财气</li>
+                <li><strong>天热时膝盖一定要盖一层布</strong></li>
+                <li><strong>女子例假期间停止修炼</strong></li>
+            </ol>
+        </div>
+
+        <!-- 一周修炼总览 -->
+        <h2 class="section-title">一周修炼总览</h2>
+        <div class="week-overview">
+            <table>
+                <thead>
+                    <tr>
+                        <th>日期</th>
+                        <th>主题</th>
+                        <th>核心内容</th>
+                        <th>每日时长</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="day-num">Day 1<br><small>周一</small></td>
+                        <td>筑基入门日</td>
+                        <td>正身法、七支坐法、意守下丹田基础</td>
+                        <td>2-3小时</td>
+                    </tr>
+                    <tr>
+                        <td class="day-num">Day 2<br><small>周二</small></td>
+                        <td>呼吸调息日</td>
+                        <td>延长呼气法、腹式深呼吸、胎息入门</td>
+                        <td>2-3小时</td>
+                    </tr>
+                    <tr>
+                        <td class="day-num">Day 3<br><small>周三</small></td>
+                        <td>入静深化日</td>
+                        <td>深度意守、返听法、返观法</td>
+                        <td>2.5-3.5小时</td>
+                    </tr>
+                    <tr>
+                        <td class="day-num">Day 4<br><small>周四</small></td>
+                        <td>预备整合日</td>
+                        <td>完整预备功、七支坐法长坐</td>
+                        <td>3-4小时</td>
+                    </tr>
+                    <tr>
+                        <td class="day-num">Day 5<br><small>周五</small></td>
+                        <td>降阴调药日</td>
+                        <td>降阴符练习、调药等待体验</td>
+                        <td>2.5-3小时</td>
+                    </tr>
+                    <tr>
+                        <td class="day-num">Day 6<br><small>周六</small></td>
+                        <td>核心体验日</td>
+                        <td>炼精化炁全流程体验</td>
+                        <td>4-5小时</td>
+                    </tr>
+                    <tr>
+                        <td class="day-num">Day 7<br><small>周日</small></td>
+                        <td>周天巩固日</td>
+                        <td>丹道周天、中脉体验、炼神还虚</td>
+                        <td>3-4小时</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 进度指示器 -->
+        <div class="progress-bar">
+            <div class="progress-step active">
+                <div class="progress-dot">1</div>
+                <div class="progress-label">筑基</div>
+            </div>
+            <div class="progress-step">
+                <div class="progress-dot">2</div>
+                <div class="progress-label">调息</div>
+            </div>
+            <div class="progress-step">
+                <div class="progress-dot">3</div>
+                <div class="progress-label">入静</div>
+            </div>
+            <div class="progress-step">
+                <div class="progress-dot">4</div>
+                <div class="progress-label">整合</div>
+            </div>
+            <div class="progress-step">
+                <div class="progress-dot">5</div>
+                <div class="progress-label">调药</div>
+            </div>
+            <div class="progress-step">
+                <div class="progress-dot">6</div>
+                <div class="progress-label">炼丹</div>
+            </div>
+            <div class="progress-step">
+                <div class="progress-dot">7</div>
+                <div class="progress-label">周天</div>
+            </div>
+        </div>
+
+        <!-- ==================== Day 1 ==================== -->
+        <div class="day-header day1">
+            Day 1（周一）：筑基入门日
+            <p>学习基础——正身、调息、基本冥想</p>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">06:00</span>
+                <h3 class="time-slot-title">晨功三式（30分钟）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>一、叩齿卷舌法（5分钟）</h4>
+                <span class="duration">5分钟</span>
+                <p><strong>目的</strong>：健肾固齿，关住肾气不外漏，帮助思想集中</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>早晨醒来，牙齿轻轻叩住</li>
+                    <li>舌头卷住（卷舌塞喉），舌抵上腭搭鹊桥</li>
+                    <li>轻轻叩齿36次</li>
+                    <li>卷舌产生口水后自然吞咽（"长生酒"）</li>
+                    <li><strong>小便时一定要咬紧牙关</strong>（防止肾气外漏）</li>
+                </ol>
+            </div>
+
+            <div class="method-card">
+                <h4>二、正身法（全天保持）</h4>
+                <span class="duration">5分钟学习 + 全天保持</span>
+                <p><strong>目的</strong>：使脊柱正直，全身气脉通畅</p>
+                <p><strong>关键口诀</strong>：腰始终拔直 + 收下巴 + 头轻顶 + 鼻拉脐</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>放松身体，挺腰，直背，正脊柱</li>
+                    <li>鼻子微微回收，收下巴藏喉</li>
+                    <li>使鼻子与肚脐在同一条垂直线上</li>
+                    <li>走路时同样挺腰拔背，鼻子微微回收</li>
+                    <li><strong>一天到晚保持这个状态</strong></li>
+                </ol>
+            </div>
+
+            <div class="method-card">
+                <h4>三、散步功法（20分钟）</h4>
+                <span class="duration">20分钟</span>
+                <p><strong>目的</strong>：温暖脚心，保持腿脚气血通畅</p>
+                <p><strong>方法</strong>：腰要直，身体挺直，挺腰拔背，鼻子微微回收。脚好像吸盘似的着地（脚平吸法）。</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">09:00</span>
+                <h3 class="time-slot-title">上午修炼：七支坐法学习（1.5小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>七支坐法入门</h4>
+                <span class="duration">每次30分钟，早晚各一次</span>
+                <p><strong>姿势要领</strong>（逐项调整）：</p>
+                <ol>
+                    <li><strong>盘腿</strong>：散盘即可（初学者不必勉强双盘）</li>
+                    <li><strong>头上顶</strong>：想象头顶一本书，不使书掉下</li>
+                    <li><strong>眼垂帘</strong>：眼皮放松下垂，不要完全闭合</li>
+                    <li><strong>鼻下垂</strong>：鼻准要下垂</li>
+                    <li><strong>口微张</strong>：嘴巴自然微微张开</li>
+                    <li><strong>收颌压喉</strong>：下巴要收，用下巴轻轻压住喉头</li>
+                    <li><strong>开心法</strong>：两肩伸开、扩胸、包背</li>
+                    <li><strong>挺腰拔腰</strong>：腰要挺直</li>
+                    <li><strong>小腹内收</strong>：小腹要微微内收</li>
+                    <li><strong>三阴前提</strong>：三阴要向前提起</li>
+                    <li><strong>脚平吸</strong>：脚心有一点平吸的感觉</li>
+                    <li><strong>虚腋</strong>：两手臂似有向外微微张开的感觉</li>
+                    <li><strong>手结印</strong>：两手结印，手心向上一翻</li>
+                </ol>
+                <p><strong>重心调整（关键）</strong>：先挺直腰往前伏一下，然后上半身起来，重心落在中间压在会阴穴上（不是臀尖上）。</p>
+            </div>
+
+            <div class="method-card">
+                <h4>意守下丹田基础</h4>
+                <span class="duration">30分钟</span>
+                <p><strong>目的</strong>：把意念集中在下丹田，训练入静状态</p>
+                <p><strong>下丹田位置</strong>：脐内三寸（四横指处）为中点，以此为中点划一直径三寸的圆。</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>按七支坐法坐好，叩齿36次，卷舌搭鹊桥</li>
+                    <li>自然呼吸，不要刻意控制</li>
+                    <li>意念轻轻放在下丹田，<strong>似守非守，若有若无</strong></li>
+                    <li>脑中杂念来了不要管它，来了就走，不追不拒</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">20:00</span>
+                <h3 class="time-slot-title">晚间修炼 + 睡前准备（1小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>晚间打坐</h4>
+                <span class="duration">30分钟</span>
+                <p>复习七支坐法，意守下丹田，巩固白天所学。</p>
+            </div>
+
+            <div class="method-card">
+                <h4>睡前准备</h4>
+                <ol>
+                    <li><strong>热水洗脚</strong>：水要达到膝下，洗到头部出汗才算起作用</li>
+                    <li><strong>硬枕头</strong>：用瓷的、瓦的、荞麦壳枕头</li>
+                    <li><strong>头凉脚热</strong>：头部保持凉爽，脚部保持温暖</li>
+                    <li><strong>狮子王卧法</strong>：右侧卧，舌抵上腭，自然呼吸</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ==================== Day 2 ==================== -->
+        <div class="day-header day2">
+            Day 2（周二）：呼吸调息日
+            <p>专注呼吸法门——延长呼气、腹式呼吸、胎息入门</p>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">06:00</span>
+                <h3 class="time-slot-title">晨功（30分钟）</h3>
+            </div>
+            <div class="method-card">
+                <p>同Day 1：叩齿卷舌法 + 正身法 + 散步功法</p>
+                <p><strong>注意</strong>：全天保持正身法（腰直、收下巴、头轻顶、鼻拉脐）</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">09:00</span>
+                <h3 class="time-slot-title">上午修炼：呼吸法门（2小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>第一步：延长呼气法（降阴法）（40分钟）</h4>
+                <span class="duration">40分钟</span>
+                <p><strong>目的</strong>：降阴清热，为炼丹创造条件</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>盘坐，七支坐法</li>
+                    <li>吸气时不想吸，只想小肚子</li>
+                    <li>呼气时自然慢慢呼出，开始呼出3秒，练到16秒</li>
+                    <li>吐后闭气停不到1秒，已自然吸了</li>
+                    <li>反复练习</li>
+                </ol>
+                <p><strong>感受</strong>：阴气下降，身心平静，小腿微微出汗即为合格</p>
+            </div>
+
+            <div class="method-card">
+                <h4>第二步：腹式深呼吸法（40分钟）</h4>
+                <span class="duration">40分钟</span>
+                <p><strong>目的</strong>：同时增强交感神经及副交感神经</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>混合延长吸气法和延长呼气法</li>
+                    <li>呼气及吸气都须把气拉长</li>
+                    <li>呼吸深长均匀，不急不促</li>
+                    <li>意念放在呼吸上，体会一呼一吸</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">20:00</span>
+                <h3 class="time-slot-title">晚间修炼：胎息法入门（1.5小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>胎息法入门体验</h4>
+                <span class="duration">45分钟</span>
+                <p><strong>目的</strong>：体验胎儿般的呼吸状态，为炼丹做准备</p>
+                <blockquote>
+                    <p><strong>胎息经</strong>："三十六咽，一咽为先。吐唯细细，纳唯绵绵。坐卧亦尔，行立坦然。戒于喧杂，忌以腥膻。假名胎息，实曰内丹。非唯治病，决定延年。"</p>
+                </blockquote>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>盘坐，七支坐法</li>
+                    <li>想自己是胎儿，在娘胎里靠胎脐喘气</li>
+                    <li>用肚脐收缩呼吸</li>
+                    <li>心神专注在脐内胎儿之脐在喘息</li>
+                    <li>吐气要细，吸气要绵</li>
+                    <li>做36次咽气</li>
+                </ol>
+                <p><strong>成功标志</strong>：口鼻呼吸逐渐变细变慢，肚脐有节律地收缩，全身发热</p>
+            </div>
+        </div>
+
+        <!-- ==================== Day 3 ==================== -->
+        <div class="day-header day3">
+            Day 3（周三）：入静深化日
+            <p>深化冥想——深度意守、返听法、返观法</p>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">06:00</span>
+                <h3 class="time-slot-title">晨功（30分钟）</h3>
+            </div>
+            <div class="method-card">
+                <p>同前日晨功，继续保持正身法全天</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">09:00</span>
+                <h3 class="time-slot-title">上午修炼：深度意守（1.5小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>意守下丹田深度练习</h4>
+                <span class="duration">每次45分钟</span>
+                <p><strong>要点</strong>：</p>
+                <ol>
+                    <li>七支坐法坐好，调整至最佳状态</li>
+                    <li>意念轻轻放在下丹田</li>
+                    <li><strong>似守非守，若有若无</strong>——不要死守，不要用力想</li>
+                    <li>杂念来了不追不拒，任其来去</li>
+                    <li>体会身体温暖、呼吸细长、身心宁静的感觉</li>
+                </ol>
+                <p><strong>入静的判断</strong>：杂念减少、呼吸变细长、身体感觉温暖、有时身体轻飘飘</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">14:30</span>
+                <h3 class="time-slot-title">下午修炼：返听法（1.5小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>返听法（观音耳根法门）</h4>
+                <span class="duration">90分钟</span>
+                <p><strong>目的</strong>：通过耳根返听，一根解脱带动六根清净</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>静坐，听外界的声音（环境音）</li>
+                    <li>声音入耳但不留印象，"入而流去"，叫"流亡所"</li>
+                    <li>渐渐返听——发现声音不是来自外面，是从耳朵里来的</li>
+                    <li>进一步感到声音来自心中，"心潮澎湃"</li>
+                    <li>不联想，不妄想</li>
+                </ol>
+                <p><strong>六步进阶</strong>：入流亡所 → 动静不生 → 闻所闻尽 → 觉所觉空 → 空所空灭 → 寂灭现前</p>
+                <p><strong>感受</strong>：身心只有安静喜乐，烦恼痛苦完全消除</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">20:00</span>
+                <h3 class="time-slot-title">晚间修炼：返观法（1小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>返观法（内视返照）</h4>
+                <span class="duration">60分钟</span>
+                <p><strong>目的</strong>：返观内照，长生久视</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>闭上眼睛返观身体内部景象</li>
+                    <li>观想脊柱（配合"四动"）</li>
+                    <li>观想后腰、命门</li>
+                    <li>经常返观后面（返观内照）</li>
+                    <li>"金沙入吾内"——感觉光明从身体内部出现</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ==================== Day 4 ==================== -->
+        <div class="day-header day4">
+            Day 4（周四）：预备整合日
+            <p>整合预备功法——完整预备功、长坐体验</p>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">06:00</span>
+                <h3 class="time-slot-title">晨功加强版（40分钟）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>完整晨功</h4>
+                <ol>
+                    <li>叩齿卷舌法（5分钟）</li>
+                    <li>正身法（全天保持）</li>
+                    <li><strong>晃海</strong>（10分钟）：意守海底轮，上身转圈，先顺时针36圈，再逆时针36圈</li>
+                    <li><strong>洗髓经四动</strong>（15分钟）：盘坐观想脊柱，轻、柔、慢、圆地动</li>
+                    <li>散步功法（10分钟）</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">09:00</span>
+                <h3 class="time-slot-title">上午修炼：完整预备功 + 长坐（2.5小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>完整预备功</h4>
+                <span class="duration">30分钟</span>
+                <ol>
+                    <li>晃海（10分钟）</li>
+                    <li>洗髓经"四动"（10分钟）</li>
+                    <li>叩齿卷舌（5分钟）</li>
+                    <li>开心法（5分钟）</li>
+                </ol>
+            </div>
+
+            <div class="method-card">
+                <h4>七支坐法长坐</h4>
+                <span class="duration">1小时</span>
+                <p><strong>目标</strong>：体验较长时间的静坐，为后几天的炼丹做准备</p>
+                <p><strong>内容</strong>：</p>
+                <ol>
+                    <li>按七支坐法坐好</li>
+                    <li>意守下丹田，似守非守</li>
+                    <li>自然呼吸，不刻意控制</li>
+                    <li>体会入静的感觉，杂念来了不追不拒</li>
+                </ol>
+                <p><strong>收功</strong>：引气归海，转圈36圈，搓手洗脸，拍打全身</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">20:00</span>
+                <h3 class="time-slot-title">晚间修炼：复习整合（1小时）</h3>
+            </div>
+            <div class="method-card">
+                <p>复习前三天所学，整合正身法、呼吸法、入静法。轻修炼，为明天养精蓄锐。</p>
+            </div>
+        </div>
+
+        <!-- ==================== Day 5 ==================== -->
+        <div class="day-header day5">
+            Day 5（周五）：降阴调药日
+            <p>降阴符练习——为炼丹做准备，调药等待体验</p>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">06:00</span>
+                <h3 class="time-slot-title">晨功（30分钟）</h3>
+            </div>
+            <div class="method-card">
+                <p>叩齿卷舌 + 正身法 + 散步功法</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">09:00</span>
+                <h3 class="time-slot-title">上午修炼：降阴符练习（1.5小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>降阴符练习</h4>
+                <span class="duration">30分钟</span>
+                <p><strong>目的</strong>：通过延长呼气，人为造成体内"负压现象"和"欠氧债"</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>盘坐，七支坐法</li>
+                    <li>延长呼气法——不断呼气吐气20-30分钟</li>
+                    <li>呼气要细、要长、要慢</li>
+                    <li>吸气自然，不刻意</li>
+                    <li>意在呼，吸随之</li>
+                </ol>
+                <p><strong>原理</strong>：降阴符时不断呼气，一部分血管被抽扁，造成"负压现象"和"欠氧债"。这就是"欲升先降、欲得先舍"。</p>
+                <p><strong>判断标准</strong>：小腿出汗就算合格</p>
+            </div>
+
+            <div class="method-card">
+                <h4>调药等待（体验流程）</h4>
+                <span class="duration">30-45分钟</span>
+                <p><strong>目的</strong>：静候先天元气发动，体验调药过程</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>降阴符完成后，转为自然呼吸</li>
+                    <li>意守下丹田，似守非守</li>
+                    <li>入静，等待"活子时"出现</li>
+                    <li>不要刻意追求，顺其自然</li>
+                </ol>
+                <div class="male-box">
+                    <strong>男性活子时</strong>：生殖器无欲而勃起
+                </div>
+                <div class="female-box">
+                    <strong>女性活子时</strong>：子宫与阴道阵阵收缩
+                </div>
+                <p><strong>关键</strong>：必须<strong>无欲兴阳</strong>！有念是浊，无念是清。如果活子时没有出现，不要着急，继续意守下丹田即可。</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">20:00</span>
+                <h3 class="time-slot-title">晚间：轻修炼，早休息</h3>
+            </div>
+            <div class="method-card">
+                <p>今晚轻修炼，早休息，为明天的核心体验日养精蓄锐。</p>
+                <p>建议21:00前入睡，保证充足睡眠。</p>
+            </div>
+        </div>
+
+        <!-- ==================== Day 6 ==================== -->
+        <div class="day-header day6">
+            Day 6（周六）：核心体验日
+            <p>炼精化炁全流程体验——从降阴符到采药到炼药归炉</p>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">06:00</span>
+                <h3 class="time-slot-title">起床与晨功（30分钟）</h3>
+            </div>
+            <div class="method-card">
+                <p>叩齿卷舌法 + 正身法 + 散步功法</p>
+                <p><strong>注意</strong>：今天为核心体验日，保持最佳状态</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">08:30</span>
+                <h3 class="time-slot-title">上午核心修炼：炼精化炁全流程（约3.5小时）</h3>
+            </div>
+            <div class="note-box">
+                <strong>这是本周体验的核心环节。</strong>金丹大道每次完整炼丹约2-3小时，今天将体验完整流程。采药需要"正子时"出现才能进行，如果体验中没有出现，不要勉强，以体验流程为主。
+            </div>
+
+            <div class="method-card">
+                <h4>第一步：预备功（30分钟）</h4>
+                <ol>
+                    <li>晃海（10分钟）——热身</li>
+                    <li>洗髓经"四动"（10分钟）——放松脊柱</li>
+                    <li>叩齿卷舌（5分钟）——搭鹊桥</li>
+                    <li>开心法（5分钟）——打开中丹田和夹脊窍</li>
+                </ol>
+            </div>
+
+            <div class="method-card">
+                <h4>第二步：降阴符（30分钟）</h4>
+                <span class="duration">30分钟</span>
+                <p>同Day 5的降阴符练习。呼气要细、要长、要慢，意在呼，吸随之。</p>
+                <p><strong>判断标准</strong>：小腿出汗就算合格</p>
+            </div>
+
+            <div class="method-card">
+                <h4>第三步：调药（等待活子时）（30-60分钟）</h4>
+                <span class="duration">30-60分钟</span>
+                <p>降阴符完成后，转为自然呼吸。意守下丹田，似守非守。入静，等待"活子时"出现。</p>
+                <p><strong>活子时的三个条件</strong>（伍柳仙宗）：</p>
+                <ol>
+                    <li>睡好觉醒来无邪念而兴阳</li>
+                    <li>看窗帘好像有光（"光透帘帷"）</li>
+                    <li>"欲火内烧"</li>
+                </ol>
+            </div>
+
+            <div class="method-card">
+                <h4>第四步：正子时判断与采药（体验流程）</h4>
+                <div class="caution-box">
+                    <strong>重要提醒</strong>：采药是金丹修炼的关键步骤，需要师承口授。以下为书中公开的方法，仅供体验了解，不可盲目操作。
+                </div>
+                <p><strong>正子时的判断</strong>：不仅是生殖器勃起，出现酥麻胀满的兴奋状态，呼吸出现变化，有胎息现象。</p>
+                <p><strong>采药四字诀：吸、提、嘬、闭</strong></p>
+                <ol>
+                    <li>以神驭炁，将药采回丹田</li>
+                    <li>取时用吸气的方法，意在吸，呼随之</li>
+                    <li>卷舌塞喉，紧咬牙关</li>
+                    <li><strong>吸</strong>——吸气；<strong>提</strong>——提肛收腹；<strong>嘬</strong>——卷舌吞咽；<strong>闭</strong>——闭气停息</li>
+                </ol>
+                <p><strong>采药火候</strong>："一二三"法则，"一"太嫩，"三"太老。初学者宁肯在"一"的时候采，不要采老了。</p>
+            </div>
+
+            <div class="method-card">
+                <h4>第五步：炼药归炉（采药后进行）</h4>
+                <p><strong>炉的位置</strong>：脐与丹田之间</p>
+                <p><strong>方法</strong>：采药回至丹田，阳物倒下以后，改用平稳的呼吸（文火）。意守炉中之药，神炁会合一处，同炉而炼。似守非守，温养。</p>
+            </div>
+
+            <div class="method-card">
+                <h4>第六步：收功还原（20分钟）</h4>
+                <p><strong>象坐收功法</strong>：</p>
+                <ol>
+                    <li>鼻轻哼气——从鼻中轻轻哼出气</li>
+                    <li>引气归海——意念将气引回下丹田</li>
+                    <li>在下丹田处，从后向前转圈36圈，从大到小</li>
+                    <li>双手搓热，干洗脸36次</li>
+                    <li>拍打全身</li>
+                    <li><strong>收功后30~60分钟内不能上卫生间</strong></li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">14:00</span>
+                <h3 class="time-slot-title">下午：休息与轻活动</h3>
+            </div>
+            <div class="method-card">
+                <p>午餐后狮子王卧法午休。</p>
+                <p>下午可散步、阅读，不宜剧烈运动或思虑过度。</p>
+                <p>保持身心放松，回味上午的体验。</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">20:00</span>
+                <h3 class="time-slot-title">晚间：收功整理（1小时）</h3>
+            </div>
+            <div class="method-card">
+                <p>轻度的打坐，意守下丹田，温养。</p>
+                <p>整理今天的体验感受，记录心得。</p>
+                <p>早休息，为明天的周天体验做准备。</p>
+            </div>
+        </div>
+
+        <!-- ==================== Day 7 ==================== -->
+        <div class="day-header day7">
+            Day 7（周日）：周天巩固日
+            <p>丹道周天体验、中脉体验、炼神还虚——一周总结</p>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">06:00</span>
+                <h3 class="time-slot-title">起床与晨功（30分钟）</h3>
+            </div>
+            <div class="method-card">
+                <p>叩齿卷舌法 + 正身法 + 散步功法</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">08:30</span>
+                <h3 class="time-slot-title">上午修炼：丹道周天体验（2.5小时）</h3>
+            </div>
+            <div class="warning-box">
+                <strong>注意</strong>：丹道周天需要金丹采足（马阴藏相、阳光三现）才能运转。以下为体验流程，了解路线和方法。
+            </div>
+
+            <div class="method-card">
+                <h4>第一步：预备功（20分钟）</h4>
+                <p>晃海（10分钟）+ 洗髓经"四动"（10分钟）</p>
+            </div>
+
+            <div class="method-card">
+                <h4>第二步：意念周天体验（1小时）</h4>
+                <span class="duration">60分钟</span>
+                <p><strong>周天路线</strong>（伍柳仙宗正宗路线）：</p>
+                <div class="code-block">
+丹田 → 尾闾 → 夹脊 → 玉枕 → 百会 → 山根 → 绕耳后 → 承浆 → 廉泉 → 喉 → 膻中 → 丹田
+                </div>
+                <p><strong>与流行功法的两点不同</strong>：</p>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr><th>不同点</th><th>流行功法</th><th>伍柳仙宗</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>经会阴</td><td><strong>直过尾闾，不经会阴</strong>（避免漏炁）</td></tr>
+                            <tr><td>2</td><td>从鼻下</td><td><strong>从山根返回绕耳后</strong>（避免流玉柱）</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p><strong>体验方法</strong>：</p>
+                <ol>
+                    <li>盘坐七支坐法，意守下丹田，入静</li>
+                    <li>想象一股温热的气流从丹田出发</li>
+                    <li>直过尾闾（不经会阴），沿督脉上升</li>
+                    <li>从百会到山根，绕耳后，经两颊至承浆</li>
+                    <li>沿任脉下降回丹田</li>
+                    <li>如此循环，<strong>自然运行，不可强行引导</strong></li>
+                </ol>
+            </div>
+
+            <div class="method-card">
+                <h4>第三步：大周天体验（40分钟）</h4>
+                <span class="duration">40分钟</span>
+                <p><strong>大周天路线</strong>（伍柳仙宗）：</p>
+                <div class="code-block">
+尾闾 → 环跳 → 大腿阳经 → 足 → 大腿阴经 → 会阴 → 丹田
+→ 尾闾 → 督脉 → 百会 → 山根（绕耳后）→ 承浆 → 任脉 → 膻中 → 脐 → 丹田
+                </div>
+                <p><strong>特点</strong>：突出肾经，效力大于一般大周天功法。</p>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">14:30</span>
+                <h3 class="time-slot-title">下午修炼：中脉体验 + 炼神还虚（2小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>第一步：中脉体验（40分钟）</h4>
+                <span class="duration">40分钟</span>
+                <p><strong>目的</strong>：中脉一通，全身百脉皆通</p>
+                <p><strong>整体中脉旋转法</strong>：</p>
+                <p>五轮位置：百会（头顶）、喉、膻中（心口）、脐、下丹田。意念从下丹田开始，先右转十圈，再左转十圈。五轮整体旋转，速度要慢，意念要轻。</p>
+                <p><strong>体内通天达地</strong>：</p>
+                <p>意念从会阴（摩尼）→脐→百会（通天），再从百会→摩尼（达地）。上下运行，配合呼吸，吸升呼降。连续十次，收在会阴窍。</p>
+            </div>
+
+            <div class="method-card">
+                <h4>第二步：炼神还虚体验（40分钟）</h4>
+                <span class="duration">40分钟</span>
+                <p><strong>目的</strong>：使体内炁与太虚元炁相接</p>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>盘坐七支坐法</li>
+                    <li>使体内的炁从下丹田上升至百会窍</li>
+                    <li>冲出百会与太虚之元炁相接，并融为一体</li>
+                    <li>意守此融为一体的先天元炁</li>
+                    <li>在体外与体内相互交流</li>
+                    <li>收在膻中，最后收在下丹田</li>
+                </ol>
+                <p><strong>感受</strong>：身体更加通透，与天地融为一体的感觉</p>
+            </div>
+
+            <div class="method-card">
+                <h4>第三步：炼虚合道体验（20分钟）</h4>
+                <span class="duration">20分钟</span>
+                <p><strong>方法</strong>：</p>
+                <ol>
+                    <li>先天元炁从百会入，走中脉</li>
+                    <li>合在慧命处（下丹田至阴囊下后缘的球体区域）</li>
+                    <li>意守此区域</li>
+                    <li>体会与虚空融为一体的感觉</li>
+                    <li>自然呼吸，似守非守</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">
+                <span class="time-badge">19:00</span>
+                <h3 class="time-slot-title">晚间：一周总结与后续计划（1.5小时）</h3>
+            </div>
+
+            <div class="method-card">
+                <h4>一周修炼回顾</h4>
+                <div class="code-block">
+Day 1：筑基入门 —— 正身法、七支坐法、意守下丹田基础
+Day 2：呼吸调息 —— 延长呼气法、腹式深呼吸、胎息入门
+Day 3：入静深化 —— 深度意守、返听法、返观法
+Day 4：预备整合 —— 完整预备功、七支坐法长坐
+Day 5：降阴调药 —— 降阴符练习、调药等待体验
+Day 6：核心体验 —— 炼精化炁全流程体验
+Day 7：周天巩固 —— 丹道周天、中脉体验、炼神还虚
+                </div>
+            </div>
+
+            <div class="method-card">
+                <h4>金丹大道四阶段完整次第</h4>
+                <div class="code-block">
+炼精化炁（筑基）→ 炼炁化神（结丹）→ 炼神还虚（出神）→ 炼虚合道（合道）
+     ↓                    ↓                    ↓                    ↓
+  收心止念             运转丹道周天          十月怀胎            与道合真
+  活子时               马阴藏相              三年温养            超脱生死
+  正子时               阳光三现              婴儿显形            聚则成形
+  采药                 玉液还丹              出阴神/出阳神        散则成风
+                </div>
+            </div>
+
+            <div class="method-card">
+                <h4>后续修炼建议</h4>
+                <ol>
+                    <li><strong>日常坚持</strong>：每天至少打坐30-60分钟，意守下丹田</li>
+                    <li><strong>全天保持</strong>：正身法（腰直、收下巴、头轻顶、鼻拉脐）全天保持</li>
+                    <li><strong>饮食注意</strong>：细嚼慢咽、干湿分吃、饮长生酒</li>
+                    <li><strong>睡眠规律</strong>：九点睡、最迟十点、头凉脚热</li>
+                    <li><strong>清心寡欲</strong>：戒酒色财气</li>
+                    <li><strong>寻找明师</strong>：如欲深入修炼金丹大道，务必寻求明师口授</li>
+                    <li><strong>持之以恒</strong>：修炼是终身事业，不是一朝一夕之功</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ==================== 附录 ==================== -->
+        <h2 class="section-title">附录：修炼速查卡</h2>
+
+        <div class="card">
+            <h3>每次打坐标准流程</h3>
+            <div class="code-block">
+晃海（10分钟）→ 洗髓经四动（10分钟）→ 叩齿卷舌（3分钟）
+→ 七支坐法 → 意守下丹田 → 自然呼吸 → 似守非守
+→ 收功（转圈36圈）→ 搓手洗脸 → 拍打全身
+→ 30~60分钟内不上卫生间
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>采药四字诀</h3>
+            <div class="code-block">
+吸 —— 吸气
+提 —— 提肛收腹
+嘬 —— 卷舌吞咽
+闭 —— 闭气停息
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>周天路线</h3>
+            <div class="code-block">
+小周天：丹田→尾闾→夹脊→玉枕→百会→山根→绕耳后→承浆→廉泉→喉→膻中→丹田
+
+大周天：尾闾→环跳→大腿阳经→足→大腿阴经→会阴→丹田→尾闾→督脉→百会
+→山根（绕耳后）→承浆→任脉→膻中→脐→丹田
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>关键验证标志</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>阶段</th><th>验证标志</th><th>说明</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>活子时</td><td>无欲兴阳</td><td>先天元气发动</td></tr>
+                        <tr><td>正子时</td><td>酥麻胀满，胎息现象</td><td>可以采药的时机</td></tr>
+                        <tr><td>采药成功</td><td>小腿出汗</td><td>降阴合格</td></tr>
+                        <tr><td>马阴藏相</td><td>生殖器收缩如孩童</td><td>精气内敛（长期目标）</td></tr>
+                        <tr><td>阳光三现</td><td>眉间三次闪光</td><td>金丹凝结验证</td></tr>
+                        <tr><td>玉液还丹</td><td>甘甜液体从颚下降</td><td>丹道周天验证</td></tr>
+                        <tr><td>六根震动</td><td>两肾汤煎、丹田火炽、身涌鼻抽、脑后生风、两耳鹫鸣、眼吐金光</td><td>丹道周天通</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="summary-card">
+            <h3>最简单的修炼方法</h3>
+            <blockquote style="text-align: center; border: none; background: transparent;">
+                <p><strong>"致虚极，守静笃"</strong></p>
+                <p>不想事，心平气和</p>
+                <p><strong>腰始终拔直</strong></p>
+                <p><strong>收下巴</strong></p>
+                <p><strong>头轻顶</strong></p>
+                <p><strong>鼻拉脐</strong></p>
+                <p>静坐静卧，自然呼吸</p>
+                <p><strong>一定有效</strong></p>
+            </blockquote>
+        </div>
+
+        <a href="experience.html" class="back-link">
+            <span>&larr;</span> 返回金丹修炼体验
+        </a>
+
+    </div><!-- /main-content -->
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>本站内容基于《呼吸之间》整理，仅供入门体验参考</p>
+        <p>金丹大道需师承口授，深入修炼务必寻求明师指导</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
